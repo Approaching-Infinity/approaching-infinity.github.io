@@ -4,12 +4,14 @@ import { join } from 'node:path';
 import { XMLParser, XMLValidator } from 'fast-xml-parser';
 
 const dir = process.argv[2] || 'dist';
+const verificationTag = /<meta name="google-site-verification" content="[\w-]+">/;
 if (process.argv.includes('--review')) {
   const robots = await readFile(join(dir, 'robots.txt'), 'utf8');
   assert.equal(robots, 'User-agent: *\nDisallow: /\n');
   const html = await readFile(join(dir, 'index.html'), 'utf8');
   assert.ok(html.includes('noindex,nofollow'), 'Review pages must retain noindex');
   assert.ok(!html.includes('rel="sitemap"'), 'Review layout must not advertise a sitemap');
+  assert.doesNotMatch(html, verificationTag, 'Review layout must not advertise production ownership');
   await assert.rejects(access(join(dir, 'sitemap-index.xml')), { code: 'ENOENT' }, 'Review build must not emit a sitemap');
   console.log('Search discovery checks passed for the review build.');
   process.exit(0);
@@ -42,6 +44,7 @@ for (const { loc } of index.sitemapindex.sitemap) {
     seen.add(url);
     const html = await readFile(join(dir, page.pathname.slice(1), 'index.html'), 'utf8');
     assert.ok(html.includes(`<link rel="canonical" href="${url}">`), `${url}: self-canonical HTML`);
+    assert.equal(verificationTag.test(html.split('</head>')[0]), page.pathname === '/', `${url}: only the home page has Google verification in its head`);
     assert.ok(!/<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(html), `${url}: not a noindex page`);
   }
 }

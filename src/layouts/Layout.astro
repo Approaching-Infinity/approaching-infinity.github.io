@@ -16,6 +16,7 @@ const socialImage = shareImage ?? new URL('/og-image.png', Astro.site).href;
     <meta name="description" content={description}>
     <meta name="theme-color" content="#0A0A0A">
     <link rel="canonical" href={canonical}>
+    {!review && Astro.url.pathname === '/' && <meta name="google-site-verification" content="6EXJyW1l-lPkqgUumAzsHT1TIquDlkgWOOi6zQKak3Q">}
     {!review && !noindex && <link rel="sitemap" href="/sitemap-index.xml">}
     {(review || noindex) && <meta name="robots" content="noindex,nofollow">}
     <meta property="og:type" content="website">

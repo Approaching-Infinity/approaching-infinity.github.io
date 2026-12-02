@@ -185,6 +185,7 @@ const platforms = listeningPlatforms.flatMap(platform => {
   .episode-platforms img[src$="applepodcasts.svg"] { border-radius: 4px; background: #fff; }
   .video-poster {
     display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
     place-items: center;
     position: absolute;
     inset: 0;

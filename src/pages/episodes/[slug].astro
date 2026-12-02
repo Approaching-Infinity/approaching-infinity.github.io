@@ -83,8 +83,11 @@ const platforms = listeningPlatforms.flatMap(platform => {
                 <button
                   class:list={['tab', { 'is-active': t.key === defKey }]}
                   data-tab={t.key}
+                  id={`player-tab-${t.key}`}
                   role="tab"
                   type="button"
+                  aria-controls={`player-panel-${t.key}`}
+                  tabindex={t.key === defKey ? 0 : -1}
                   aria-selected={t.key === defKey ? 'true' : 'false'}>{t.label}</button>
               ))}
             </div>
@@ -93,7 +96,10 @@ const platforms = listeningPlatforms.flatMap(platform => {
             {tabs.map((t) => (
               <div
                 class:list={['tab-panel', t.kind === 'video' && 'player-16x9', { 'is-active': t.key === defKey }]}
-                data-panel={t.key}>
+                data-panel={t.key}
+                id={tabs.length > 1 ? `player-panel-${t.key}` : undefined}
+                role={tabs.length > 1 ? 'tabpanel' : undefined}
+                aria-labelledby={tabs.length > 1 ? `player-tab-${t.key}` : undefined}>
                 {t.kind === 'native' ? (
                   <div class="audio-inline">
                     {(showArt || d.artwork) && <img class="player-art" src={showArt?.image.src ?? d.artwork} alt={showArt?.alt ?? ''} width="88" height="88" loading="lazy" />}
@@ -208,6 +214,7 @@ const platforms = listeningPlatforms.flatMap(platform => {
   }
   .video-poster:hover .video-play-icon { filter: brightness(1.18); }
   .video-poster:focus-visible { outline-offset: -5px; }
+  .episode-show-notes { overflow-wrap: anywhere; }
   .episode-show-notes :global(li) { margin: .18rem 0; }
   @media (max-width: 600px) {
     .episode-platforms { padding-block: .8rem; }
@@ -224,7 +231,7 @@ const platforms = listeningPlatforms.flatMap(platform => {
 
 <script>
   document.querySelectorAll('[data-player]').forEach(function (player) {
-    var tabs = player.querySelectorAll('.tab');
+    var tabs = player.querySelectorAll<HTMLButtonElement>('.tab');
     var panels = player.querySelectorAll('.tab-panel');
     var poster = player.querySelector('[data-play-video]');
     var video = player.querySelector('.player-16x9 iframe');
@@ -235,13 +242,26 @@ const platforms = listeningPlatforms.flatMap(platform => {
       poster.hidden = true;
       video.focus();
     });
-    tabs.forEach(function (tab) {
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener('keydown', function (event) {
+        let nextIndex;
+        switch (event.key) {
+          case 'ArrowLeft': nextIndex = (index - 1 + tabs.length) % tabs.length; break;
+          case 'ArrowRight': nextIndex = (index + 1) % tabs.length; break;
+          case 'Home': nextIndex = 0; break;
+          case 'End': nextIndex = tabs.length - 1; break;
+          default: return;
+        }
+        event.preventDefault();
+        tabs[nextIndex].focus();
+      });
       tab.addEventListener('click', function () {
         var key = tab.getAttribute('data-tab');
         tabs.forEach(function (t) {
           var on = t === tab;
           t.classList.toggle('is-active', on);
           t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
         });
         panels.forEach(function (panel) {
           var on = panel.getAttribute('data-panel') === key;

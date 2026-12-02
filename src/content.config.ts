@@ -36,6 +36,7 @@ const episodes = defineCollection({
     spotifyEpisodeId: z.string().optional(),
     audioUrl: z.string().url().optional(),
     artwork: z.string().url().optional(),
+    shareVideoThumbnail: z.boolean().default(false),
     // RSS <guid>. Written by scripts/sync-episodes.mjs so a synced episode is
     // matched exactly on later runs and never duplicated.
     guid: z.string().optional(),

@@ -61,6 +61,11 @@ for (const file of files) {
     youtube: field('youtubeUrl') ?? (field('youtubeId') ? 'https://www.youtube.com/watch?v=' + field('youtubeId') : undefined),
   };
   const videoId = youtubeVideoId(field('youtubeUrl')) ?? field('youtubeId');
+  const shareImage = field('shareVideoThumbnail') === 'true' && videoId
+    ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+    : 'https://approaching-infinity.github.io/og-image.png';
+  assert.ok(detail.includes(`<meta property="og:image" content="${shareImage}">`));
+  assert.ok(detail.includes(`<meta name="twitter:image" content="${shareImage}">`));
   if (videoId) {
     assert.ok(detail.includes('data-panel="watch"') && detail.includes('data-play-video'), 'Video poster for ' + slug);
     assert.ok(detail.includes('youtube-nocookie.com/embed/' + videoId + '?autoplay=1'), 'Correct video, loaded on play, for ' + slug);

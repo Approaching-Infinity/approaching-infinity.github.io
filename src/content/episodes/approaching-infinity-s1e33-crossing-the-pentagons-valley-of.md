@@ -8,6 +8,7 @@ description: "Dr. Arun Seraphin explains why successful defense pilots stall and
 pubDate: 2026-11-18
 duration: "34 min"
 youtubeUrl: https://www.youtube.com/watch?v=iPy3TqFXIZU
+shareVideoThumbnail: true
 spotifyUrl: https://open.spotify.com/episode/0RZc6SbbJSREJRI233jihS
 appleUrl: https://podcasts.apple.com/us/podcast/approaching-infinity/id1641001955?i=1000802659536
 amazonUrl: https://music.amazon.com/podcasts/26d3fcae-8251-4ec1-a09f-b39bc58819f7/episodes/8de2809a-dbc4-4e57-86ca-5d46db56c8f1/approaching-infinity-%F0%9F%9A%80-approaching-infinity-s1e33-creating-the-industrial-base-of-the-future-with-dr-arun-seraphin

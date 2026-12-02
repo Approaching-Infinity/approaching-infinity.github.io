@@ -5,7 +5,8 @@ import Footer from '../components/Footer.astro';
 import { siteForms } from '../config/site';
 const { review } = siteForms();
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const { title = 'Approaching Infinity — Finance, technology and innovation', description = 'Thoughtful conversations on finance, technology and innovation, turned into practical resources, free learning and connections. Building toward financial literacy, veteran initiatives and ending poverty.', noindex = false } = Astro.props;
+const { title = 'Approaching Infinity — Finance, technology and innovation', description = 'Thoughtful conversations on finance, technology and innovation, turned into practical resources, free learning and connections. Building toward financial literacy, veteran initiatives and ending poverty.', noindex = false, shareImage } = Astro.props;
+const socialImage = shareImage ?? new URL('/og-image.png', Astro.site).href;
 ---
 <html lang="en">
   <head>
@@ -15,20 +16,22 @@ const { title = 'Approaching Infinity — Finance, technology and innovation', d
     <meta name="description" content={description}>
     <meta name="theme-color" content="#0A0A0A">
     <link rel="canonical" href={canonical}>
+    {!review && Astro.url.pathname === '/' && <meta name="google-site-verification" content="6EXJyW1l-lPkqgUumAzsHT1TIquDlkgWOOi6zQKak3Q">}
+    {!review && !noindex && <link rel="sitemap" href="/sitemap-index.xml">}
     {(review || noindex) && <meta name="robots" content="noindex,nofollow">}
     <meta property="og:type" content="website">
     <meta property="og:title" content={title}>
     <meta property="og:description" content={description}>
     <meta property="og:url" content={canonical}>
     <meta property="og:site_name" content="Approaching Infinity">
-    <meta property="og:image" content="https://approaching-infinity.github.io/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Approaching Infinity — a podcast with founders, investors, operators, and veterans">
+    <meta property="og:image" content={socialImage}>
+    {!shareImage && <meta property="og:image:width" content="1200">}
+    {!shareImage && <meta property="og:image:height" content="630">}
+    <meta property="og:image:alt" content={shareImage ? `Video thumbnail for ${title}` : 'Approaching Infinity — a podcast with founders, investors, operators, and veterans'}>
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content={title}>
     <meta name="twitter:description" content={description}>
-    <meta name="twitter:image" content="https://approaching-infinity.github.io/og-image.png">
+    <meta name="twitter:image" content={socialImage}>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   </head>
   <body>

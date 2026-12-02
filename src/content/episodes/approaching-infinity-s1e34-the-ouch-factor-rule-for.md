@@ -1,16 +1,17 @@
 ---
 title: "Approaching Infinity S1E34: The \"Ouch Factor\" Rule for Startups: What to Patent with Devin Miller"
 episodeNumber: 34
-description: "In this episode of Approaching Infinity, host Justin Roopnarine sits down with Devin Miller, Founder and Managing Attorney at Miller IP Law, to explore what intellectual property is actually worth and what protection is worth paying for. Devin explains that intellectual property only creates real business value when it protects a company's core competitive advantage, such as unique innovation or b"
+description: "Patent attorney Devin Miller explains the 'ouch factor': how founders can prioritize what to protect without spending scarce startup runway."
 pubDate: 2026-11-30
 duration: "39 min"
 audioUrl: https://anchor.fm/s/aaecdd08/podcast/play/130353034/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F437961415-44100-2-7755121c2879b.mp3
 artwork: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/28576498/28576498-1793488047582-4f09899aa7d1e.jpg
-listenerSummary: "Devin explains that intellectual property only creates real business value when it protects a company's core competitive advantage, such as unique…"
+listenerSummary: "What would hurt most if a competitor copied it? Devin Miller explains how that question can help founders prioritize what to protect."
 amazonUrl: https://music.amazon.com/podcasts/26d3fcae-8251-4ec1-a09f-b39bc58819f7/episodes/e157f445-6f3e-41c2-a530-341a4573d60b/approaching-infinity--approaching-infinity-s1e34-the-ouch-factor-rule-for-startups-what-to-patent-with-devin-miller
 appleUrl: https://podcasts.apple.com/us/podcast/approaching-infinity-s1e34-the-ouch-factor-rule-for/id1641001955?i=1000804810781
 spotifyUrl: https://open.spotify.com/episode/1hsuc2oMXKvLw8xqiDSePX
 youtubeUrl: https://www.youtube.com/watch?v=8lkTzjxvWdk
+shareVideoThumbnail: true
 guid: "ac688be4-c362-4981-95eb-80de8ccf5d59"
 # Imported from the feed. Editorial fields are preserved on later syncs.
 ---

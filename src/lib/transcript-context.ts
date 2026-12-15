@@ -3,11 +3,21 @@
 type Passage = { start: number; text: string };
 type Note = {
   cue: string;
+  episodeHeading?: string;
   text: string;
   source?: { label: string; href: string };
 };
 
+const aprilInterviewNote = {
+  episodeHeading: "Editor’s Note — April 29, 2026",
+  text: "The discussion of 20% reflects an informal conversation about investment objectives and historical experience. The reference to “always” was overly broad. Results varied across measurement periods, and the discussion should not be interpreted as establishing a consistent annual return, an individual investor’s experience, or a guarantee of future performance. Investing involves risk, including loss of principal.",
+};
+
 export const transcriptNotes: Record<string, Record<number, Note>> = {
+  "approaching-infinity-show-understanding-investment-risk-fund": {
+    398: { cue: "target returns over the 20%", ...aprilInterviewNote },
+    438: { cue: "always hit that 20", ...aprilInterviewNote },
+  },
   "approaching-infinity-why-ai-is-leverage-not-a-strategy": {
     279: {
       cue: "always levered",
@@ -141,9 +151,7 @@ export function notesForTranscript(id: string, passages: Passage[]) {
 }
 
 // New investment discussions get a general disclosure. Specific claims need editorial review.
-export function discussesInvesting(passages: Passage[], episodeId?: string) {
-  // Keep this existing page unchanged until its separate editorial review is complete.
-  if (episodeId === 'approaching-infinity-show-understanding-investment-risk-fund') return false;
+export function discussesInvesting(passages: Passage[]) {
   return passages.some(({ text }) =>
     /\b(?:hedge funds?|investment funds?|investor returns?|investment strateg(?:y|ies)|portfolio returns?|accredited investors?|angel invest(?:ors?|ing)|private placements?|annualized returns?|capital gains|stock options|venture capital|risk tolerance|investment advice|limited partners?|mutual funds?|investment portfolio|stock market|bond market)\b/i.test(text));
 }

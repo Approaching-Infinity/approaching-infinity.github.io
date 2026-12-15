@@ -19,7 +19,8 @@ const { Content } = await render(ep);
 const d = ep.data;
 const transcript = getEpisodeTranscript(ep);
 const notes = notesForTranscript(ep.id, transcript?.passages ?? []);
-const investmentDisclosure = notes.size > 0 || discussesInvesting(transcript?.passages ?? [], ep.id);
+const episodeNote = [...notes.values()].find(note => note.episodeHeading);
+const investmentDisclosure = notes.size > 0 || discussesInvesting(transcript?.passages ?? []);
 const showSupport = siteSupport().visible && !d.guestAppearance;
 const showArt = d.guestAppearance ? (await resolveEpisodeVisuals(d.episodeVisuals))[0] : undefined;
 const dateStr = d.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -142,6 +143,13 @@ const platforms = listeningPlatforms.flatMap(platform => {
       )}
     </div>
 
+    {episodeNote && (
+      <aside class="finance-note" role="note" id="episode-note" data-nosnippet>
+        <strong>{episodeNote.episodeHeading}</strong>
+        {episodeNote.text}
+      </aside>
+    )}
+
     {investmentDisclosure && (
       <aside class="finance-note" aria-label="Investment disclosure" data-nosnippet>
         <strong>Investment disclosure</strong>
@@ -168,7 +176,12 @@ const platforms = listeningPlatforms.flatMap(platform => {
           const note = notes.get(passage.start);
           return (
             <div class="transcript-entry" id={`transcript-${passage.start}`}>
-              {note && (
+              {note?.episodeHeading ? (
+                <aside class="finance-note" role="note" data-nosnippet>
+                  <a href="#episode-note">{note.episodeHeading}</a>
+                  <span class="episode-note-copy">{note.text}</span>
+                </aside>
+              ) : note && (
                 <aside class="finance-note" role="note" data-nosnippet>
                   <strong>Editor’s note</strong>
                   {note.text}
@@ -199,7 +212,8 @@ const platforms = listeningPlatforms.flatMap(platform => {
 </Layout>
 
 <style>
-  .transcript-entry { scroll-margin-top: 7rem; }
+  .transcript-entry, #episode-note { scroll-margin-top: 7rem; }
+  .transcript-entry:not(:target) .episode-note-copy { display: none; }
   .transcript-entry:target .episode-transcript-passage {
     border-inline-start: 2px solid var(--red-hot);
     padding-inline-start: .6rem;

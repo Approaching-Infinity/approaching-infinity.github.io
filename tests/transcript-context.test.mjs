@@ -38,11 +38,22 @@ test('search takes the reader to the contextual note instead of quoting an isola
   assert.doesNotMatch(result.excerpt, /10x/);
 });
 
-test('the separate editorial review preserves the existing episode', () => {
+test('the April interview has the approved note at both mentions and search protects both excerpts', () => {
   const id = 'approaching-infinity-show-understanding-investment-risk-fund';
   const passages = loadTranscript(id);
-  assert.equal(notesForTranscript(id, passages).size, 0);
-  assert.equal(discussesInvesting(passages, id), false);
+  const notes = notesForTranscript(id, passages);
+  assert.deepEqual([...notes.keys()], [398, 438]);
+  assert.equal(notes.get(398).episodeHeading, 'Editor’s Note — April 29, 2026');
+  assert.equal(notes.get(398).text, notes.get(438).text);
+  assert.match(notes.get(438).text, /“always” was overly broad/);
+  assert.ok(discussesInvesting(passages));
+  const index = prepareEpisodeSearch([{ id, title: '', details: '', passages, annotatedStarts: [...notes.keys()] }]);
+  for (const [q, start] of [['target returns over', 398], ['always hit that', 438]]) {
+    const [match] = searchEpisodes(index, q);
+    assert.equal(match.start, start);
+    assert.match(match.excerpt, /editor’s note/);
+    assert.doesNotMatch(match.excerpt, /20%/);
+  }
 });
 
 test('new investing conversations can receive a general disclosure without inventing an annotation', () => {

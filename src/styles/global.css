@@ -125,6 +125,24 @@
   .ep-insight-label{flex-shrink:0;color:var(--red-hot);font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}
   .ep:focus-visible{outline:2px solid var(--red-hot);outline-offset:4px;background:var(--surface)}
   .ep-index .sec-head h1{font-size:clamp(2rem,5vw,4rem)}
+  .ep-index [hidden]{display:none}
+  .episode-search{margin:0 0 1.1rem;max-width:42rem}
+  .episode-search label{display:block;font-weight:700;margin-bottom:.55rem}
+  .episode-search-controls{display:flex;flex-wrap:wrap;gap:.55rem}
+  .episode-search input{min-width:0;min-height:44px;flex:1 1 12rem;background:var(--surface);border:1px solid var(--line-strong);border-radius:4px;padding:.65rem .9rem;font:inherit;color:var(--text)}
+  .episode-search input::placeholder{color:var(--muted)}
+  .episode-search button{min-height:44px;padding:.55rem .85rem;border:1px solid var(--line-strong);border-radius:4px;background:var(--surface);font:inherit;color:var(--text);cursor:pointer}
+  .episode-search .episode-search-submit{background:var(--text);border-color:var(--text);color:var(--bg);font-weight:700}
+  .episode-search :is(input,button):focus-visible,.episode-transcript summary:focus-visible{outline:2px solid var(--red-hot);outline-offset:3px}
+  .episode-search p,.episode-search-status,.episode-search-excerpt{margin:.65rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+  .episode-search-status:not(:empty){margin:0 0 .8rem}
+  .episode-search-excerpt{border-inline-start:2px solid var(--red-hot);padding-inline-start:.65rem;overflow-wrap:anywhere}
+  .episode-transcript{max-width:76ch;margin-block:2rem;border-block:1px solid var(--line);padding-block:.9rem}
+  .episode-transcript summary{font-weight:700;cursor:pointer}
+  .episode-transcript p{color:var(--muted);line-height:1.6;margin-block:.8rem}
+  .episode-transcript-passage{display:grid;grid-template-columns:3.6rem minmax(0,1fr);gap:.65rem;scroll-margin-top:7rem}
+  .episode-transcript time{color:var(--text);font-size:.8rem;font-variant-numeric:tabular-nums}
+  .episode-transcript-passage:target{border-inline-start:2px solid var(--red-hot);padding-inline-start:.6rem}
   @media(max-width:600px){
     .ep{grid-template-columns:2.5rem minmax(0,1fr) 2rem;gap:.65rem;padding-block:1.25rem}
     .ep-no{font-size:1.6rem}

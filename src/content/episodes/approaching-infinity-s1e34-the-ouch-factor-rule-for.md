@@ -1,6 +1,8 @@
 ---
 title: "The \"Ouch Factor\" Rule for Startups: What to Patent with Devin Miller"
 episodeNumber: 34
+guest: Devin Miller
+episodeVisuals: [{"src":"/guests/devin-miller-official.webp","alt":"Devin Miller","kind":"portrait"}]
 description: "S1E34. Patent attorney Devin Miller explains the 'ouch factor': how founders can prioritize what to protect without spending scarce startup runway."
 pubDate: 2026-11-30
 duration: "39 min"

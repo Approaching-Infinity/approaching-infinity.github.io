@@ -1,0 +1,181 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/130518208/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438188116-44100-2-0a99c184ededa.mp3",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome back to Approaching Infinity, the show focused on all things finance, innovation, and technology. Today, I'm joined by Mr. Sam Yates. He is the founder of HAI-GOS, a system that helps organizations keep people in charge of how they use AI. He's also the president of Yates-AI Public Relations and the host of the Florida Business Forum Podcast. Sam started out on news as a TV anchor and later as a business reporter. Before building his own public relations"
+    },
+    {
+      "start": 30,
+      "text": "firm in Stuart, Florida. What makes Mr. Yates particularly interesting is his view that AI is a leadership question, not just a technology question. The real issue isn't whether AI can make a recommendation, it's who is responsible for checking it and deciding what happens next. Mr. Yates, welcome to the show. Anything I missed? No, I think you covered it quite well, Justin, and I want to say thank you for having me here. I've been watching the program quite a bit and I'm honored"
+    },
+    {
+      "start": 60,
+      "text": "to be with you and the guests that have been on before me at some high standards there. I'm a little nervous as a reporter, but no, I'm glad to be here. Certainly, thank you for having me. No, no, we're truly grateful for you and this special appearance because I think we're really going to enjoy this one because the interesting question is AI already could turn up in a lot of tools that a team already uses, whether they know it or not. And that raises a practical question, right? Who checks its work and owns those"
+    },
+    {
+      "start": 90,
+      "text": "decisions, so to say. You listen right now, everything that's gone on in the last week, there hasn't been a day that's gone by that someone hasn't said AI, whether it's Anthropic coming online with, you know, a trillion-dollar valuation or airport shutdowns or a ground stop. Everything that's going on, people are afraid of things being hacked. And that word, AI, artificial intelligence, keeps popping up over and over and over again. But you touched on the one thing that is missing."
+    },
+    {
+      "start": 120,
+      "text": "Our media, no one is really talking about the human factor. It's all about AI. But if we don't have that human factor in there, AI is going to govern us rather than we governing the AI, the artificial intelligence. We need a shift in some of the discussion, policies and practices, because let's get the human back in this. AI is going to be there and it's growing, but let's get the human in to control it. Exactly. And that's an interesting point."
+    },
+    {
+      "start": 150,
+      "text": "Right? Exactly that short and concise phrase, right? If we don't govern AI, AI is going to govern us. And I don't think people understand the gravity of those words, as you mentioned. And, you know, and we're going to we're going to jump into all of that, too. You know, the solutions provided by your services and whatnot. But first, it's to frame things for the audience. Do you mind, you know, if we got your your hero's journey, more or less, where did you start? What was the path, more or less, that led you from the newsroom to AI governance? That's going to go beyond into the future."
+    },
+    {
+      "start": 180,
+      "text": "It's somewhat of a tragic story. So apologize if I get a little teary eye, because my wife was a kidney patient. She had end stage renal failure, which meant that it was a one way road that she was on with no off ramps. It was going to eventually be that she would pass away. During a five year period, she went from prior to"
+    },
+    {
+      "start": 210,
+      "text": "being sick, a marathon runner. We ran all over the United States. We were planning to be in Ireland and run there. And she got sick, went into the hospital, unknown what was going on and exited the hospital with, hi, Mrs. Yates, you have kidney issues. We're going to begin some different treatments to keep you off dialysis. That was the goal. We don't want, she did not want to start dialysis, but ultimately because of the decline in health, she did."
+    },
+    {
+      "start": 240,
+      "text": "The last two years of her life, she had extensive dialysis treatment and she came home from one of the clinics one day and said, Yady, she called me Yady because her father was like, you're going to marry this guy that's on television. He's going to be a Yady vision. Can you live? And she's like, yeah, dad, I can't. And so, uh, so my affectionate nickname from my wife was Yady or Yady vision. Yady, I can't stand going into those clinics anymore."
+    },
+    {
+      "start": 270,
+      "text": "People are there. I talk to them. I get to know them and they die. It's so depressing. And at that time being self-employed, I was thinking I've got to do something and I knew it was going to be expensive. I learned how to do home dialysis treatment. When I say that the supplies, the machine, she was on a hemodialysis, meaning she had a port into her chest, going into her heart so that"
+    },
+    {
+      "start": 300,
+      "text": "she could receive the dialysis or other chemicals needed to keep her alive. I learned that I administered it. It took me probably two and a half hours to set up the machine, do the testing, warm the dialysis bags so that they would not freeze her to death because you've got something going into your body that needs to be 98.6 degrees. That went from a one day a week regimen to four days a week."
+    },
+    {
+      "start": 330,
+      "text": "During that time, she was in and out of the hospital because her health was constantly declining. Justin, there were a couple of occasions that put me on this path. One in particular was a nurse who walked into the room, looked at her chart and Hey Siri, tell me what the dosage is. This doesn't look right. Siri answered her. And I was like, you'll need to unlock your iPhone first."
+    },
+    {
+      "start": 360,
+      "text": "Siri, that's AI. But it was serious. Another time a doctor came in and was doing the same thing. And I won't say that word. So my phone doesn't react to that because it's heard off. But the doctor requested assistance in her diagnosis because she had different types of illnesses that began to happen in association with the kidney disease. And I politely followed him out of the room and I won't mention his name, but I said to him,"
+    },
+    {
+      "start": 390,
+      "text": "don't ever do that again. If I'm in here and I see you do that again, if I see you do that again, I will report you and I will attempt to make sure that I get your license revoked. And I was, I was serious about it because this is someone's health and a mistake from using AI could need to unlock your iPhone first. I'm going to stop that right now because otherwise"
+    },
+    {
+      "start": 420,
+      "text": "we'll be bothered by it. So it should be. Yeah. And it really talks to even right now, AI, right? It's not ready to get diagnosed. It's nowhere near that. No way. This is a live example. That was my moment of saying as a reporter, I know how to ask questions. I know how to do research in getting into the treatment. It allowed me to keep up to date on everything that was going on in her medical world. And those two instances in particular said to me,"
+    },
+    {
+      "start": 450,
+      "text": "somebody's got to stand up and raise some questions and I began doing that. So I became very well versed in AI, all the latest developments, where it's going, how we need to put that human in the loop. My motto is human first always. And if we don't maintain that we're going to be in trouble. So that's how I got into it. My wife passed away on January 4th at three 33 in my arms."
+    },
+    {
+      "start": 480,
+      "text": "Looked up, gave me a brief kiss, closed her eyes and died. I have a mission to make sure any way that I can, that for her legacy as a medical patient, I do something to raise the awareness of AI. It can do tremendous good and does, but in the wrong hands or not managed properly."
+    },
+    {
+      "start": 510,
+      "text": "It can cause tremendous harm. And that's the fear that I and others who are versed on AI. That's the fear that we have. Excellent. Mr. Yates, first and foremost, my condolences. Truly. That was an incredible story. A journey, your journey. That's still ongoing as well. And you know, the mission behind it. Truly incredible. Thank you. And Justin, I have to say that this was the first time I was able to say it without bursting into tears."
+    },
+    {
+      "start": 540,
+      "text": "It's tough, right? I mean, I'm at a loss for words. There's no words I can say that would remedy the situation, the negligence that occurred. That was an excuse. And that's a prime example of why, you know, AI in certain instances is not the solution. It's never the solution you, as you said, human first, always. And that was the impetus for looking at everything"
+    },
+    {
+      "start": 570,
+      "text": "that's going on in the world of AI. And I would venture to say right now, if I were to say, everyone listening to this program right now, raise your hands. If you want the government to come into your business and tell you how to run your business by telling you, this is a regulation you have to follow. Nobody wants that. So let's do it ourselves. The name, HAI-GOS is a pronunciation of H A I dash"
+    },
+    {
+      "start": 600,
+      "text": "G O S and that stands for human artificial intelligence governance operating system. It sets up thresholds that we need to start, maintain and continue so that AI is under control in our organizations. And the little incident that we had a couple of minutes ago where I mentioned that particular AI device and it popped in, it's here. It's listening all the time, but a lot of people don't realize"
+    },
+    {
+      "start": 630,
+      "text": "how much AI they have going on in their business. It's a tremendous amount. And that's an interesting point, right? Exactly to that, right? Many people don't, especially, you know, for the last recent few years, I feel like, you know, the various tools, platforms, everyone uses AI is integrated in there somehow, you know, whether it be a simple chat to something underlying risk scores, financial data, you name it, medical data, sometimes it really shouldn't be there. You know, how does a team or"
+    },
+    {
+      "start": 660,
+      "text": "individual would you say, you know, small team using maybe a couple tools, surely understand AI that's in there if they don't really understand the extent of the systems and platforms as of recent and control the decisions AI is making. Yeah. And that's, that's an excellent point. So as, as I developed, HAI-GOS and I have to say, I have a partner that writes code, but I enlisted AI cross checked it with several other AIs to make sure that"
+    },
+    {
+      "start": 690,
+      "text": "the code was correct and nothing was incorrect. My partner then went in and manually checked everything. And we used AI to develop a program that my, my partner was just absolutely blown away. It was like, Sam, this would have taken me six to seven months to develop. And here you have it into a modular format that all the modulars, all the modules are connected, not go one, two, three, but atomically connected so that you can go anywhere within the, in the spear."
+    },
+    {
+      "start": 720,
+      "text": "We kept running into a problem. And that was what you just said, those small companies, one, two, maybe a small organization, how can they assess? HAI-GOS can give you an assessment of where you are in the overall scheme based on the score of one to a hundred. And then you can determine if you want to get into that governance system. And I can answer those questions, but that first blush, how do you know what you have? So we set upon developing a new product that we have not totally"
+    },
+    {
+      "start": 750,
+      "text": "rolled it out because, um, we wanted to make sure we incorporated wearables and I'll come back to that, but, uh, it's called AI ERA. What are we in the AI era? Except the ERA in our case stands for artificial intelligence exposure and risk assessment. It's a very simple program that you can answer some questions and you get a risk assessment, or you can."
+    },
+    {
+      "start": 780,
+      "text": "Your data and it will tell you based on certain algorithms and things that happen in your data, what is hidden in there. Or if you have a really sharp IT person, you can plug it in and do a deep dive and it will do everything on your machine. We don't collect anything. It stays on your machine and give you a, an overall. So it's a three process. You can do it any one of those three ways, whichever you're more comfortable with and get an assessment of what your AI risk is."
+    },
+    {
+      "start": 810,
+      "text": "So that, that was the big thing recently because meta glasses, uh, the Cora rings and a whole bunch of other stuff that we had to go back and incorporate in there that people don't even think about those things. Mm. Incredible. Yeah. And it's funny you say those, what are they called or rings too? Cause I recently just purchased one as a gift for a close friend, but admittedly I hadn't really thought of, Hey, this is health data. Right. In my mind, one part of me says understanding the insights for tracking all the state."
+    },
+    {
+      "start": 840,
+      "text": "And that's probably what AI is for. If AI gives me a, let's say misdiagnosis or misinformation, how am I going to check this proprietary data? So to say, so that's, it's very interesting. No words yet. You're at an accident. You're put into the ambulance. The ambulance has a dispatch system that's AI controlled. I'll mention that in a minute, but on the way to the hospital, the paramedics are administering to Justin. Justin's got an AI device on, whether it's your watch, your ring or a pendant or even the"
+    },
+    {
+      "start": 870,
+      "text": "glasses, he's looking and going, I'm going to have to be extra careful. Maybe I don't want to do this. We'll wait till we get to the hospital to do it because what if I do something and then it's documented in AI that AI disagreed with me. So there's so many different little spinoffs on that. Excellent. Yeah. Just to frame it again, right? Once your small organization individual has found AI in their tools or systems. Next question is what to do about it. Right. You just mentioned you built two tools or"
+    },
+    {
+      "start": 900,
+      "text": "perhaps even more, especially for the AI era and the AI exposure and risk assessment, correct? Where it more or less is showing the organization where the AI is used and how exposed you are. So to say, so HAI-GOS. Oh yeah, go ahead. If I had to break that down for a small team, uh, I would give them Monday through Friday assignment on Monday, get together with your other team members, have a discussion on what are we using that's AI and make it a thorough"
+    },
+    {
+      "start": 930,
+      "text": "test, whether it be Claude, uh, whether it be ChatGPT, uh, whatever it might be, write it down. So you've got an idea on it. Ask the staff on Tuesday, what tools are you using individually that you may bring to work or you take work home and you need that PowerPoint presentation. You've got something at home that's AI powered. All of a sudden our data is into the AI system. Check your vendors check with your it providers. Look at the settings and the connections that you have."
+    },
+    {
+      "start": 960,
+      "text": "On those devices, ask questions is AI embedded in this, the example that I mentioned, fire departments by, or any, uh, organization that buys a dispatch system. There's a lot of AI bolted into it already, but when they sell it to you, they're not going to say, Oh, Justin, by the way, we're using AI and forget about that patient that was taken to the wrong hospital. True case taken to a wrong hospital end up dying because the hospital didn't have what AI said."
+    },
+    {
+      "start": 990,
+      "text": "Was at the hospital Thursday, we're up one, two, three Monday, Tuesday, Wednesday, Thursday, go in and flag anything that you see in the system or your people tell you that touches sensitive data, health, finance. If you are an accountant and you're putting things into an AI system, you want your clients exposed to that because one day they're to come and knock on your door. Hey, something's out there on my system. It's your data. This is my 30. No one wants that."
+    },
+    {
+      "start": 1020,
+      "text": "On Friday to close out the week. And I just made a five, a five process day of it, put together some rules. What are you going to allow? What needs review and what are the consequences? If you don't follow those steps in our HAI-GOS program, we call for establishing an AI lead. Any decision can be made, but you need a human be responsible for that decision. Otherwise."
+    },
+    {
+      "start": 1050,
+      "text": "You're not going to get anywhere. Excellent. Very well said. I like that one week example too, because it gives a practical timeline of, Hey, this is not, you know, maybe results might bear, but this is not that difficult, right? You can do this in a week. You might not understand all your systems, your processes, your tools, and all the AI that they use, but put some time and effort. You know, you go from a, you know, organization that may not know as much to a real person or persons who own those decisions. That's incredible. Yeah."
+    },
+    {
+      "start": 1080,
+      "text": "We are a, I have a business and I am putting this product out and I don't want to go into the clients, but it's going to be a healthy program. I'm getting calls from investors, for example, and I haven't accepted any because I don't think I'd need to write out maybe as it scales more. I will. But one of the things that I'm doing absolutely free, because I believe that as anyone could go to our website and take that initial assessment and determine"
+    },
+    {
+      "start": 1110,
+      "text": "where they are in the overall scheme of the HAI-GOS operation real simple. It takes about 10 minutes and it'll give you a report at the end of it on what's going on in your company. And I felt so strongly about making that available to everyone because we have to start educating people about AI. It's just, it can't sit out there and go unnoticed. It's there. It's as you saw on my phone already, it's there. Excellent. So how many, you know, we walked through, you know, what, you know,"
+    },
+    {
+      "start": 1140,
+      "text": "where can you go when you have your AI systems, putting a chart, putting a person in charge of it and what you can do this week? You know, thanks for outlining all those ideas, the incredible system and work and team behind HAI-GOS and all the tools within, you know, as we usually wrap up the show, we like to ask our guests a question. How, if you had any lessons learned, words of wisdom, sage advice, so to say, regardless of topic for the audience, do you have any, anything coming to mind?"
+    },
+    {
+      "start": 1170,
+      "text": "Don't sit idly by and not make decisions. Not making a decision about AI is an admission that you don't know what it is. Make decisions right, wrong or indifferent and document your decisions. I think just like automobiles brought accident attorneys, AI is when we're seeing it already, an increase in lawsuits in AI."
+    },
+    {
+      "start": 1200,
+      "text": "If you think it couldn't happen to you, be prepared for that knock on the door. Here's a telegram, Mr. Yates, to use old-fashioned terms, but it's coming. The legal side of it is coming. So by all means, you've invested in your company, you've invested in your life, protect yourself. Excellent. Well said. Mr. Yates, if people wanted to find you or reach out, learn more about HAI-GOS, the Yates-AI Public Relations, or the Florida Business Forum, where should they go? What should they do? Two web addresses."
+    },
+    {
+      "start": 1230,
+      "text": "The HAI-GOS one is very simple. It's H A I G O S and we'll be adding the AI era to that website shortly. Like I said, we're putting the wearables into it for Yates-AI Public Relations and information about the Florida Business Forum Podcast, www.yatespro.com. And the Florida Business Forum Podcast,"
+    },
+    {
+      "start": 1260,
+      "text": "Google it wherever you would get your podcast from and we're on all the available podcasts. I'm looking forward to Justin to maybe I could talk you into being a guest. Excellent. I would like to see, I mean, Sam, thank you again, truly for coming on the show and, you know, helping us understand on making AI accountability, something people can actually put into practice. Yeah. We really appreciate it. To everyone listening, you know, thank you for spending this time with us. If this one was useful, share it with the one person or persons"
+    },
+    {
+      "start": 1290,
+      "text": "who needed to hear it. Thank you again. Thank you, Justin."
+    }
+  ]
+}

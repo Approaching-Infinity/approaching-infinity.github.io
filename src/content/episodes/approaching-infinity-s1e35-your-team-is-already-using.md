@@ -1,16 +1,19 @@
 ---
-title: "Approaching Infinity S1E35: Your Team Is Already Using Hidden AI: A 5-Day Audit with Sam Yates"
+title: "Your Team Is Already Using Hidden AI: A 5-Day Audit with Sam Yates"
 episodeNumber: 35
-description: "In this episode of Approaching Infinity, host Justin Roopnarine welcomes Sam Yates, Founder & CEO of Human AI Governance Operating System (HAI-GOS), to explore why artificial intelligence is fundamentally a leadership and accountability challenge rather than just a technology upgrade. Drawing from his background in journalism and his personal experience navigating critical healthcare decisions, Sa"
+guest: Sam Yates
+episodeVisuals: [{"src":"/guests/sam-yates-official.webp","alt":"Sam Yates","kind":"portrait"}]
+description: "S1E35. In this episode of Approaching Infinity, host Justin Roopnarine welcomes Sam Yates, Founder & CEO of Human AI Governance Operating System (HAI-GOS), to explore why artificial intelligence is fundamentally a leadership and accountability challenge rather than just a technology upgrade."
 pubDate: 2026-12-02
 duration: "22 min"
 audioUrl: https://anchor.fm/s/aaecdd08/podcast/play/130518208/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438188116-44100-2-0a99c184ededa.mp3
 artwork: https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/28576498/28576498-1793488047582-4f09899aa7d1e.jpg
-listenerSummary: "Drawing from his background in journalism and his personal experience navigating critical healthcare decisions, Sam shares why keeping humans in charge of…"
+listenerQuestion: "Where is your team already using AI, and how could you find out in five days?"
 amazonUrl: https://music.amazon.com/podcasts/26d3fcae-8251-4ec1-a09f-b39bc58819f7/episodes/cac83afa-c49c-4240-9927-d2dedc956c0e/approaching-infinity--approaching-infinity-s1e35-your-team-is-already-using-hidden-ai-a-5day-audit-with-sam-yates
 appleUrl: https://podcasts.apple.com/us/podcast/approaching-infinity-s1e35-your-team-is-already-using/id1641001955?i=1000805265632
 spotifyUrl: https://open.spotify.com/episode/087wniKm560C4QsltAZjLI
 youtubeUrl: https://www.youtube.com/watch?v=BILmo9Kq9Vc
+shareVideoThumbnail: true
 guid: "720097d7-fcc8-4c2b-9d88-816a77e0761d"
 # Imported from the feed. Editorial fields are preserved on later syncs.
 ---

@@ -16,10 +16,23 @@ const episodes = await getEpisodesNewestFirst();
       <h1>All episodes</h1>
       <p>Conversations with founders, investors, operators and veterans about ideas put to work.</p>
     </header>
-    <div class="ep-list">
+    <form class="episode-search" role="search" data-episode-search hidden>
+      <label for="episode-query">Search episodes</label>
+      <div class="episode-search-controls">
+        <input type="search" id="episode-query" name="q" placeholder="Guest, topic or phrase" maxlength="160" aria-describedby="episode-search-help" />
+        <button class="episode-search-submit" type="submit">Search</button>
+        <button class="episode-search-clear" type="button" data-search-clear hidden>Clear</button>
+      </div>
+      <p id="episode-search-help">Includes show notes and available transcripts.</p>
+    </form>
+    <p class="episode-search-status" role="status" data-search-status></p>
+    <div class="ep-list" data-search-results>
       {episodes.map((ep) => (
-        <EpisodeRow episode={ep} />
+        <EpisodeRow episode={ep} searchable />
       ))}
     </div>
   </section>
 </Layout>
+<script>
+  import '../../scripts/episode-archive-search';
+</script>

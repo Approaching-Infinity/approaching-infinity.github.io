@@ -8,6 +8,7 @@ export interface EpisodeSearchEntry {
   title: string;
   details: string;
   passages: SearchPassage[];
+  annotatedStarts?: number[];
 }
 
 const commonWords = new Set('a an and are as at be by did do does for from how i in is it me of on or tell that the this to us was what when where which who why with you your'.split(' '));
@@ -90,7 +91,9 @@ export function searchEpisodes(entries: ReturnType<typeof prepareEpisodeSearch>,
     return [{
       id: entry.id,
       score,
-      excerpt: best ? excerpt(best.text, terms, phrase) : '',
+      excerpt: best?.start !== undefined && entry.annotatedStarts?.includes(best.start)
+        ? 'Read this passage with the editor’s note.'
+        : best ? excerpt(best.text, terms, phrase) : '',
       start: best?.start,
     }];
   }).sort((a, b) => b.score - a.score);

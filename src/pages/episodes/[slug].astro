@@ -1,5 +1,7 @@
 ---
 import { titleCreditsGuest } from '../../lib/episodes';
+import { getEpisodeTranscript } from '../../lib/episode-transcripts';
+import { formatEpisodeTime } from '../../lib/episode-search';
 import Layout from '../../layouts/Layout.astro';
 import { getCollection, render } from 'astro:content';
 import { resolveEpisodeVisuals } from '../../lib/episode-visuals';
@@ -14,6 +16,7 @@ export async function getStaticPaths() {
 const { ep } = Astro.props;
 const { Content } = await render(ep);
 const d = ep.data;
+const transcript = getEpisodeTranscript(ep);
 const showSupport = siteSupport().visible && !d.guestAppearance;
 const showArt = d.guestAppearance ? (await resolveEpisodeVisuals(d.episodeVisuals))[0] : undefined;
 const dateStr = d.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -139,6 +142,19 @@ const platforms = listeningPlatforms.flatMap(platform => {
     <div class="prose episode-show-notes">
       <Content />
     </div>
+
+    {transcript && (
+      <details class="episode-transcript" id="transcript" data-episode-transcript>
+        <summary>Episode transcript</summary>
+        <p>Automatically transcribed from the published audio. Wording may contain errors.</p>
+        {transcript.passages.map(passage => (
+          <p class="episode-transcript-passage" id={`transcript-${passage.start}`}>
+            <time datetime={`PT${passage.start}S`}>{formatEpisodeTime(passage.start)}</time>
+            <span>{passage.text}</span>
+          </p>
+        ))}
+      </details>
+    )}
 
     {showSupport && <section class="episode-tip" aria-labelledby="episode-tip-title">
       <h2 id="episode-tip-title">Enjoyed this episode?</h2>
@@ -281,4 +297,17 @@ const platforms = listeningPlatforms.flatMap(platform => {
       });
     });
   });
+</script>
+
+<script>
+  const transcript = document.querySelector<HTMLDetailsElement>('[data-episode-transcript]');
+  function openTranscriptMatch() {
+    const id = location.hash.slice(1);
+    const match = id.startsWith('transcript') ? document.getElementById(id) : null;
+    if (!transcript || !match || !transcript.contains(match)) return;
+    transcript.open = true;
+    match.scrollIntoView();
+  }
+  openTranscriptMatch();
+  addEventListener('hashchange', openTranscriptMatch);
 </script>

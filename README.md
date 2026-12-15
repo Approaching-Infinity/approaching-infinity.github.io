@@ -56,6 +56,14 @@ Before setting approval flags, update `/privacy/` with the exact provider, appli
 
 Draft article/worksheet source was copied from the October 30 editorial reports. The internal review appendix is excluded. Article and worksheet have reciprocal route links and official CFPB sources. Updates should preserve draft/date/source labels and distinguish outputs from measured outcomes. Owner editorial review precedes publication.
 
+## Episode archive search
+
+The Episodes page searches guest names, titles, show notes and available transcripts. It builds the index from the episode collection and runs keyword search in the visitor’s browser. Feed imports appear in search after the next site build.
+
+Only index transcripts from the show’s published audio. Add `src/content/episode-transcripts/<episode-slug>.json` with the episode’s exact `audioUrl` and a `passages` array of `{ "start": 0, "text": "…" }` entries. Use unique ascending timestamps in seconds. The build omits a transcript when its source URL no longer matches the episode audio. The initial automatic transcripts are for episodes 34 and 35. Review spelling, timestamps and any sensitive passages before publishing new transcripts.
+
+Use a verified individual guest portrait for interview rows on the homepage and in the archive. Record the source in `docs/guest-portrait-sources.json` and store the optimized WebP in `src/assets/guests/`. Reserve video thumbnails for the player and link previews.
+
 ## Build and release
 
 `npm run build` creates static output in `dist/`; no server or API keys ship. Shared canonical and Open Graph URLs derive from the current route and configured `site` URL. Node 22.23.4 PR workflow runs install, behavior tests and production build. Episode RSS synchronization remains unchanged. Refresh from current main and rebuild before any approved merge because automated episode additions may advance it.

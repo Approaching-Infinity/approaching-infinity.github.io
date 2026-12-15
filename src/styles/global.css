@@ -142,7 +142,6 @@
   .episode-transcript p{color:var(--muted);line-height:1.6;margin-block:.8rem}
   .episode-transcript-passage{display:grid;grid-template-columns:3.6rem minmax(0,1fr);gap:.65rem;scroll-margin-top:7rem}
   .episode-transcript time{color:var(--text);font-size:.8rem;font-variant-numeric:tabular-nums}
-  .episode-transcript-passage:target{border-inline-start:2px solid var(--red-hot);padding-inline-start:.6rem}
   @media(max-width:600px){
     .ep{grid-template-columns:2.5rem minmax(0,1fr) 2rem;gap:.65rem;padding-block:1.25rem}
     .ep-no{font-size:1.6rem}

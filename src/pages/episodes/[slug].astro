@@ -1,4 +1,5 @@
 ---
+import { discussesInvesting, notesForTranscript } from '../../lib/transcript-context';
 import { titleCreditsGuest } from '../../lib/episodes';
 import { getEpisodeTranscript } from '../../lib/episode-transcripts';
 import { formatEpisodeTime } from '../../lib/episode-search';
@@ -17,6 +18,8 @@ const { ep } = Astro.props;
 const { Content } = await render(ep);
 const d = ep.data;
 const transcript = getEpisodeTranscript(ep);
+const notes = notesForTranscript(ep.id, transcript?.passages ?? []);
+const investmentDisclosure = notes.size > 0 || discussesInvesting(transcript?.passages ?? [], ep.id);
 const showSupport = siteSupport().visible && !d.guestAppearance;
 const showArt = d.guestAppearance ? (await resolveEpisodeVisuals(d.episodeVisuals))[0] : undefined;
 const dateStr = d.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -139,6 +142,16 @@ const platforms = listeningPlatforms.flatMap(platform => {
       )}
     </div>
 
+    {investmentDisclosure && (
+      <aside class="finance-note" aria-label="Investment disclosure" data-nosnippet>
+        <strong>Investment disclosure</strong>
+        Justin Roopnarine is a partner at Limitless Capital. Speakers share personal views as of the recording date
+        and may hold investments they discuss. This discussion is intended for education only. It is not intended as investment
+        advice or as an offer or solicitation to invest in any security or fund. You can lose your entire
+        investment. Targets and past results do not guarantee future returns.
+      </aside>
+    )}
+
     <div class="prose episode-show-notes">
       <Content />
     </div>
@@ -151,12 +164,24 @@ const platforms = listeningPlatforms.flatMap(platform => {
             ? 'Based on captions supplied with this episode.'
             : 'Automatically transcribed from the published audio.'
         } Wording may contain errors. Check the recording for exact wording, names and numbers.</p>
-        {transcript.passages.map(passage => (
-          <p class="episode-transcript-passage" id={`transcript-${passage.start}`}>
-            <time datetime={`PT${passage.start}S`}>{formatEpisodeTime(passage.start)}</time>
-            <span>{passage.text}</span>
-          </p>
-        ))}
+        {transcript.passages.map(passage => {
+          const note = notes.get(passage.start);
+          return (
+            <div class="transcript-entry" id={`transcript-${passage.start}`}>
+              {note && (
+                <aside class="finance-note" role="note" data-nosnippet>
+                  <strong>Editor’s note</strong>
+                  {note.text}
+                  {note.source && <a href={note.source.href}>{note.source.label}</a>}
+                </aside>
+              )}
+              <p class="episode-transcript-passage">
+                <time datetime={`PT${passage.start}S`}>{formatEpisodeTime(passage.start)}</time>
+                <span data-nosnippet={note ? '' : undefined}>{passage.text}</span>
+              </p>
+            </div>
+          );
+        })}
       </details>
     )}
 
@@ -174,6 +199,24 @@ const platforms = listeningPlatforms.flatMap(platform => {
 </Layout>
 
 <style>
+  .transcript-entry { scroll-margin-top: 7rem; }
+  .transcript-entry:target .episode-transcript-passage {
+    border-inline-start: 2px solid var(--red-hot);
+    padding-inline-start: .6rem;
+  }
+  .finance-note {
+    max-width: 76ch;
+    margin-block: 1rem;
+    padding: .8rem 1rem;
+    border-inline-start: 3px solid var(--red-hot);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: .94rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+  }
+  .finance-note strong { display: block; color: var(--text); }
+  .finance-note a { display: block; width: fit-content; text-decoration: underline; }
   .episode-platforms {
     display: flex;
     align-items: center;

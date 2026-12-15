@@ -1,3 +1,4 @@
+import { notesForTranscript } from '../../lib/transcript-context';
 import { decodeHTML } from 'entities';
 import { getEpisodesNewestFirst } from '../../lib/episodes';
 import { getEpisodeTranscript } from '../../lib/episode-transcripts';
@@ -23,6 +24,8 @@ export async function GET() {
   const episodes = await getEpisodesNewestFirst();
   const index: EpisodeSearchEntry[] = episodes.map(episode => {
     const { data } = episode;
+    const passages = getEpisodeTranscript(episode)?.passages ?? [];
+    const annotatedStarts = [...notesForTranscript(episode.id, passages).keys()];
     const details = [
       data.bonus ? 'Bonus' : `Episode ${data.episodeNumber} S1E${data.episodeNumber}`,
       data.guest, data.guestAppearance?.show, data.guestAppearance?.host,
@@ -30,11 +33,12 @@ export async function GET() {
     ].filter(Boolean).join(' ');
     return {
       id: episode.id,
+      ...(annotatedStarts.length ? { annotatedStarts } : {}),
       title: data.title,
       details,
       passages: [
         ...showNotePassages(episode.body ?? ''),
-        ...(getEpisodeTranscript(episode)?.passages ?? []),
+        ...passages,
       ],
     };
   });

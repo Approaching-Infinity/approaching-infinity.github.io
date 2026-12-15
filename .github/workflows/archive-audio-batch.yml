@@ -1,0 +1,47 @@
+name: Proofread public archive audio
+on:
+  push:
+    branches: ['codex/full-recording-accuracy-20261215']
+    paths:
+      - '.github/workflows/archive-audio-batch.yml'
+      - 'scripts/archive-audio/**'
+permissions:
+  contents: read
+jobs:
+  recognize:
+    if: github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      max-parallel: 13
+      matrix:
+        ids: ['69691361,127087482','72734595,128421831','73446057,128405125','74089950,123154278','74405379,118657860','75849424,106653322','76533083,106348943','82166231,104743661','82737417,97436308','83017816,96430258','94004092,95968016','95759656,95874874','96236305']
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install independent speech recognizer
+        run: |
+          python -m pip install --only-binary=:all: sherpa-onnx==2.0.4 numpy==2.5.5 pynacl==1.6.2
+          if ! command -v ffmpeg >/dev/null; then
+            sudo -n apt-get update -qq
+            sudo -n apt-get install -y --no-install-recommends ffmpeg
+          fi
+          curl --proto '=https' -fsSL --retry 3 --max-time 360 --max-filesize 950000000 -o model.tar.bz2 'https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2'
+          echo '6fc4426b54aa549a0019b8a75b8dea59164e71790a37ac56a045ad57f915f714  model.tar.bz2' | sha256sum -c -
+          tar -xjf model.tar.bz2 sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/{encoder.int8.onnx,decoder.int8.onnx,joiner.int8.onnx,tokens.txt}
+      - name: Process full public recordings
+        env:
+          IDS: ${{ matrix.ids }}
+        run: python scripts/archive-audio/bulk.py sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 "$IDS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recording-${{ strategy.job-index }}
+          path: sealed/*.sealed
+          retention-days: 1
+          if-no-files-found: error

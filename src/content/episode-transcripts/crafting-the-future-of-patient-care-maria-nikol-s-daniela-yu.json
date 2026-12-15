@@ -1,0 +1,398 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/82166231/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F82166231%2F3dbb0e26afdab26716a65e4771fd1e8e.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now, here's your host, Justin Roopnarine."
+    },
+    {
+      "start": 24,
+      "text": "Welcome back to Approaching Infinity, the show where we focus on all things finance, innovation, and technology. Today, I'm pleased to host a special episode today focused on the future of healthcare, featuring Daniela Yusufbekova and Maria Nikol."
+    },
+    {
+      "start": 41,
+      "text": "Daniela has a wealth of experience in the healthcare sector with a focus on value-based healthcare. She is currently a senior consultant for the Value-Based Healthcare Strategy at Pinnacle Healthcare Consulting, and she also has the master's degree in health administration from Florida Atlantic University, called OWLS."
+    },
+    {
+      "start": 58,
+      "text": "Maria has over 14 years of experience in healthcare operations and strategy, and she is also an expert in value-based healthcare. So much hope that she founded and is the current CEO of Revolar Analytics. The technology company provides pricing and other data to value-based healthcare organizations enabling client success."
+    },
+    {
+      "start": 80,
+      "text": "I'm truly honored to have both of you on the show. Did I miss anything? Not on my end, thank you. No problem. Originally, I was referred to you both by Mr. Ryan McMahon. He previously came on the show and enlightened me about the world of value-based healthcare."
+    },
+    {
+      "start": 99,
+      "text": "And from there, we kind of went on a rabbit hole of why isn't this implemented a bit more, what's the strategy look like? And then I was referred to you both. And I'm glad to have you on so we can kind of talk about the future in your eyes of what value-based healthcare looks like, whether it be in the US or throughout the world."
+    },
+    {
+      "start": 116,
+      "text": "But first, if we can do a little bit of background, kind of the hero's journey of how you guys originally started out, you know, got interested in value-based healthcare, progressed and eventually met to where you are today. So, Daniela, would you like to go first about a little bit about the hero's journey yourself?"
+    },
+    {
+      "start": 134,
+      "text": "Sure. Sure. Thank you. I actually had no idea I wanted to have a career in healthcare administration or value-based care. When I was studying in my bachelor's, I was actually working on neuroscience and psychology."
+    },
+    {
+      "start": 151,
+      "text": "But going through my master's program at FAU really opened my eyes to how much opportunity there is to help people within the administration side and just try to make the healthcare system a better system for everybody."
+    },
+    {
+      "start": 167,
+      "text": "So I started an internship during my master's program at Boca Regional Hospital. They're located here in South Florida right by FAU. I was able to work at their, they called it an at-care work plan. So it was an employer funded plan for all of their employees and they wanted to adopt a lot of the new principles that were coming out for value-based healthcare."
+    },
+    {
+      "start": 195,
+      "text": "And then from there, I moved on to a large company called Alidade that is very successful now these days. And they try to get all of these independent positions into ACOs together. So I believe they're in over 30 states now."
+    },
+    {
+      "start": 228,
+      "text": "And yeah, continuously growing. So I was able to be the 11th or 12th employee there, my memory is fading. But I was there very early on and was really able to help put my root of the company and grow with that company."
+    },
+    {
+      "start": 246,
+      "text": "And then from there, I moved on to another local hospital here and I wanted to see if the playbook for ACOs for independent physicians translated into a medical group owned by a hospital. So I worked with Holy Cross Hospital here in Fort Lauderdale, Florida, and they're owned by this trinity company."
+    },
+    {
+      "start": 268,
+      "text": "I was able to work with them to create a clinically integrated network, run their ACO, and also create a super sin, a super clinically integrated network with three other hospitals here in the area. Eventually, we took it national to the trinity level and was able to apply the initiatives in the ACO playbook from independent positions to the hospital to a national level. So that was great experience there."
+    },
+    {
+      "start": 304,
+      "text": "And then from there, I moved to my position where I am now, just trying to get the word out as a senior consultant. You'd be surprised at how many people haven't even heard of accountable care organizations yet, especially in rural America. And just really trying to get the word out and trying to make sure that every primary care provider and every specialist who can participate in these type of arrangements understand the benefit to them and understand the benefit to their patients."
+    },
+    {
+      "start": 333,
+      "text": "Wow, excellent. I'm amazed you were there from the very inception of the affordable, sorry, accountable care organization and then seeing it all throughout how it's spanned over the last what was it, 12 years up until 2020? Yeah, 12 years. That's incredible."
+    },
+    {
+      "start": 350,
+      "text": "Maria, a quick introduction or hero's journey about yourself. Thank you so much. So I actually started developing an interest in healthcare administration when I volunteered at the University of Maryland pharmacy, and there were just so many inefficiencies in the department that I helped to fix."
+    },
+    {
+      "start": 373,
+      "text": "I started my bachelor's degree at University of the Sciences and we had a healthcare administration class and that class focused on not how the system works but specifically the professor focused on how the system does not work."
+    },
+    {
+      "start": 390,
+      "text": "Our term project was identifying a system and revamping the current system as an idea of what we could do different in healthcare and so that's when I started exploring the concept of value based care from there."
+    },
+    {
+      "start": 409,
+      "text": "I started to think about what I wanted to do so I very early on wanted to explore a career in this space and so when I graduated I became a consultant, worked at a consulting firm here in Baltimore, traveled the country doing practice transformation and at that point in time it was the patient centered medical home and not accountable care organizations."
+    },
+    {
+      "start": 433,
+      "text": "I helped do a lot of practice transformation and helping practices across the country understand how to move from the fee for service into more value-based care arrangements even though that term was not yet coined. And then from there I went and wanted to see the different side of the industry so working on the payer side, worked at Care for Blue Cross Blue Shield, developing their patient center medical home program which was one of the largest, most successful programs in the country in value-based care even today."
+    },
+    {
+      "start": 467,
+      "text": "And once that program was kind of robust, had some really good operational efficiencies, I moved on and wanted to join at that point one of the first accountable care organizations in the country and that's where I met Daniela actually at Aladeid."
+    },
+    {
+      "start": 486,
+      "text": "And so worked there for a number of years working on developing playbooks and initiatives in value-based care helping to scale all of the different opportunities that practices across the country had working with a number of ACOs there and as Daniela said they were growing pretty rapidly."
+    },
+    {
+      "start": 507,
+      "text": "Then developed an interest in technology and knew that I wanted to delve deeper and deeper into tech. And so with the boom of multi-payer contracting I knew that managing patients across the different populations whether it be Medicare, Medicaid or commercial patients was necessary as practices didn't only look at one type of patient and they didn't care what insurance that patient had but really managing the entire population."
+    },
+    {
+      "start": 541,
+      "text": "I wanted to develop a performance management tool and at that point COVID hit and some really exciting technologies developed out of that so the implementation of AI, artificial intelligence came out of that and so I knew I needed to see that side of it so I joined an artificial intelligence company, worked there for a little while and then decided that it was time to go out and start my own company, Revelar Analytics and that is what"
+    },
+    {
+      "start": 576,
+      "text": "I'm working on today and with that said, the idea that price transparency and the price transparency rules actually came out in '21 and '22, I knew that that data was something that was very important for providers and understanding what fair market value was, managing that data and value based care contracting is absolutely key."
+    },
+    {
+      "start": 602,
+      "text": "And so these are machine readable files. And so what my team and I have done is developed that machine to be able to read those machine readable files and help provider organizations understand fair market value of their services."
+    },
+    {
+      "start": 618,
+      "text": "Wow. Yeah, that's a great idea. Especially it would be helpful for price transparency, especially when you want to transition away from the fee for service model. One quick question to Alidade, were you guys working on similar value based health care strategy projects or like working together more or less or just in different departments kind of just going about at the same angle of like how value based health care should be applied?"
+    },
+    {
+      "start": 646,
+      "text": "So we are paths definitely crossed. We were in different roles and Maria, correct me if I'm wrong. I think you were working a lot with like facility building facilities, floor cards and workflows and pathways so that we can build a network of excellence, you know, for our ACOs."
+    },
+    {
+      "start": 669,
+      "text": "And you were working with multiple ACOs across the country. I was working predominantly with our Florida ACOs and I was doing a lot of like management of the practice transformation team, boots on the ground, executive director work."
+    },
+    {
+      "start": 687,
+      "text": "So I would constantly ask Maria for her subject matter expertise on like how to build networks and what the data look like. Am I missing anything Maria? I mean, I think you might have better memory than me right now. Yeah, no, that's exactly right. So I worked with practices across the country and taking best practices from one market into a different market."
+    },
+    {
+      "start": 708,
+      "text": "So if it worked in Kansas, then perhaps it would work elsewhere as well. And so I would take those best practices and make sure that everybody knew what others were doing across the country and helping scale. And on that note too, throughout your many years, both in value-based healthcare efforts, what are kind of some of those best practices or lessons learned?"
+    },
+    {
+      "start": 732,
+      "text": "What I want to get towards is like, why should someone, I guess, why should someone learn and want to be treated via value-based healthcare rather than the current fee for service model, so to say? Why is it better? And how has the evolution of value-based healthcare kind of progressed over the last 10 years, your guys' opinions?"
+    },
+    {
+      "start": 754,
+      "text": "So I think, I think unfortunately, patient engagement and education has probably been the thing that we've been lacking the most in value-based care. But I know that it's extremely important and it's something that we're coming around to doing a lot more patient engagement now."
+    },
+    {
+      "start": 777,
+      "text": "There's patient engagement initiatives for like these new models such as ACO Reach. There's, you know, they have a new program where, you know, it's called beneficiary incentives where you can give a patient or a beneficiary an incentive to go ahead and do those preventative care and have that educational conversation with your provider."
+    },
+    {
+      "start": 796,
+      "text": "So we're coming around all of that right now, but I think it's definitely something that we need to be focused a little bit more on, educating the patient on why it's so important that we're moving to this value-based care journey. Instead of these physicians having, I call it the fee-for-service hamster wheel, you know, you get paid for how many patients you see and how effective could it possibly be if you're seeing 30 to 40 patients a day for a few minutes each."
+    },
+    {
+      "start": 824,
+      "text": "You know, if you really want to practice the medicine, the way that you were taught in school and the way that you imagined it would be when you were, you know, practicing in a school school and I've had this conversation with many physicians. They didn't think it was going to be a transactional world."
+    },
+    {
+      "start": 844,
+      "text": "You know, they thought, \"Oh, I really want to get in. I really want to take care of my patients. I want to study these cases and I want to help them.\" I mean, most physicians that I've spoken to get into the becoming a provider or a physician because they want to help people. And it's really hard to do that when you're running from room to room just trying to make ends meet."
+    },
+    {
+      "start": 865,
+      "text": "So I think it's important that we move towards value-based care and it's important that we're I don't know, relaying that message in that way so that people can understand, okay, it's going to be a little bit rocky, especially as we try to figure out compensation and quality measures and everything, but it's the right direction to move into because we want to focus more on quality of your care versus quantity of your care."
+    },
+    {
+      "start": 894,
+      "text": "Oh, agreed. Marie, any answer? So the way that our current healthcare system is not necessarily working today, it's completely unsustainable. Care costs are continuing to rise exponentially year over year and the quality of care has been decreasing."
+    },
+    {
+      "start": 913,
+      "text": "So something has to change and part of that change is the value-based care world. And when I started my career, most conversations that I had, nobody knew what value-based care was and today a lot of physicians and a lot of organizations are moving into that or at least have heard of the concepts, which is very exciting."
+    },
+    {
+      "start": 938,
+      "text": "And so you asked about what needs to happen. I think Daniela hit it. Yes, more or less the path forward. Exactly the path forward. Physician engagement and patient engagement are absolutely key tenets and fortunately, a lot of organizations will sign up for a value-based care contract at the administration level without necessarily engaging those individuals that are going to be doing the actual work, whether it's the patient or the physician."
+    },
+    {
+      "start": 970,
+      "text": "And so I think one of the key aspects is physician and patient engagement. Agreed. I know when Ryan was on, we talked about there were issues with record keeping between hospitals and there were some difficulty there, but I agreed that patient and physician outreach has to be a major component."
+    },
+    {
+      "start": 987,
+      "text": "If no one regardless of either patient or physician doesn't know about the Valley Base Health Care model, that might impede the adoption of it. On that note too, most of my medical care used to be throughout the military and the Department of Veterans Affairs and throughout that process, we received care."
+    },
+    {
+      "start": 1013,
+      "text": "Patients were kept very accurately, but I believe it was done in the most expensive way possible. I don't know if it was just a military thing or not just the way things were, but needless to say, after getting out and learning about Valley Base Health Care, I talked to some guys who were also transitioning and this was the first time they were hearing about this and like, \"This is amazing."
+    },
+    {
+      "start": 1035,
+      "text": "Why didn't we have this in the military?\" The issue they ran into when they were getting out or seeking treatment is like, \"Okay, how do I know I'm getting Valley Base Health Care? Where do I go? Who do I talk to? What do I search Valley Base Health Care Hospital near me?\""
+    },
+    {
+      "start": 1052,
+      "text": "Could you touch on maybe some of the points of like, \"All right, if someone wants to explicitly seek Valley Base Health Care or reach out to an accountable care organization and see how that works, where would they go? What should they do?\" I think this is probably a little bit more difficult to answer."
+    },
+    {
+      "start": 1071,
+      "text": "I think if you have a great relationship with your provider and you feel like you're being heard and you're able to have a conversation with them and they're addressing all of your needs, then even if they're not part of an accountable care organization, they're probably practicing Valley Base Care themselves, just with having that relationship with your patient and being able to provide the time that they need and looking at their entire picture of healthcare, not just they came in for a diabetes checkup and that's all the provider cares"
+    },
+    {
+      "start": 1104,
+      "text": "about. They care about the entire health of that patient and they try to coordinate the care as much as possible to get those quality measures and reduce waste. I think that Medicare has had a strategic refresh for their plan for the next decade, which was released a couple years ago, that by 2030, all providers that are billing Medicare need to have an accountable care relationship with quality and cost in their billings."
+    },
+    {
+      "start": 1141,
+      "text": "So if you bill Medicare by 2030, you're going to be held to certain standards in order to have some sort of quality-based component or accountable care component to your practice and to your billing. So I think even if you're not technically in an accountable care organization, which I believe every primary care provider should be in one, eventually Medicare is going to get you there."
+    },
+    {
+      "start": 1165,
+      "text": "And then a lot of the times the commercial payers or the private payers follow suit to Medicare. So the whole system is slowly transitioning there. I think that if you're a patient and it could be very difficult for people who don't work in healthcare, who don't understand how the billing works, who don't understand how maybe value-based care could be intertwined within the practice."
+    },
+    {
+      "start": 1190,
+      "text": "But if you feel like you have that good personal relationship with a provider, chances are you're probably practicing some sort of value-based care with your provider. The other thing that you could always ask is, if you already have an established provider, ask them, are you part of an accountable care organization?"
+    },
+    {
+      "start": 1209,
+      "text": "Are you part of some other model that prioritizes, it's patient-centric, it prioritizes my quality method? Excellent. Marie, any insights? Yeah, so I think as long as the patient is receiving the tenets of value-based care, that should be kind of the focus, regardless of whether they know specifically that they're a part of the name of a value-based care organization."
+    },
+    {
+      "start": 1240,
+      "text": "As Daniela said, most providers are going to be moving towards that value-based care arena by 2030 since both Medicare patients are required to basically be in one by 2030 or that providers are required to be in one by 2030."
+    },
+    {
+      "start": 1257,
+      "text": "Most commercial plans will also be moving towards that. I know they're encouraging providers to be in value-based care contracts even today. And so with that being said, looking at how you're receiving care, making sure that you have a really good relationship with your provider, ensuring that you have access to care, ensuring you have access to good primary care is going to be an absolute key tenant to that."
+    },
+    {
+      "start": 1284,
+      "text": "A lot of these other programs that surround it, ensuring that it's not just the 10 minute visit with the PCP on an annual basis, but rather that ongoing care is absolutely going to be instrumental. So whether it's engaging in a chronic care management program, if a patient is in the hospital receiving a transitional care management visit after the fact, and ensuring that there is a number that you can call and not always visiting the emergency room when there is an exacerbation of a chronic illness."
+    },
+    {
+      "start": 1315,
+      "text": "I agree. Yeah, I definitely believe. I didn't realize by 2030, Medicare would be adopting these value-based health care strategies, and that would be a definitely good mandate for driving force to spur or get the rest of the industry into gear."
+    },
+    {
+      "start": 1332,
+      "text": "But regardless, I agree. If you're receiving good primary care, like you mentioned, you have a good relationship. You know what resources are available, and generally promoting good health equity. I believe that's a good way forward as well."
+    },
+    {
+      "start": 1349,
+      "text": "To caveat off of that, I know we talked about the challenges briefly. If you don't mind, Maria, maybe you can give us a success story of how you outlined, drew out a value-based or accountable care organization strategy."
+    },
+    {
+      "start": 1366,
+      "text": "Started it off initially, tested it, built it out, developed, and now how it's been applied to date, so to say, essentially just an overview of a value-based health care strategy that has been a success. Yeah, absolutely. So, value-based care strategy has to start at first with the contracting process and making sure that whether you're in a Medicare ACO, MSSP ACO, ACO REACH, or alternatively if you are in a commercial value-based care contract, ensuring that the contract terms are aligned, knowing that your organization is being measured and that contract is set"
+    },
+    {
+      "start": 1404,
+      "text": "up for success is an absolute first step. You have to know what is being measured and how it's being measured. And then once you know what is being measured and how it's being measured, having access to data and transparency from that payer and obviously with Medicare, it is a lot easier to get the data."
+    },
+    {
+      "start": 1426,
+      "text": "That data comes on a monthly basis in a CCLF file. So there is that at least transparency with commercial payers. Because it is a little bit more difficult to receive that data and have that visibility. So unless you have visibility into your performance, it's impossible to build a successful program."
+    },
+    {
+      "start": 1447,
+      "text": "So let's say that you've... Just to confirm, sorry, when you say measure, you are measuring, is it based on basically the value to the patient? Is it based on cost or how do you define value? Is it based on the condition? Great question."
+    },
+    {
+      "start": 1464,
+      "text": "Well, it depends on the type of program that you're in, whether you're a primary care provider or you're a specialist. So in many instances, there's key performance indicators that are going to be used to measure how successful somebody is and whether it's looking at the reduction in emergency room visits for readmissions, total cost of care, or quality metrics that are mandated by that plan."
+    },
+    {
+      "start": 1492,
+      "text": "Danielle, do you have any success story? Perhaps in the value-based health care strategy we're able to implement and kind of the results from that while I get Maria back in here. It looks like she logged back in."
+    },
+    {
+      "start": 1509,
+      "text": "But I mean, I think when it comes to success stories and strategy, it heavily relies on the data and the analytics. We you know, one between trying to figure out the measures that are successful for both the providers, physicians, practices and their patients and just making sure that we're tracking them."
+    },
+    {
+      "start": 1533,
+      "text": "So if I had to think, you know, off the top of my head of a success story, I would say back in Holy Cross, we had this one issue with a lot of our patients that were experiencing falls and we were trying to figure out, okay, is it like a community resource that we could implement?"
+    },
+    {
+      "start": 1555,
+      "text": "And of course, we saw this trend happening because we were able to get all of the physicians in a room together and have this great physician engagement and then it was backed up by data. You know, we could show them out of all of these patients, these many people had falls within like a last six months. You know, they had an ER visit for a fall within these last six months. So looking at that data and being able to trend it out and figure out why is this happening? Is it something that's happening in their homes? Is it post-surgery patients doing a little bit of a deep dive and analysis on these patients? And we implemented a program"
+    },
+    {
+      "start": 1591,
+      "text": "where any time a patient is post-surgery that we would provide physical therapy services in the home instead of having the patient trying to come back to the hospital. And it dramatically helped our results. So it's something as simple as that. I know that there's some billing and some other things that are tied to it, but being able to identify that workflow through the data and then figure out a solution that works for everybody. Getting the first few physical"
+    },
+    {
+      "start": 1624,
+      "text": "therapy appointments to be at home instead of in hospital, we were able to prevent a lot of these future falls. And, you know, preventing future falls prevents people from going back to the emergency room for a readmission. And then it's a better quality of care for a patient. I'm not sure very many patients enjoy being in the emergency room, right? Or enjoy falling. So, so it's better coordination for everybody. That's a truly great success story. Actually, yeah, it's completely data driven. Like you were able to find a problem, address it or collect the"
+    },
+    {
+      "start": 1658,
+      "text": "data, find a resolution, create a new workflow and now the process has been forever changed for the better. So thank you for sharing that. That's incredible. Maria, I know we had a quick disconnection. Are you able to finish your thoughts from before? Yeah, absolutely. So as I was saying, I think Daniela picked it up right where I left off. So that was really perfect."
+    },
+    {
+      "start": 1684,
+      "text": "Once a contract is negotiated and you know what is being measured, it's really important to then identify the initiatives and figure out what next steps you're going to be taking as an organization to be successful in your value-based care contract and have an annual strategy."
+    },
+    {
+      "start": 1706,
+      "text": "So I don't have an exact patient story. However, as Daniela alluded to, looking at emergency room visits is absolutely key. And so I'll share an example. A lot of value-based care organizations start with the reduction in emergency room visits. And so the key example is most organizations that I've worked with have had that challenge. And so what they've done is figure out an initiative to reach out to patients, bring them back into the"
+    },
+    {
+      "start": 1741,
+      "text": "office and provide that education that we're here for you, we're here to support you. And actually, a patient story does come to mind. There was a frequent flyer that was going to the emergency room over 50 times a year, which I think averages out to about every third day. So we'd reached out to them and asked them specifically, \"Why are you going? You have a primary care provider that you could see instead. We're here to support you. What can we"
+    },
+    {
+      "start": 1774,
+      "text": "do to help?\" And the response that we got was actually that they had a really good relationship with their emergency room physician, and that's why they went there. So a lot of these frequent flyers end up actually developing a good relationship with the emergency room, which is obviously not the key in value-based care. And so we were able to bring them back successfully into the outpatient setting and get them healthy and reduce their emergency room utilization."
+    },
+    {
+      "start": 1807,
+      "text": "Yeah, I'm glad they had a good relationship, but probably not the most efficient method, but no regardless. Thank you for sharing that. That's a good turnaround. I'm getting them back to just regular outpatient care and providing the support they need. I want to more or less touch on kind of what it looks like in the future. Like Danielle, if you have any thoughts on your current work, what you plan to do in the next a couple of years to address value-based health healthcare challenges or solutions, perhaps talking to the world, maybe your data"
+    },
+    {
+      "start": 1842,
+      "text": "or other technology that helps facilitate your work as well. Yeah. So I think it's a really exciting time in value-based care. You know, we've been practicing accountable care organizations for the last 12 years. And, you know, I mentioned or I referenced earlier in our conversation, CMS strategic plan for the next decade, and they really want to focus on health equity and making sure that this model doesn't just work for,"
+    },
+    {
+      "start": 1874,
+      "text": "you know, healthier urban areas that it's working across the country. So really focusing on rural healthcare. And they have their own set of challenges, you know, maybe not enough providers are available, or they don't have the right technology to be able to provide the services for patients. A lot of the times patients are ending up in either urgent clinics, emergency rooms, just because it's the closest thing to them. And the closest other provider is an hour drive"
+    },
+    {
+      "start": 1907,
+      "text": "and they don't have the transportation. So there's definitely a lot of social determinants of health, I would say is going to be a big keyword over the next decade that we're focusing on. And I think that's all going to be driven by data. You know, we really need to figure out where the pockets are of the patients who need the most care and how to coordinate that care. And we're in a time where technology is a wonderful thing to be able to provide those touch bases in any kind of telehealth"
+    },
+    {
+      "start": 1942,
+      "text": "that could potentially help these patients who are very remote. We just need to figure out the best way to do that. And the best way, you know, that it kind of makes the patient happy, the provider happy, and unfortunately, the insurance company happy, right? So we need to figure out a way that to fund everything. And also that it's not ever going to replace face-to-face care, that's for sure, but it could help supplement it in places where we don't have that consistent"
+    },
+    {
+      "start": 1977,
+      "text": "face-to-face care. So I think, you know, really focusing on health equity. And then another, just like a second tier of what I think we will be focusing on a lot over the next 10 years or so is going to be certain chronic conditions. I think over the last 12 years, we've been focusing a lot on primary care providers, making them a quarterback of care, getting them to, you know, getting them a seat at the table to make sure that they understand that we are here to support them. They have a voice and these models are predominantly"
+    },
+    {
+      "start": 2013,
+      "text": "around primary care. You know, you can only get attribution in one of these models. I mean, you are accountable for that patient care if you are a primary care specialty. Now, what that's done, I think is kind of alienated the relationship between primary care and specialists."
+    },
+    {
+      "start": 2030,
+      "text": "And now they have a lot of other models that are based around specialty care. For example, there's a CKCC, chronic kidney disease for ESRD and dialysis patients. There's an oncology model. So there's a little bit of what I call a war of attribution happening."
+    },
+    {
+      "start": 2047,
+      "text": "Does this patient still get coordinated by their primary care, even if they are end stage renal patient? And how do they coordinate? Who's going to be taking the predominant amount of care of that patient? How is that going to be reimbursed? So I think really trying to figure out the balance and how specialists and primary cares can come back and both have seats at the table and work together is going to be a really interesting strategy pathway that we're going to be walking into for the next 10 years. And I mean, I think it's all doable."
+    },
+    {
+      "start": 2081,
+      "text": "I think it's all wonderful. I just think that it's going to take a lot of us getting into a room and having a few think tank meetings about it to figure out what the best model is in order to accommodate all of that. Yeah, thanks for that great outline. That's a good point to touch on too, creating a balance, so to say, so that I guess everyone's satisfied in the best way to the road health equity general. So that would definitely be a good think tank. And I'm sure with your experience, you'll definitely find the data, the right path, and hopefully the correct"
+    },
+    {
+      "start": 2115,
+      "text": "solution. Maria, same question to you. Any, your current work, future work, anything relating to data or technology and how you personally apply it to value-based healthcare and related? Yeah, absolutely. So I would absolutely agree with Daniela that social determinants of health is going to be a key driver over the next 10 years and has started to emerge more recently, as we know."
+    },
+    {
+      "start": 2142,
+      "text": "The other aspect, obviously, is understanding price transparency is going to be key and understanding where the value is, tying it to price as well as quality is going to be an absolute key tenant. Agree with Daniela, specialist engagement is going to be another absolute key driver in developing a model that actually works. And this specialist actually able to understand is going to be key. Again, going back to my comment about physician engagement and specialist"
+    },
+    {
+      "start": 2177,
+      "text": "engagement. If they don't understand it, they are not going to engage with it and it's not going to be successful. So having an understanding of the cost drivers as well as how they might be able to impact those costs as well as engaging in accountable care organizations or in value-based care arrangements and engaging specialists in those arrangements is going to be important."
+    },
+    {
+      "start": 2201,
+      "text": "And then one area that we have not touched today which we can explore perhaps at a future date is the use of artificial intelligence in identifying waste in value-based care models. I think it's going to be an interesting avenue to value-based care arrangements and the future. I know there's a lot of AI models out there right now but developing one and leveraging it for identification of waste in value-based care I think is going to be an interesting application. I completely"
+    },
+    {
+      "start": 2237,
+      "text": "agree. Once I'm sure you guys have the 10 plus years of data and then once you guys have more data focused on that problem set I'm sure once it's all I guess laid out with various models testing them and then the AI model could probably be implemented and learn from what's basically occurred what's wrong but we can definitely talk to that. That's an incredible topic as well that we should also focus on perhaps in a future episode. I guess just to wrap it up you guys have any"
+    },
+    {
+      "start": 2270,
+      "text": "final closing thoughts regarding value-based health care, world care organizations, the future. In that case, I kind of like to do this thing with my guests where it's any comment, piece of advice regardless of topic you want to leave with our listeners. Marie, do you have anything for just general advice, comments, anything regardless of topic you want to leave for our listeners? A lot of people talk about the passions, why they do it. Just anything regardless of topic."
+    },
+    {
+      "start": 2300,
+      "text": "Sure. I think putting the patient first and doing what's right for the patient. Excellent. Danielle, same question to you. Any piece of advice, topic regardless. Any comment or piece of advice regardless of topic? I think for all the students out there, I would probably say try to network as much as possible. Take as many internships to figure out what field you like. I'm a big believer in that. I would have never stepped into the realm of value-based care if I didn't learn about it through an internship."
+    },
+    {
+      "start": 2333,
+      "text": "So, you know, definitely keep your mind open. Try to find as many different possibilities as possible to figure out what you like and what your journey is going to be. And if you are interested in, you know, health care administration or anything to do with health care, really understanding value-based care is important because it's here to say it's the future."
+    },
+    {
+      "start": 2358,
+      "text": "I don't, it's been through, I think, three different administrations and it's not going away. So, you know, really familiar, familiarize yourself with it. Excellently said. Danielle, if our listeners wanted to reach out to you or learn more about value-based health care and the work you do, where should they get, what should they do?"
+    },
+    {
+      "start": 2381,
+      "text": "Yeah, they can email me. I know my name's a little bit long, but it's my first initial and my last name. You can also find me on askphc.com. They have a little about me and they have the whole team listed there. So if you just go, it's askphc.com and you should be able to find us. And there's also like a comment form and you can ask for me. And of course you can also look me"
+    },
+    {
+      "start": 2413,
+      "text": "up on LinkedIn. But if anybody wants to reach out and talk about value-based care, I'm more than happy to have that conversation. Thanks. And Maria, same question to you. If anyone, for any of you listeners want to reach out, where should they go? What should they do if they want? Yeah. So revelartanalytics.com is our website, R-E-V-E-L-A-R. Awesome. I want to, again, thank you both for joining me on this show. It was excellent to reiterate and hit home some of the topics about value-based healthcare, the challenges, the way forward, and currently that's what's going on"
+    },
+    {
+      "start": 2450,
+      "text": "at the tip of the spear, so to say, in this field. Once again, thank you to all the listeners tuning in, and I hope you enjoyed another episode of the Approaching Infinity show. Thanks."
+    },
+    {
+      "start": 2467,
+      "text": "Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes, and feel free to reach out directly on LinkedIn @justinroupenereen on Instagram @JRLive7 or Twitter @justin_777_"
+    }
+  ]
+}

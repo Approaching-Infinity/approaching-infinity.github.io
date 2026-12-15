@@ -146,7 +146,11 @@ const platforms = listeningPlatforms.flatMap(platform => {
     {transcript && (
       <details class="episode-transcript" id="transcript" data-episode-transcript>
         <summary>Episode transcript</summary>
-        <p>Automatically transcribed from the published audio. Wording may contain errors.</p>
+        <p>{
+          transcript.source === 'feed-captions'
+            ? 'Based on captions supplied with this episode.'
+            : 'Automatically transcribed from the published audio.'
+        } Wording may contain errors. Check the recording for exact wording, names and numbers.</p>
         {transcript.passages.map(passage => (
           <p class="episode-transcript-passage" id={`transcript-${passage.start}`}>
             <time datetime={`PT${passage.start}S`}>{formatEpisodeTime(passage.start)}</time>

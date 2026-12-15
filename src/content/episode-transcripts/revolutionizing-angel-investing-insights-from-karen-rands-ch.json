@@ -1,0 +1,318 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/72734595/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F72734595%2Ff0ef0ed91c6d30522fcae113debb1a66.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now, here's your host, Justin Roopnarine."
+    },
+    {
+      "start": 22,
+      "text": "Hey, good morning, everybody, and welcome back to the Approaching Infinity podcast, where you discuss all things finance, innovation, and technology. I'm very blessed today to have a special guest, Ms. Karen Rands, who is a best-selling author, the writer of Inside Secrets to Angel Investing, and a leader in the Compassionate Capitalist Movement, also a podcast radio host at the Compassionate Capitalist Radio Show, and the president at Cougarin Capital Holdings. Karen, thank you for joining us on the show. Anything else I missed?"
+    },
+    {
+      "start": 59,
+      "text": "No, that sounds great. That pretty much hits all the high spots, Justin. Thank you so much. I'm excited to be here. Of course. Now we're glad to have you. Myself and Karen, we met a few days ago. We had a very good phone call more or less about venture capital, and I was able to ask a bunch of questions that I was pondering on my mind on the topic. And I thought it'd be great for the audience here to just go along with those similar questions. So if you don't mind, do you mind hopping into it? Might as well, let's start off with explaining a little bit about the compassion capitalist movement, if you don't mind. Sure thing. So the basics,"
+    },
+    {
+      "start": 94,
+      "text": "I'll start with the definition and then sort of how I felt led to put this out that I was going to start this movement. So the definition of it is the original sort of firm that I came up with a decade plus ago was it's somebody that invests time, knowledge, resources, and money into entrepreneur endeavors to bring innovation in the market, create jobs, and create wealth for all those involved. And it really was born of my first initial conversations with angel investors"
+    },
+    {
+      "start": 133,
+      "text": "when I discovered angel investing was a thing. It was after I had left my corporate job and thought all the money was banks and VCs and had never heard of angel investing. And I met these angels and I would ask them, how did they get started? Why did they do it? That kind of a thing."
+    },
+    {
+      "start": 151,
+      "text": "In all cases, it was they wanted to make money. That's the capitalist side. And then the compassion side was because they wanted their money to have an impact. And so a lot of times people think impact, impact investing. And so that's where you're investing in things that are bringing clean water to the real countries or trying to solve our crisis in America with poverty, things that kind of an impact. But really when you are investing in an innovation that's going to solve a problem or move the ball forward in technology to some degree,"
+    },
+    {
+      "start": 187,
+      "text": "then that is having an impact because it's the continuum of our progress as a society in a positive way. And so I had started adopted that name on my title of my card, I would say compassionate capitalist and stuff like that. And then when the great recession happened, then I noticed that in my, I was running an angel investor group at the time, the network of business angels and investors. And my, a lot of my investors basically still have plenty of money."
+    },
+    {
+      "start": 219,
+      "text": "They, they, you know, some of them didn't have time because they were running their own companies and stuff, but they had their money sitting on the sidelines out of uncertainty. And I said, you really need to, my, my thing, my thought process was you've got to put your money to work because where jobs are created, where we move our economy forward is at those very early stage companies that grow up to become bigger companies with more jobs and then ripple effective revenues that they spend and their employees spend and all of that kind of stuff. And so,"
+    },
+    {
+      "start": 254,
+      "text": "I, I had my radio show at the time was called spec talk radio because we were doing a very large private equity conference, Southeast private equity conference. And I renamed it the compassionate capitalist radio show because I wanted this to be a central thesis that says people that have that discretionary investment income can have a direct impact in their local community and the larger community, whatever it is. And so I started that then as I came out with the book, which is the how to insight secrets to angel investing, the how to the would you should"
+    },
+    {
+      "start": 289,
+      "text": "you could you be an angel investor, I decided that I really needed to create it as a movement because there had been so much misinformation and lack of information and lack of awareness that you could even invest in entrepreneurs that I had to do something that was like a movement for people to wake up and say, wait, I want to I want my money to have an impact. And I discovered that compassion side is actually tied to the emotional benefit of investing in entrepreneurs. There's a great emotional benefit of feeling of accomplishment, the feeling of impact, the feeling of contribution,"
+    },
+    {
+      "start": 322,
+      "text": "the feeling of an excitement and joy of watching things grow that I hadn't really understood because you know it's about the making money. And if you google it, you just google it or go to chat GPT whichever way you want to do and you can say angel investing, return on investment compared to real estate and stock and you're going to get back, it's three times more profitable. And so the movement had to start in order for people to understand that they could make more money at this if they just learned how to do it and they would feel great doing it. And so compassion"
+    },
+    {
+      "start": 359,
+      "text": "became finding the passion of an entrepreneur that you really like share that passion. So the passion of the company because the other ones are lots of words, right? And so it really gets down to the basics of the motivation is to share a passion of something your entrepreneur is doing. So that's the compassion, company passion, and then capitalist making money doing it. So there it is in a full circle for you, Justin. I love it. No, that's great. I completely wholeheartedly agree. The idea"
+    },
+    {
+      "start": 391,
+      "text": "of an investor goes out there, they do want to make money, but at the same time when they're supporting a founder or a cause, a passion, and that causes a positive impact in society, there's a rewarding aspect to that. I think there's numerous examples today, but I wanted to also touch on a few points to how you initially got your start off. I know it was in the IBM Angel Investing Team and you held your feet to the fire. You learned really fast. You became a great leader. Well, I guess leader is a great term, but became very good at due diligence,"
+    },
+    {
+      "start": 427,
+      "text": "is what I'm trying to say. So I want to expound on like, \"Hey, how did you first start off with due diligence on certain of these startups or founders or investments?\" It kind of how it grew along the way. What do you look for in an investment and from due diligence perspective, and what are some red flags? Okay, so when I was at IBM, the official title was Complex Opportunity Business Manager. There's COBM. That was a tongue twister. That's because the dotcoms and all of this innovation that was happening in 1998, 1999 timeframe, I think I started that job"
+    },
+    {
+      "start": 465,
+      "text": "in like 1997, were complex. They were solving problems, inventing new ways of doing things. IBM wanted to be able to manage those opportunities and get that business. The idea was assessing what their business model was, what resources did they need, did they have. And at that time it was primarily because of IBM, it was the technology side of things. So did they have the technology blueprint to succeed? Not as much about the, as I came to learn,"
+    },
+    {
+      "start": 501,
+      "text": "it was less about the team and the go-to-market. I had to learn that really kind of, I was blessed, doors open up, doors close and doors open up and you walk through one and go into another one."
+    },
+    {
+      "start": 517,
+      "text": "And sometimes you don't know where that door that's opening up is going to go to. And so in my case, the door opening up was discovering angel investing. Because I actually had not ever heard that term while I was at IBM. It was until I went to go work with this company that I thought was going to be, I was going to become a multimillionaire working for this company. I left IBM to go and work for him to bring him to market. Because I did understand that in other jobs at IBM, I had been a part of taking products to market through reseller channels, direct sales,"
+    },
+    {
+      "start": 551,
+      "text": "all different kinds of things like that. The launch of NOS2, getting partnerships, and all that kind of stuff. So I had been a part of that, and I knew that kind of stuff. But sometimes there's a level underneath that you have to know that I came to understand. And so when I walked into what I now term as the secret society, because I didn't really understand how secret it was that the laws had been written to prohibit people from being able to just walk in and just be a part of the angel investing or for companies to be able to solicit to people if they"
+    },
+    {
+      "start": 586,
+      "text": "didn't already have a prior relationship with them. And so I didn't understand the impact of that until much more recently. But the guy that ran that organization, Jerry Martin, the Network of Business Angel Investors, the group that I ended up operating after that, he mentored me. So I was kind of like his girl Friday. I was like the person that ran the meetings and I started screening the companies to see who would do well with presenting and who would have an ad. I was also interviewing these angel investors all the time because I was just"
+    },
+    {
+      "start": 619,
+      "text": "curious. And so I would say, \"So why did you invest in this company and not this company?\" Or, \"Wasn't that a great company? Are you going to invest in it?\" No, well why not, right? And so learning actually directly from the angel investors, the reasons why they did, the lessons they learned when they made bad mistakes, they ignored red flags. And so I learned from them and I built a 10-point scoring system that I would do business plan reviews when"
+    },
+    {
+      "start": 651,
+      "text": "I was running the organization and I would run these companies through the scoring system and give them a red light, yellow light, green light for going forward and then give them like here's the results of the reasons why. So that only the companies that were green light or yellow lights, but we knew exactly what needed to be fixed and it could be fixed because it was just something that like they needed an additional resource or something like that, then they would be fine."
+    },
+    {
+      "start": 676,
+      "text": "Money would solve the problem. It wasn't a fundamental flaw. And so that's how I went. And so the key red flags that I think really derail opportunities and it's really hard for entrepreneurs sometimes to accept this. And that is, it kind of, it all sort of ties to, it trickles back down to the core causes, but it's an inflated valuation and because they don't understand their actual marketplace and how they're going to generate revenue. So when you have these"
+    },
+    {
+      "start": 713,
+      "text": "entrepreneurs that say that's sort of like the biggest red flag, as soon as you see that, it's like, shut the door. Okay. So when they have, because they can still have a high inflation, you know, the Southeast is sort of the traditional model of a couple of million at a seed stage where the West Coast might have 10, 15 million in what they considered seed stage. And so there's just a, there's a difference in some places on that and also industries and where the industries are, you know, the kind of starting out valuation. But the valuation really comes down to when that"
+    },
+    {
+      "start": 747,
+      "text": "investor is going to get their multiple. So if they company has a $10 million valuation, let's say, they have to get in order for the investor to be able to make what they, their basic requirement, that company has to be able to sell for 50 million, you know, $50 million. So it's not just a revenue number, they have to be able to sell for 50 million, five times whatever that investment was. That's, that's really sort of like a minimum. So that might mean depending on their EBITDA,"
+    },
+    {
+      "start": 782,
+      "text": "their actual profit, you know, they might need to be a hundred million or $120 million company. So what are they specifically going to do to generate that revenue on a track within five to seven years to get to that revenue number? And if they don't have a clear understanding of how they're going to get to that revenue number to justify that valuation, then they're not going to get the money. Okay. And that, that triples back down to, do they really know who's going to buy it and why they're going to buy it? Do they really know how they're going to sell it?"
+    },
+    {
+      "start": 815,
+      "text": "Are they selling it direct? Are they selling it online? Are they selling it through channels? You know, what is the value proposition? How are they competing against the competition? Does the team have the skills to figure that stuff out? Because you don't always know that from the very beginning, but you got to know you don't know. And you got to have a plan on how you're going to figure it out. Do they even know their cost of goods? Do they know their cost of sales? You know what I mean? So that's kind of like the starting point. I always check the revenue numbers first, and then I trickle it back down to that. And that's the way investors think as well."
+    },
+    {
+      "start": 848,
+      "text": "And there's other things that are like little nuances because ultimately it's an emotional decision when they decide between company A and company B. But to get to the A and B decision criteria, they got to filter through this other stuff. Oh, no, that makes perfect sense too, to kind of recap that too, step in if I'm mis-turbering it. So you would get the company, compassionate founder, good mission, and then they have their financials. They would show, \"Hey, we're doing this revenue right now. This is what we projected in the five, seven years.\""
+    },
+    {
+      "start": 879,
+      "text": "If that does, if that has at least a five X multiple plus an actual, \"Hey, this is how we're going to get revenue. This is how we prove it in the past. This is how we're going to get into the future.\" Those are the good signs. But if they're missing any of that, that's kind of like, \"Hey, you need to address this before you move forward.\""
+    },
+    {
+      "start": 896,
+      "text": "Yeah. Because sometimes you'll have, you've heard the Sturm hockey stick, right? And everybody knows or they should know that they hate it when you show them a chart. Investors hate it when you show them a chart that's a hockey stick. That's where it goes from like a little ton of revenue and all of a sudden it shoots out, right? Well, because in reality, no revenue actually goes that way. There's always a stair step. There's new products that are announced. There's like, you know what I mean? There's an increase in profit at some point because your economy's scale went down. There's all these variations. So if they're just doing, they know immediately"
+    },
+    {
+      "start": 929,
+      "text": "by looking at those charts, they've just done a multiple of something, a one and a half percent increase every month or whatever they've done. They don't actually know their numbers when they have it. So hockey stick is the easy way to slap them in the face and say, \"Oh, you don't have your financials. You don't know your market.\" And then they can trickle it back down, but that's kind of part of it. And I also look at their expenses because a lot of times entrepreneurs will have this expense thing and they want to look like their profits are going up because they're actually cutting, they're not allocating enough for expenses because I can tell you if you were"
+    },
+    {
+      "start": 963,
+      "text": "to look at any, you can just go look at any public company, okay, just because you got access to their financials. Just look at any public company. And the ratio, the reason why they do ratios, expense ratios is because there's a known factor of that. And so any public company, when they've got a $500 million company, their expenses continue to go up. They have people, they have more facilities, they have more data requirements, they have more, more, more. So there is an increase in that. And so that's always a part of it too. That's sort of one of those red flags that they"
+    },
+    {
+      "start": 998,
+      "text": "don't really know what they're doing yet. They haven't done their homework. You know, you got to go. Got it. Now that clears a lot up. That leads me into my next point. So let's say a founder, a company in early stage has all these factors. They have the compassion, they have a great team, good financials, good projections. Let's say they go to a few angels or a few venture capitalists."
+    },
+    {
+      "start": 1020,
+      "text": "How do they keep that snowball rolling when they're trying to raise capital? So say they go to that family office A or fund B, they get a little bit, but they just need to get those revenue projections. They need more capital to grow. What are some good capital raises strategies for these startup companies? You would say. Well, okay. So that's a great question. Right."
+    },
+    {
+      "start": 1043,
+      "text": "So here's the thing that often entrepreneurs don't think about and investors, because one of the red flags I tell investors that you have to have an appreciation that that company has the ability to raise all the capital that they need. And if they don't have, if they can get a friends and family round, right? There's a subjective element to friends and family or who do you know, or who knows the entrepreneur or the solution that they're trying to do. And there's an element of emotion where they just want to see it succeed. So they'll put some money in. And then you get"
+    },
+    {
+      "start": 1077,
+      "text": "to the business angels that are in the business of investing. They do this as a regular thing. And they all have war stories of things that they don't want to invest in. And so one of the things is that they slowly learn. And angel investors or groups are really bad at this. Because there's not as much venture capital money out there as there is angel money. I mean, there's a lot of it, but there's a lot more companies getting angel money than companies getting VC money."
+    },
+    {
+      "start": 1104,
+      "text": "So companies will hit this ceiling and they kind of don't get additional capital. And then they have to grow organically. And in the traditional measures, it's been always been really tough because if you don't have a VC track to go to, it's really hard to get that next piece of it. And so crowdfunding has changed that dynamic to a certain amount with all the four different ways to do crowdfunding, but people don't really understand that still. So to answer the question in particular, I have this theory, I call it the Cougarand theory of private equity. And I named"
+    },
+    {
+      "start": 1142,
+      "text": "it that because, you know, kind of Moore's law, everybody knows Moore's law and there's different, you know, things like that, right? And I didn't think Rand's theory was, at the time, and I'm not still a known entity or anything like that. And so Cougarand sounded like, \"Ooh, it kind of sounds like money. What is that? It's mysterious.\" So Cougarand-- - Like it rolls off the top, actually."
+    },
+    {
+      "start": 1165,
+      "text": "- Yeah. Cougarand Theory of Private Equity says, \"The entrepreneurs need to have a strategy for raising capital that, just like they have a sales strategy.\" Everybody knows, really, any entrepreneur should know the sales funnel, right? And that's where you start at the top and then you trickle it down and, you know, 20%, you get your revenue from 20%, whatever, you know, you trickle it down to the bottom. And you have a sequence of which you work with them to make a buying decision and you have metrics of how many times do you need to have a contact with them, either by email or"
+    },
+    {
+      "start": 1200,
+      "text": "phone call or whatever, you know, some kind of touch point that gets them to convert, you know, assuming all of the needs are satisfied and things like that. The problem with most entrepreneurs is that they don't understand that capital raise process. And so I came up with the theory of private, a puke around theory of private equity that kind of mirrors to that concept of a sales funnel that says if you're raised, so it's a, the formula is one times three times five."
+    },
+    {
+      "start": 1228,
+      "text": "So for every check writer you get, you're going to have what I call three sweethearts. These are the people that you're going to court. They're going to ask questions. You're going to have meetings with them, you know, and then, but to get to the three, the three, you have to have an order of five X on top of that that have seen what you're doing enough to like make a conscious decision, not my industry, not my stage, something. There's not just a text message. Hey, I got this deal and I really need money that sometimes I get on LinkedIn. You know, it's not just, you know,"
+    },
+    {
+      "start": 1265,
+      "text": "this kind of stuff. That's a zip, dot instead, zip, dot instead. Right. And so it's something compelling. You've seen a presentation, a video, a one pager. You've seen something that gives you, you think about it, the investor thinks about it and they need to go through. So to get to that number and to do the math. So like you're raising a million dollars and the average accredited angel investors check is $25,000. So that means that you need to get 40 checkwriters."
+    },
+    {
+      "start": 1296,
+      "text": "So to get to 40 checkwriters, you're going to have conversations with 120 investors. And then to get to 120 investors that are interested enough to ask you questions and spend time with you, you have to have a plan to get to 600, to be in front of 600 investors telling your story in some form or fashion. And the problem is, is that most entrepreneurs, nobody talks about this, right, as part of building a capital strategy. And so when you, so when you're building your capital strategy and how much money do I need now"
+    },
+    {
+      "start": 1332,
+      "text": "to get to this next level of milestone of getting my product to market into revenue, you really your first capital raise, you can do a friends and family, they get you a prototype, but you've got to have a strategy and done your numbers to get all the way to revenue, as some revenue, because you cannot even be considered by venture capitalists if you're not in revenue and looking at a million dollar pipeline, okay, that's really the fundamentals, there's always exceptions, but that's really the fundamentals, okay, of VCs, you know, kind of do"
+    },
+    {
+      "start": 1364,
+      "text": "the first sniff test, if you will, right, so you've got to know your capital strategy that you need and don't tell these investors that you're going to be able to go all the way to 120 million with the 2 million you're raising right here because that ain't never going to happen. You will need more money if you are going to continue to accelerate to a pace to get to 120 million, using our example earlier, you know, in five to seven years, right? So you will need it."
+    },
+    {
+      "start": 1391,
+      "text": "So you have to build your cap table. Valuation goes back to that valuation thing that says, I'm going to raise this amount of money on this valuation, then I'm going to be bigger. I'll raise more money on this valuation. And that's going to get me. That's the A C round, A round, B round. So in each case, it's a different formula, but you have to have a strategy that goes through that. So one of the biggest mistakes that entrepreneurs make is that they'll go to an event and like they would do this with my event. I would have 40, 30, 40 investors in the room and they would pitch to it and they would expect that that was"
+    },
+    {
+      "start": 1425,
+      "text": "going to be 30 investors. And it, it would never happen that way. It never does happen that way. If you were selling software to hospitals and you were a sponsor at a hospital administration conference and you did a breakout session with 30 hospital administrators and you sold and you did your pitch on your software, you would never expect that all 30 are going to buy your software."
+    },
+    {
+      "start": 1450,
+      "text": "In regular sales, they don't expect that. If they get three to four out of that, they're going like, man, we did really great. If they get five really tangible leads that convert to three buyers, they think it was well worth the time and money to do that. It's the same thing when it comes to raising capital with those investors. Out of that, you've had a chance to tell your story."
+    },
+    {
+      "start": 1471,
+      "text": "Odds are you're going to get more than you would if you just did a text or a written thing because you don't have the emotion of telling your story and that kind of stuff, the storytelling. That's why crowdfunding for women and minority entrepreneurs is so much more successful than traditional angel investing, pitching to group events because the story becomes really a powerful piece of that. That's the piece of that. So the main thing, so you're looking to get,"
+    },
+    {
+      "start": 1503,
+      "text": "and the key when you're doing a pitch is that you're not going to get decisions there. Your goal is to sell the next meeting. You want to create curiosity. You want to do two things when you're pitching. Create curiosity so those three or four that get it right away will have questions and want to follow up so you can start the conversation. The second thing is you want the rest of them to understand enough what you're doing so it's in their mind and on their word of mouth aspect because that's how you fill your funnel. Because when they leave that meeting and"
+    },
+    {
+      "start": 1536,
+      "text": "they're out on the golf course a week later and they're talking to someone about, and that person says, \"Yen, you know, I really wish somebody would solve this problem.\" And they say, \"Oh, you know, I just saw a company that's working on that. Really? Would you think that's important?\" And they say, \"Yes.\" They say, \"Well, can you send me the executive summary?\" \"Sure, I'll send the executive summary.\" And so when golfer two says, \"Oh, it becomes interested,\" now golfer one who wasn't interested might become a sweetheart, right? So you fill your funnel with the 600 working them"
+    },
+    {
+      "start": 1572,
+      "text": "down to become sweethearts. And so they understand it word of mouth, you compel them with curiosity for the ones that get it right away. And then you follow up and follow through. I would go to these big conferences where people are paying 10 grand to pitch at these things. And I would fill out the forum. I'm interested because I would want them to come and pitch to my angels. And I would tell you probably only 10% ever followed up with me and called me. Or they did, they called me one time and never called me again. And if you were selling your product and you were like selling"
+    },
+    {
+      "start": 1607,
+      "text": "that hospital solution, you would call those people. You may not leave a message every time, but you would call them every week, every other week until they said no. Investors are big girls and boys and they know how to say no, but they also have busy lives and they have no reason to undo wherever their money is sitting now to get in you unless you give them a compelling reason."
+    },
+    {
+      "start": 1629,
+      "text": "Time's their friend, right? They get to see whether you are actually going to do stuff and follow up. What's your communication like? Are you transparent? Are you giving me progress reports of your thing? So they might be watching you to see if you're doing what you say you're going to do when you did that pitch. And so when you close that contract, when you get that patent, when you get that next test done, when you do whatever, they have to communicate with all of those investors to start continuing to move them through the funnel and have that"
+    },
+    {
+      "start": 1661,
+      "text": "communication strategy be able to do that. And that's how you do it. And you just keep working through all of them. They're not a no until they're an actual no. And then even the nos, if you have a major different milestone, you may go back. I mean, I've had investors on a couple of deals I'm working with now, and they say, well, when they get somebody on their team that knows how to build a software company, come back and see me. There are no until then."
+    },
+    {
+      "start": 1689,
+      "text": "That's amazing. That's all in a nutshell, just how to create that sales funnel, how to expand your web and kind of how it all works together. That's incredible. If you don't mind one more. So I understand the founder has to be persistent, has to have a mission, has to be all their ducks in a row. How do they make that emotional connection? You know, say they're, I guess the example is like just sending out a deck, like you said, or text. Is it too emotional?"
+    },
+    {
+      "start": 1716,
+      "text": "How do you develop that emotional connection with an investor? Kind of like a someone, a secondary connection. So let's say, how do you build an emotional connection? Well, it kind of comes back to the passion, right? So, and that's in the story. So the, you have to connect with something, a shared passion with that investor. So it's either, it comes down to the entrepreneur or the problem that they're solving and how they're solving it."
+    },
+    {
+      "start": 1750,
+      "text": "So, you know, which was kind of where we were at the sort of the beginning and the whole understanding of a compassionate capitalist, because I have seen, so investors fill out like these, like I would have when I was rebuilding my angel investor group, when I was running that group, they would fill out a form of things that they were interested in investing by industry or something like that. And so it might be software, it might be whatever. And I'll give you a story of a movie. So, because movies are really hard to get money for, right? And these particular investors,"
+    },
+    {
+      "start": 1783,
+      "text": "they were software people and tech people and stuff like that. And this company had, this movie had actually crossed my desk multiple times. And they were, I knew people, it's hard to raise money for movies. And I didn't think my investors would really be into it, even though we got tax breaks in Georgia and stuff like that. And so, but they had, the first time it was just, it was, and it was before the, the \"Twilight\" series, it was a vampire movie. And, and I was like,"
+    },
+    {
+      "start": 1821,
+      "text": "really? You know what I mean? Like, they're totally not going to be into a vampire movie. They might've been into, you know, some, you know, great story of a sense of this, that or the other kind of a thing, maybe, but like a vampire movie, you know, and so passed my desk. And then they got this financial guy and did a really good job on their go-to-market, their numbers and all that kind of stuff and professional package. And it was, it was completely different. So I went to one of their events to see their pitch. It was compelling."
+    },
+    {
+      "start": 1851,
+      "text": "And the big critical part of it was that they had figured out a go-to-market. They had, the guy that ran Wired magazine was going to match their investment with $5 million. And they were going, and they had this, this thing that they were going to do through DragonCon and Comic-Con and this whole lead up. And back then, okay, Yahoo, what was it? Chat boards was the thing, right? So this is how long ago it was, okay? And so, you know what I mean? And so their star, the girl that was going to be a vampire,"
+    },
+    {
+      "start": 1885,
+      "text": "she was going to be in a dark room kind of getting, you know, app committed to like, living at night and not during the day and chatting. And they had all this stuff that were going on and they compared it to these other horror flick movies. So when they, and they did a great presentation. So I, I let them pitch. Cause sometimes when you're doing a, I had, you know, three tech companies, but I needed four companies for a full slate, you know, for my thing. So I let them do it. Cause I knew they'd be entertaining and really not expecting them to get any kind of money at all or any kind of interest. Well, sure. And behold, one of my lead investors, two of my lead investors, one guy who had invented the satellite technology"
+    },
+    {
+      "start": 1921,
+      "text": "Rover stuff that I forget who used it, you know, weather.com or something like that. And so he would, he was, you know, big, big money. And then his wealth manager who also, you know, was in money, he would, he, if he invested, this guy would invest. And so they said they were interested."
+    },
+    {
+      "start": 1938,
+      "text": "I was like, what the heck? Why are you interested in that? It's not a software company. It's a movie company. And he said, they'll go to market. So here's a deal. I have two teenage sons. They knew about cabin fever and saw long before those ever hit the market because of those chat boards."
+    },
+    {
+      "start": 1956,
+      "text": "And if they've got that good, strong go to market, I believe that in that genre, they didn't care that it was a vampire thing. They cared about making money. And they were like, I believe that they will be able to succeed. And the company had an escrow set up. So they had to get to a certain minimum before, you know, they would release that money. And so they were still in that escrow stage. And these guys negotiated for a portion of the back end of the merchandise and the things that they were going to get that would be like gravy on it. And so they, and so I was just stunned. Now the, their original investor pulled out, they didn't make their escrow"
+    },
+    {
+      "start": 1992,
+      "text": "thresholds. Everybody got their money back. Kind of like the way crowdfunding stuff works. But that showed to me that if, if an investor says they're do this, but you can relate to, you don't know what's going on in their life. They may not want to ever do a home health product. That's a pale dispensary kind of a thing until they've got an elderly parent that that's one of their biggest challenges. And they go, you know what? I want to see that product go to market."
+    },
+    {
+      "start": 2017,
+      "text": "You know how you're going to take it to market. So even though I don't do products, I'm investing in your deal. So it's the story, the reason why they're doing it, the problem that they're solving, and you can break through barriers of what an investor says that they invest in, if you can get that across. And the good news is today with the technology we have, you're not limited. You could throw a little video into an email that's just a one minute sort of here's my elevator pitch. Here's why an investor cares, a WIC statement. That's something"
+    },
+    {
+      "start": 2051,
+      "text": "I always work with companies on, their WIC statement. Why an investor cares. You say that, you get that down and you lead with that, then that's the thing that makes them want to read the next piece of information that makes them say and have questions and makes them want to have a meeting with you. Wow. That's great. In a nutshell, once again, thank you."
+    },
+    {
+      "start": 2073,
+      "text": "Wow. We are running up on time, so I just want to take this final closing thoughts. If you have anything you would like to leave the audience, it doesn't have to be related to angel investing or venture. It could be, but any charity, compassion, current event, just anything, final thoughts you want to leave to the audience primarily about."
+    },
+    {
+      "start": 2092,
+      "text": "Well, I would like to say that I am very passionate about entrepreneurism, as you kind of tell, and entrepreneurism, I have seen so many companies not succeed that really would solve, like that very first company that I left IBM for, they had invented this software that literally that would save so many lives because it would take a 3D rendering of x-rays, MRIs, stuff like"
+    },
+    {
+      "start": 2127,
+      "text": "that, and based on the density of matter, it could separate and isolate out. So if somebody had a hemorrhage in their brain, they would know a stroke, they would know whether there was a hemorrhage in their brain or a blockage because there's medical treatments that if it's a blockage, it could completely reverse the effects of that stroke if it's administered in the first 90 minutes. But if it's a hemorrhage, they die. And so they err on the side of not doing it if they can't really tell from the digital images. And this software solved it, right? And so he didn't"
+    },
+    {
+      "start": 2160,
+      "text": "get to market because he didn't have, I didn't understand ahead of time how teaming and arrogance can limit people getting money and they go to market not having the skills and not building a team. But also, that would have been something, you know, so I've seen so much of that. So I offer up a free consultation to entrepreneurs to help, you know, give them some advice on getting on track, how to get their funnel, things like that. They can choose to work with our coaching program"
+    },
+    {
+      "start": 2192,
+      "text": "or some of our investor relations services they want, but they can start out with just a free consultation. And that's, I guess you'll have show notes, I'll have that link in the show notes. It's a bitly link, KYR consult with KYR and Capital. And then there's, and then for the people, investors or people that or successful entrepreneurs that or intend to, they want to know more about angel investing because they want to start diversifying successful business owners that listen to your show that say, I didn't know I could be an angel investor. I didn't know I could"
+    },
+    {
+      "start": 2225,
+      "text": "put my money to work like Robert Kiyosaki, put my money to work and other things that are making my money works for me while I'm sleeping. Well, that's angel investing. And so they can learn about that. I have the compassionate capitalist wealth maximizing system. It starts out with a book, Inside Secrets to Angel Investing is the first step. It's 20 bucks and you get access to this resource portal and stuff. And now I'm building this system that has videos that go along with the different things that helps you to navigate that. And I have a whole education program and"
+    },
+    {
+      "start": 2259,
+      "text": "due diligence services I offer the busy investors that don't necessarily have the time to screen all their deals that they're interested in. And I offer that up and the do the deal.org is how you get clued in on the angel investor training. Go to my website, karenranz.co. And there's a free gift there. The 12 secrets of innovation and wealth that are 12 of the 44 secrets and the inside secrets to angel investing that I go into greater detail and explaining why they're in there."
+    },
+    {
+      "start": 2293,
+      "text": "And so a bunch of good stuff for your audience to come and plug in, whether they want to make money being a successful entrepreneur, make money investing in entrepreneurs. Either way, I got them covered. So I bring it on. I'd love to help them because I really, I am passionate about entrepreneurism and the only way I believe it is how we continue to move our country forward is by bringing innovation to the market, creating jobs and providing opportunities to anybody that it has the wherewithal because I always am amazed how ideas, you think about almost everything"
+    },
+    {
+      "start": 2332,
+      "text": "that's around us, that was an idea that came out of somebody's brain and they had the ability to make that a reality from concept to reality. It is just an incredible thing and I want entrepreneurs to be able to do that and I want investors to be able to make money helping those entrepreneurs do that without all the risk because it's riskier to be an entrepreneur than it is to be an investor and an entrepreneur. Wow, excellent. I wholeheartedly agree. Everything around this just entrepreneurs is what built this country. It's what built most of the world"
+    },
+    {
+      "start": 2367,
+      "text": "that hopefully will continue to innovate and progress as time goes on. Hey, I want to thank you again. I'll put all those notes down in the show notes description down below. Once again, thank you for joining us today. And another episode of the Approaching Infinity podcast, focusing on finance, innovation, and technology. Thank you and have a great day everybody. Bye."
+    },
+    {
+      "start": 2398,
+      "text": "Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes and feel free to reach out directly on LinkedIn at @justinroupenereen on Instagram at @JRLive7 or Twitter at @justin_777_"
+    }
+  ]
+}

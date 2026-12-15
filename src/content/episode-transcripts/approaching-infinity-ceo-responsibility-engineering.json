@@ -1,0 +1,322 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/126402904/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-28%2F432794551-44100-2-ae8396920bc1c.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Hello, hello, hello. This is Gresh from the I AM CEO podcast and I have an awesome guest on the show today. I have Justin Roopnarine. Justin excited to have you on the show. Super excited to have you on as well too and talk about all the awesome things that you're doing. And of course, before we do that, I want to read a little bit more about Justin. So you hear about some of those awesome things."
+    },
+    {
+      "start": 16,
+      "text": "And Justin is a professional with a deep expertise at the intersection of finance, technology and innovation. He holds a bachelor's of science in electrical engineering and a master's of science in mathematical finance, providing him with a unique technical and analytical foundation. Throughout his career, Justin has focused on leveraging these disciplines to drive growth and navigate complex financial landscapes."
+    },
+    {
+      "start": 37,
+      "text": "And he is currently dedicated to identifying emerging opportunities in tech-driven sectors, fostering high-level professional partnerships. Justin is a frequent guest on industry platforms where he shares insights on the evolving relationship between engineering principles and modern finance."
+    },
+    {
+      "start": 54,
+      "text": "And one of the favorite books that I have is this book called \"Range.\" And a lot of it talks around, like, how in order to prepare for tomorrow, you need to have a range of different experiences, a lot of exposure to different things. So I love Justin's background just because a lot of times to be able to create the solutions for tomorrow, you need a range of those different experiences."
+    },
+    {
+      "start": 74,
+      "text": "And Justin is definitely an example of that. So Justin, excited to have you on the show. Are you ready to speak to the IMCO community? Of course, yeah, and thank you for that intro. That was very kind. And yeah, I like that point too about range. That was how my career more or less panned out. Absolutely. And it's so funny because things are evolving and changes so often that you have to make sure because what is one side that ends up being in another, it all ends up melting a lot together."
+    },
+    {
+      "start": 99,
+      "text": "So I guess before we jump in and hear a little bit more on how you're approaching that, what you're doing, what I wanted to do was rewind the clock a little bit here a little bit more on how you got started with a car your CEO story. Particularly for my CEO story, I mean, as you just mentioned, throughout my life engineering has always been a passion of mine. And we formally started the Limitless Capital back in 2021."
+    },
+    {
+      "start": 118,
+      "text": "But yeah, stepping back a little bit to right overall my background, mainly in engineering, but also in the military. I know you mentioned maybe a little bit earlier, I know the show, you know, your father was also on the Air Force. I too was also Air Force. You might be familiar, you know, engineering and military have a lot in common such that they're very structured, disciplined."
+    },
+    {
+      "start": 136,
+      "text": "You have to know how to operate in like uncertain environments, so to say. Limitless Capital or my transition more or less into financial engineering was kind of the accumulation of all that. I realize markets kind of operate in the same way. They're complex, unpredictable. There's high stakes. And that's how we more or less started Limitless Capital."
+    },
+    {
+      "start": 153,
+      "text": "It makes a lot of sense. And yeah, I never really thought of like engineering and in the military part and being able to kind of navigate different things, problem solve, really sometimes on a dime where you have to do those things. But yeah, I imagine that we don't always kind of look at or especially if you don't have the experience of exposure to it, think about sometimes the journey of life, business and all those things like that."
+    },
+    {
+      "start": 173,
+      "text": "But I imagine, like you said so well, there's so many synergies there. Yeah, exactly. That's why I really liked your quote, girl, like your side to range. Like, yeah, when I think back to it, it was quite a range of experience. Yeah. Kind of led to this. Absolutely. Yeah. So many times we have that very siloed focus on life and especially industries as well, too."
+    },
+    {
+      "start": 191,
+      "text": "But as we're seeing it, and I'm sure that you all have been able to kind of do at Lemonless is understand that it's not just this silo of businesses that you have to have those full vantage point in the perspective as far as like what's happening. Absolutely. So I wanted to drill down a little bit more and hear a little bit more on how you're working with and serving your clients."
+    },
+    {
+      "start": 209,
+      "text": "Can you take us through a little bit more on what that looks like? Yeah, as far as serving clients, what we do on a day to day basis. Same thing. Let me step back a moment, too. So myself, right, my official title is I'm a managing partner at Lemonless Kappa. We're a relative value hedge fund focused in the global equity space."
+    },
+    {
+      "start": 225,
+      "text": "You know, primarily right now we're working on scalar operations, capital introductions, and, you know, of course, good conversation with good people. Partnerships. So as far as interactions with clients, right? Our clients are so called LPs, we're limited partners."
+    },
+    {
+      "start": 241,
+      "text": "Essentially all that means is they're investors into the fund. What is a fund, you might ask? All right. All we're doing is basically pooling money into a vehicle. You know, by so to say pooling money into a vehicle and that vehicle going out and making these respective investments, you essentially amplify your returns or losses, being transparent there."
+    },
+    {
+      "start": 262,
+      "text": "But that's what we do. You know, I as the general partner or, you know, closest lineman as a CEO help manage that vehicle with the benefit of our LPs, our investors or clients. So to say. That makes a lot of sense. I appreciate you breaking that down. And so a lot of times it's people that are, you know, looking to be into getting investing that you all help out with in terms of like navigating that journey, be able to ask questions, of course, things like that, but also, you know, be able to kind of understand like how they can, you know, get guests into investing."
+    },
+    {
+      "start": 292,
+      "text": "Is that correct? In a way. Right. So admittedly, a Limitless Capital is at the end of the day. It is a hedge fund. All right. A hedge fund can only accept, so to say, accredited investors, which are defined by the SEC, long story short, you have to have a certain amount of wealth or be a certain amount of sophistication."
+    },
+    {
+      "start": 311,
+      "text": "Again, too much the minutia. To your point, though, on a personal basis, we help. You know, if you're just getting into finance, like I said, I'm a former Air Force veteran. We have resources. We try to help out. That's transitioning out of the service. So to say, it's like, hey, how do you use your GI Bill? How do you use your benefits?"
+    },
+    {
+      "start": 327,
+      "text": "How do you use your SBA loan if you so to say want to start a business? Offering financial advice is kind of a tricky area. So we don't we could help them get into investing, kind of determine their financial goals, time horizon, etc. We don't truly give, hey, stock, you know what?"
+    },
+    {
+      "start": 345,
+      "text": "Absolutely. It definitely makes a lot more sense. And I love you to do that. And again, thank you for your service in terms of like being able to kind of provide that how that's impacted you and everything that you're doing. And I think I love that you all, you know, there's an opportunity for people to do that if they're aware of what's out there. Because I think so many times as you said, it is transitioning from the military or transitioning any part in life."
+    },
+    {
+      "start": 365,
+      "text": "Sometimes you don't know what is next and what it could essentially look like. But I think knowing that there's opportunities out there potentially that if you're credited best as you said very well, it might be an option. But at the very least, there's knowledge and information out there to help people through those transitions and find out what might be next."
+    },
+    {
+      "start": 382,
+      "text": "Thank you for your support on that earlier note. But yeah, at the end of the day, we could help out as well, right on a more personal basis. Do you have questions? Sure. Absolutely. Yeah, absolutely. So I'm curious what you would consider to be what I like to call your secret sauce. It could be for yourself, the business, or a combination of both."
+    },
+    {
+      "start": 399,
+      "text": "But I almost wonder if you have in that background, at least personally, especially from a military perspective, that that is part of that secret sauce and what kind of session you're going to make. Yeah, I mean, I would say in a way, right? The variety or range of experiences really helped shape my decision making and just overall day to day life."
+    },
+    {
+      "start": 418,
+      "text": "You know, the wide variety of experiences compiled over time with a variety of people, outcomes, it really did shape a few different things. I mean, as far as, you know, what more or less makes Limitless or myself unique, maybe it is just as you said, the accumulation of all those different experiences from military to engineering to finance to what it's become today, right?"
+    },
+    {
+      "start": 439,
+      "text": "As far as, you know, why is Limitless unique from a fund perspective or why am I unique as a general partner? I would have to say this, right? Most people when they think like hedge funds or stocks, what do you think they think, right? Hey, pick this, do that, you know, most people try to predict the markets, right?"
+    },
+    {
+      "start": 459,
+      "text": "Limitless Capital, we can't predict, so to say. We're not sure of outcomes. I cannot tell you if stock this will go to 100 or, you know, drop to zero. But we can control risk to a certain degree, not just Limitless Capital, but as individuals."
+    },
+    {
+      "start": 476,
+      "text": "We can control our risk, but you cannot always control the outcomes. And that ethos is what defines us. You know, as far as maybe some other things, what makes us unique, you know. In the fund space, we are still very early on. A lot of more experienced managers, they just go out and see capital from their clients."
+    },
+    {
+      "start": 494,
+      "text": "Maybe they've, you know, 20 year investment bank or some big bulge bank. They play with other people's money, so to say, hey, Garash, would you trust me with your money off the street? Right. I don't think so. You know what, all that to say, hey, us at Limitless Capital, we're invested alongside right with you."
+    },
+    {
+      "start": 511,
+      "text": "You know, our capital is there too. So we have our skin in the game. And then maybe the controversial point, going back to the CEO point, I don't know if you really need to be that different. You don't, you know, maybe you said unique selling proposition or selling point, right? But as a CEO, I mean, I think everyone has a general idea of what a CEO does, right?"
+    },
+    {
+      "start": 532,
+      "text": "They are responsible for the day to day operations of the business. A partner is responsible for making the business work or firm work. So it's like maybe you don't have to have this crazy, hey, we do this unique thing that no other firm in existence or corporation does. You know, it's just, hey, inherently being a CEO is you are responsible for your business."
+    },
+    {
+      "start": 551,
+      "text": "Just keep that in mind and you're responsible to your clients must be good steward. No, it's hard for you to definitely say on that soapbox. Because that's such a huge thing and I love even that nugget kind of within that. Because I think so many times we as individuals, but definitely as leaders, can get off kilter because I always say if you run your own race, you can't lose."
+    },
+    {
+      "start": 567,
+      "text": "And so many times we're trying to do other things rather than what is our race, what is our secret sauce, what things we should be leaning into. And I think a lot of times it becomes We sometimes feel like it has to be this newest, latest, shiniest object. But a lot of times, we find in business that people don't always execute in the things that are right before them."
+    },
+    {
+      "start": 588,
+      "text": "And sometimes the best secret sauce or thing that you could do is just execute in that thing that's right before you. And I think understanding, like you said, being able to kind of have that skin in the game. But I think also the realization of what, and I'm going to use the word game and use, I'm a fan of the game, and I think having that understanding of what game or thing or whatever service you're providing is, it actually is such a huge thing."
+    },
+    {
+      "start": 614,
+      "text": "Because I imagine if you get in the space of saying, \"Hey, we're trying to predict,\" or \"We can predict,\" or \"We do know,\" or \"We're gonna know,\" then all of a sudden you get into a game where it could be very not advantageous to the people that you're serving. service. So I imagine being able to kind of understand that, execute on that, and of course be able to kind of eat your own, you know, each drink your own soup, so to speak. And the only thing is being like such a huge thing."
+    },
+    {
+      "start": 637,
+      "text": "Not exactly. Yeah, it's wholeheartedly agree. You know, sometimes being CEO, just be CEO, be responsible to your point about predicting. Yeah, I mean, if you find something that predicts the market even a second from now, please let me know. Please let me know as well."
+    },
+    {
+      "start": 653,
+      "text": "Predicted and predicted accurately, let's make sure we say that. But yeah, but I even think that, um, and I've read, you know, I heard a lot around like investing and those things. And a lot of times when you peel back the onion, you don't realize like you're investing into businesses. I've always felt like business at the heart of it is to minimize and reduce risk. So that also resonated with me when you said that as well too, is because I think so many times we get more focused on how can we risk it all or how can we take the biggest, boldest chance when in reality, I feel like the most successful people in life business and all around are those people that are"
+    },
+    {
+      "start": 686,
+      "text": "able to understand, minimize risk and be able to kind of again execute what's right. Another point I completely agree right just to take a quick aside on that you know. Regardless if it's a hedge fund, a venture capital firm, etc. If you survive your bad days or bad outcomes, you're still in the game."
+    },
+    {
+      "start": 705,
+      "text": "You could fight another day. I believe to your point most people fail. Startup blows up or fund or whatnot because they don't quantify and accurately manage and hedge to a certain extent their risk. You understand your risk as a real estate developer?"
+    },
+    {
+      "start": 722,
+      "text": "Your house burns or whatnot or your portfolio is gone. As a hedge fund, are you overexposed in stock XYZ? How do you quantify that? How do you hedge that? Most people don't think about that. I would think it's up there with just top reasons why businesses or whatnot fail."
+    },
+    {
+      "start": 739,
+      "text": "Perseverance you burn out. Managing risk, how to hedge it, how to quantify it should be up there as well. Absolutely. I definitely agree with that. It's something a lot of times people don't realize. I think what is a true essence of core in business. You had mentioned like you said venture capital and hedge funds. For people that might not be as a credit investor, maybe even they are and they're just, they have the capital or whatever and they aren't familiar with those terms."
+    },
+    {
+      "start": 763,
+      "text": "Is there like a differentiation between, you know, understand? Yeah, of course. So let's back up one, right? A startup inherently. Most people understand that you're making a business that solves problem X or maybe it's a benefit corp that does something else, right?"
+    },
+    {
+      "start": 781,
+      "text": "It has a purpose, a problem, it solves. Back out to the fund space. What are there? Venture capital, private equity, hedge funds, real estate funds. Honestly, it could be funds about like farms in California on peanuts or something. You could do anything with a fund. But I remember earlier, right?"
+    },
+    {
+      "start": 798,
+      "text": "What exactly is a fund inherently? You're just pooling money together in a vehicle and that goes out and makes investments and hopefully returns for your LPs. Now to your question, right? What is a venture fund? It pools money together and it goes out and invests in so to say early stage startups or moonshots."
+    },
+    {
+      "start": 818,
+      "text": "What is private equity? You know, same pool of money, but it's a little bit more mature businesses, right? What is real estate? I mean, yeah, of course, same pool, maybe residential, commercial, whatnot. What is a hedge fund, right? I would argue it's the most versatile of the funds."
+    },
+    {
+      "start": 834,
+      "text": "That when you think of it, maybe, hey, yeah, you invest in stocks or whatnot. But technically, you can invest in derivatives, you can invest in real estate as well. You could still invest in those early stage startups. You can invest in, I don't know, horses, like Saudi Arabian horses over there."
+    },
+    {
+      "start": 850,
+      "text": "It's the most versatile. So does that answer? Yeah, absolutely. I appreciate you so much in breaking that down because I think just having more exposure and understanding of the different options that are available to you, I think people get to decide. And I think so many times when we talk around success, a lot of the successes, again, knowing what you're doing and having awareness of that, I think it's such a powerful thing to even if you don't know all the things to be able to lean on others, that's what she's at those that do know those things at least."
+    },
+    {
+      "start": 880,
+      "text": "Absolutely. So I wanted to switch gears a little bit and I want to ask you for what I call a CEO hack. So this could be like an app, a book or a habit that you have. What's something you lean on that makes you more effective and efficient? Yeah, see you. Yeah, a dry cough, sorry. Something that makes me more efficient, right?"
+    },
+    {
+      "start": 897,
+      "text": "I mean, to be honest, I think a lot of the advice is already out there, right? Have a detailed decision making process, have a detailed risk management process, know how to block out time, etc. I would like to think I don't want to just regurgitate all those. I mean, I've seen a lot of episodes, I think a lot of other founders and CEOs, but a point that is important, maybe it's like outside of being a CEO, right?"
+    },
+    {
+      "start": 918,
+      "text": "I'm sure you still have a family. Everyone else still has other responsibilities. Block out time, of course, for your everyday management roles, responsibilities to your firm fund business, as silly as it sounds, but also block out time for the people you care about."
+    },
+    {
+      "start": 935,
+      "text": "Hey, 7 p.m. Saturday is date night. Hey, you know, 10 a.m. is maybe you have to go to church or block out time to spend with people because often people forget, hey, at the end of the day, you have other responsibilities to outside your business as much as the culture is, hey, you are nonstop focused on this."
+    },
+    {
+      "start": 954,
+      "text": "I would say block out time for other things, other people too. Yeah, and that's such a huge thing, especially from a practicality standpoint. I think we will often forget why we're doing the things that we're doing. And a lot of times it's like, hey, I want to start this business so I can give to my family and my kids or all those things."
+    },
+    {
+      "start": 972,
+      "text": "And yet we don't necessarily prioritize that when you look at our calendar and the things that we're doing. But for a practical standpoint, a lot of times when you have those things there, those blocks there and make sure that you're going to treat that as if it was a appointment with your top tier client or whoever it is that you want to be."
+    },
+    {
+      "start": 989,
+      "text": "So you make sure that you do that. But then I think it also allows us to make sure and see like how we're prioritizing the things that we really want to. Because if we take a look at our calendar and say, hey, I was prioritizing date night, but I never put it on my calendar and that's it never happened. Then again, you end up seeing like why those things, why you end up being in a place where you want to be or don't want to be based off those small but huge actions that you're taking."
+    },
+    {
+      "start": 1013,
+      "text": "Exactly. It sounded, I mean, admittedly, it wasn't my advice. There was an advice from another founder as well, but I really took it to heart, right? Because I, you know, quick aside, it was a time management, right? How am I managing my time, right? I have all these responsibilities, some LPs, clients, meetings, etc. Of course, who are we doing this for?"
+    },
+    {
+      "start": 1030,
+      "text": "I like the point you made, right? We are doing this for the LPs investors, but we're also doing this for people we care about who are close to us. And it's worth it to actually physically, I'm not joking, block out time in your calendar if you're using it a lot. It's like, hey, this time is for family, this time is for friends, this time is for them."
+    },
+    {
+      "start": 1048,
+      "text": "Yeah, it is such a huge thing. And I think, you know, getting drilling down to the who part, you know, there's a human part to business and human part of life that I think doesn't get into enough narrative and space for that. And I think that speaks directly to that is because I think we think often if we block out time for this, you know, because it fills us up as a human being, that's going to take away from the business."
+    },
+    {
+      "start": 1068,
+      "text": "And in reality, a lot of times it makes us more human and allows us to be connected a lot more. If you're like, hey, you know, my kid got sick today, so I have to reschedule my appointments or whatever it is, people kind of have that human understanding of those things that happen. And I think there's a lot more, you know, grace for those things."
+    },
+    {
+      "start": 1084,
+      "text": "But it's only if we make sure we prioritize those things. And as you said, so well, let's hear that we block it out. I wanted to ask you now for what I call a CEO nugget. A little bit more word of wisdom or piece of advice. You might have already touched on this, but I'd like to say it might be something you would tell your favorite client or if you have to tell a time machine, you might tell your younger business self."
+    },
+    {
+      "start": 1100,
+      "text": "Oh man, there's a lot of things that come to mind. If we can go back in time. I think my, the ethos I have now is definitely different than when we started Limitless Capital. You know, it was definitely a lot harder than I thought, you know, to go from zero to admittedly we're still early stage, but even till now, I think, what was his name?"
+    },
+    {
+      "start": 1122,
+      "text": "Jensen Wong said it the most or said it the best, right? If you were to go back and say, Hey, you're going to make an video one day. And he said he wouldn't do it if it's too hard. Yeah, I was like, wow, that blew my mind. But yeah, I mean, to that point, if I were to go back, it would just be to persevere."
+    },
+    {
+      "start": 1139,
+      "text": "Right? And one of the reasons I do this is I'm passionate about this. It's I can wake up every day. I mean, still right now, I can still wake up every day, read the news, check the market, interact with flights. It's fun to me. I'm passionate about it the way it is."
+    },
+    {
+      "start": 1155,
+      "text": "But I would go back and tell myself to persevere at this point. It's definitely harder than I thought it would have been. And there's still a really long road to go. But just keep going. You know, me five years ago, I still have the same passion, even more so, that I do today."
+    },
+    {
+      "start": 1174,
+      "text": "It's just the little lessons learned along the road. It's like, hey, block out time for this. Don't do these things. Do these things. It's just, it's been a great journey. Yeah, I love that you shared that. And I don't think there's enough narrative around the true journey of entrepreneurship and how difficult and hard it can be. And I hadn't heard that quote."
+    },
+    {
+      "start": 1190,
+      "text": "I think that's such a funny, but it's such a true thing. It's like, if you were to go back, it's just like, would you start and do the same thing that you're doing? Probably not, because I didn't know how hard it was and how many challenges it is. But with that being said, as much as we're building our business, we're also building ourselves. And that perseverance piece that you spoke to is such a huge thing because I'm sure he's as appreciative of the perseverance that he's been able to show."
+    },
+    {
+      "start": 1212,
+      "text": "Because a lot of times when you look back or sometimes if you look forward, you're like, I don't know if I can do that. But then you just put one foot in front of the other. You keep doing the things that you do. You figure out to do maybe not the 100 next best things, but the next best thing. And you, a lot of times show yourselves more of what you maybe didn't even know if you were capable of love."
+    },
+    {
+      "start": 1230,
+      "text": "So I think it's a gift and a curse a lot as far as this journey of entrepreneurship. But I love that you shine light on that because I think, again, there's not enough narrative around the challenge that it is. But again, it could be worth it. Well, if you are passionate about it, it ends up being a lot more worth it because why choose anything that you're not passionate about?"
+    },
+    {
+      "start": 1250,
+      "text": "Because it is as hard as it is, as it can be to get it out. Exactly. And your passion keeps your drive going. Yeah. Sometimes they're filling up the tank and it's such a huge thing to make sure that you have. So now I want to ask you my absolute favorite question, which is the definition of what it means to be a CEO. And you touched on this a little bit and we're hoping to have different \"CEOs\" on the show."
+    },
+    {
+      "start": 1269,
+      "text": "But Justin, what does being a CEO mean to you? And I don't think I can really offer a better definition than your guests have already offered. At the end of the day, if you take anything from this, being a CEO, you're responsible for the business, as simple as it sounds, right? You are responsible for the business."
+    },
+    {
+      "start": 1287,
+      "text": "It's people, right? You've hired probably people or whatnot. You're responsible for their well-being. How do you lead them? What is leadership? How do you inspire your personnel? What is stewardship? How do you, you know, are you a good, prudent, I guess, for lack of a better word, steward of your investors capital?"
+    },
+    {
+      "start": 1303,
+      "text": "Yeah, to that point, right? You're responsible for your LPs. You're responsible for the tax. You're responsible for choosing the branding or the little colors on the deck or whatnot. But you are responsible and you have to lead. So as far as how you do it, you know, it's going to be a journey."
+    },
+    {
+      "start": 1321,
+      "text": "Hopefully you figure it out. But going back to that earlier point, if you're passionate about it, you wake up every day and you keep doing what you love to do. You're willing to learn from your mistakes and triumphs or whatnot. You'll be responsible, CEO, partner, etc. And the rest will hopefully come along. Absolutely, and that responsibility is such a powerful word."
+    },
+    {
+      "start": 1339,
+      "text": "Leadership, stewardship, just that understanding of like what's before you. But I love that you've led with that responsibility piece because I think as simple as it is, it's not always as simple to execute as we kind of been talking about that, you know, the journey of entrepreneurship."
+    },
+    {
+      "start": 1355,
+      "text": "So I love that because when you start thinking about the word responsibility, it doesn't become a one-two, I need to. It becomes a lot of times I have to. And it doesn't end up being something that you're pushed to. It ends up being a pool. That's why, especially if you're passionate and you're mission driven around the thing that you do, it's like, I need to do this."
+    },
+    {
+      "start": 1372,
+      "text": "I need to help out my team members. I need to help out my clients and customers, our investors, or however we define that and what that looks like. It becomes something that pulls you rather than something that pushes you. And I think when you get in that space, that responsibility becomes something that is part of you and a part of the things that you do as an extension of what you do and it becomes a lot of times a calling and a mission."
+    },
+    {
+      "start": 1394,
+      "text": "And that's why I love that definition because that responsibility I think carries a weight of what that can look like and the passion that can come from being able to execute on that. No, excellent. Well said. I really like that point. You kind of know you are running the right business when it becomes like a passion, when you're mission driven, when you know, hey, this is what I would be doing irregardless of everything else."
+    },
+    {
+      "start": 1414,
+      "text": "Yeah, what's the quote? Find something you love to do. You never work a day in your life. And I think that ends up being like a really big thing when you're able to kind of lean into that and find the alignment from that. Awesome, awesome, awesome. Well, Justin, truly appreciate that definition. Of course, I appreciate your time even more. So what I want to do now is pass you the mic, so to speak, just to see if there's anything additional that you can let our readers and listeners know."
+    },
+    {
+      "start": 1434,
+      "text": "And of course, how best people can get a whole view on the team and find out about all the awesome things that you're all about. Understood. And Gresham, thank you again for allowing me on the show. This has been great. Hopefully, I'm able to add the value to your audience. If anyone wants to reach out to me personally, feel free to reach out on LinkedIn. And now it's Justin Roopnarine."
+    },
+    {
+      "start": 1450,
+      "text": "I know it's a tough last name. But no, always want to help. Always want to add value. And, yeah, hopefully. Yeah, absolutely. And of course, to make it even easier, we're going to have the links and information in the show notes as well too, so everybody can follow up with you. I'm going to talk about all the awesome things that you're doing. But I truly appreciate you taking some time out."
+    },
+    {
+      "start": 1466,
+      "text": "I'll be scheduled to pop on the show and provide some value for us and to be able to help us understand how best we can set ourselves up for success. And I think one of the really big takeaways for me is that so often we over glamorize, maybe is the right word, the things that we're doing and not realizing that the power is in execution and power is in understanding what you're supposed to do and executing that on a regular basis."
+    },
+    {
+      "start": 1489,
+      "text": "And I love that you all have been able to do that. I love that you remind us of that. And of course, I appreciate you appreciate your time and I hope you have a phenomenal rest of the day. All right."
+    }
+  ]
+}

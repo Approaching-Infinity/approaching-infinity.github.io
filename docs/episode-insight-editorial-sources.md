@@ -12,6 +12,6 @@ Library play icon: Bootstrap Icons https://icons.getbootstrap.com/icons/play-fil
 
 ## New releases
 
-The scheduled RSS workflow builds each new page from the published feed. It displays publisher episode art, or the show logo when the feed has no art. Why listen uses an excerpt from the published notes. A locally curated portrait and question take precedence when supplied. The importer retains paragraphs, linked bullets and section breaks.
+The [scheduled RSS workflow](episode-sync.md) checks new and existing entries for missing transcripts, guest portraits, listening cues and provider links. Publisher artwork is a temporary fallback. Reviewed portraits and questions take precedence. The description audit above remains historical and independent of later automated transcriptions.
 
 Later runs fill missing Apple Podcasts and Spotify episode links from their public catalogs. YouTube requires a unique title match in the show's public full-video feed. Amazon Music's public catalog supplies direct links when the title uniquely matches the published feed. Pending or ambiguous releases use the Amazon Music show link. The weekly Amazon Music workflow checks the four latest episodes against the feed and reports differences in its GitHub Actions summary. When there is no verified full-length YouTube video, the episode page keeps the audio options.

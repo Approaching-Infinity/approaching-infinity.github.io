@@ -1,0 +1,258 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/128421831/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F435420603-44100-2-7630acc05c47c.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome back to Approaching Infinity. The show focused on all things finance, innovation, and technology. Today I'm joined by Mr. Evan Marks, a former hedge fund portfolio manager and the founder of M1 Performance Group, where he coaches traders, portfolio managers, CIOs, and executives on performing under pressure."
+    },
+    {
+      "start": 19,
+      "text": "Evan spent over 25 years on a buy side managing institutional capital after graduating from the University of Pennsylvania, where he played D1 Lacrosse. At 46, after a health scare, he walked away from the desk and retrained in neuroscience-based coaching. He has since coached the 7-time NASCAR champion Jimmy Johnson and the Hendrick Motorsports pit crew. He had a TED Talk in Houston this year on post-traumatic growth and has a book, The Quiet Edge, coming in 2027. What makes Evan particularly interesting is that he sat in both chairs, making decisions under"
+    },
+    {
+      "start": 51,
+      "text": "pressure with other people's money. And now being the person PM's CIO's call when pressure starts breaking their judgment. Mr. Marks, welcome to the show. Anything I missed? Justin, that was a hell of an intro and I really appreciate it. Did you miss anything now? But I, you know, I played both sides of this aisle and I'll tell you one thing. This other side that I'm on Cartley Inn is a little less stressful than my prior career. I'll tell you that much. Yeah. I can imagine."
+    },
+    {
+      "start": 76,
+      "text": "I truly think our audience is really going to enjoy this one because, you know, whether you're allocating capital, backing a founder, you know, you're ultimately betting more or less on how that individual performs under pressure. And like you said, you know, seeing both sides of that table really adds an interesting perspective. So today, I mean, we're going to more or less discuss the first, of course, the decision to kind of that career transition, so to say, what makes a great founder and where the method, so to say, reaches its limit."
+    },
+    {
+      "start": 103,
+      "text": "But before we dive into all of that, and you might give it a little bit of the Hero's Journey. Where did you start? What was the path from Lacrosse to Wall Street to M1? The floor is yours. You know, like I always say life is not linear and you better be careful what you wish for. But you know, I was a student athlete going to University of Pennsylvania and I had an identical two brother one, Wintley, and I blew up my knees twice. So I was the student athlete going into Penn and I blew my knees out my freshman year and I did it again my sophomore year. And I thought, you know, I was in a lot of pain, but more than that, the mental fatigue of not being a student-athlete anymore. I didn't realize the impact that on me"
+    },
+    {
+      "start": 139,
+      "text": "until I had time to reflect years later and why my behavior was the way it was and why was I reacting and I never, you know, back then in the 90s, you know, early 90s, we weren't talking about looking underneath the hood. Mental health wasn't, you know, front of mind. Mental performance was just get bigger, do more work and it took me decades to really realize the trauma that not pushing it aside, accepting help or understanding that accepting help was not a weakness and that it's a strength to ask for help. And finally, I was able to do to my 30s. And I was fortunate"
+    },
+    {
+      "start": 172,
+      "text": "I had a good career to kind of hide or masquerade what was going on internally. But then like you said in the intro, when I was 46, after doing this after almost 25 years on the street, it fell apart. I was sitting on a I was standing on a platform in the suburbs and I thought I had a heart attack."
+    },
+    {
+      "start": 189,
+      "text": "Top of my game, and as Wall Street people know, like, you know, the queer is not always linear. There was ups and downs. But I was in a good place, I believed. And then all of a sudden, I went down, had some brain scans done. They said years of chronic, chronic stress, some childhood trauma and also concussions affected a great matter in my brain. And they said, you have to make a decision. You can either keep living this life that's killing you, or choose something else."
+    },
+    {
+      "start": 214,
+      "text": "And by the way, Justin, I was 46. I had two daughters, just moved to the burbs. You know, I've been there for a couple years, have a beautiful wife. Like, what do you mean I have to make a decision? But it was one of those days where I was like, you know what, I've always wanted to be a coach and a teacher. So if I'm not going to do this now, when am I going to do this? And more importantly, I never wanted to be on Wall Street. I was just very good at it. I always wanted to create impact and be with people and understand them. And I got first and looked sitting on desks of how people actually behave. And why do they do what they do? I was always fascinated. It was incredibly curious. And there came this point at 46. I was fortunate to have a"
+    },
+    {
+      "start": 250,
+      "text": "coach, a performance coach at the time, who said, \"What did the odds become work with me?\" And she had no idea what was going on in my life at the time. And there I am at 46, 100% pay cut, went back to school to do something I always wanted to do. But the entire thing became, you know, I talk about emotions a lot as a coach. And the one emotion that trumps everything is something called Regret. Regret are the things not that we've done but what we haven't done. And I think all those years were just this avalanche about to come about, \"Ed, this is not the life that you want to live.\""
+    },
+    {
+      "start": 284,
+      "text": "And then at 46, I'm 54 now, I've been doing this over eight years, this is the life I want to live. So when people say you had such courage to move, I said, \"Well, I don't know about that.\" But at least I answered it and I listened to it. And now here I am at M1 Performance Group coaching some amazing people about Psychoanical Theriao Neuroscience and how they blend together the marriage of and I deal with people in your world and finance, incorporated athletics and it's a wonderful place to be. That's my story. Yeah. Really well said. Incredible story. And it's interesting what you mentioned. You didn't even want to be on Wall Street and you really found"
+    },
+    {
+      "start": 319,
+      "text": "your hit your stride and found your passion at M1. I do want to ask one follow-up more or less, right? It's funny you mentioned the platform, right? Like leaving a job more or less, you spent 20 plus years at, right? It's like you're like stepping off a fast train, right? You need to know if you'll have enough, right? Wherever you land, will you have enough saved up to last for a while? And the scary part, I mean, maybe for some isn't necessarily a jump."
+    },
+    {
+      "start": 344,
+      "text": "It's making sure you can afford to land. So for another, you know, what had to be true financially before you could walk away? What would you tell another, so to say 45, 46 year old PM, weighing the same move. Mental health is taking a significant toll on them. But what do they have to have in order financially to more or less make this jump or transition? Or does that even matter?"
+    },
+    {
+      "start": 365,
+      "text": "Does health take precedence? Well, you know, I think it's a great question. Financially, I was all right. But for how long? I didn't know. I was responsible for other things, other investments that I had made. So how long can I go follow this where I'm wrong? So when you talk about emotions, fear of embarrassment. Like here goes Evan Marks. He's leaving this career to do this. Fear of judging. What is he? Nuts? Judging myself? What am I? Nuts?"
+    },
+    {
+      "start": 392,
+      "text": "Fear of like what about responsibility? What about my family? So I had to sit with myself and say, okay, let me go give this a go. Let me go give this a try. So I gradually started building and building. But to really answer your question, there is a responsibility. I'm not dismissing that where people they want to follow their passion or they want to reinvent themselves or they want to go with different pay. Do I have enough money in the bank? But I will say this, I don't know the answer to that if you have a little or you have enough, but I will say this, there's never a perfect time for anything and it doesn't have to be perfect to start."
+    },
+    {
+      "start": 425,
+      "text": "So whether you know, let's say you did what I did and you want to get into coaching, slowly start to build on the side of what you think is possible. Is it responsible to take a massive leap. It depends on where you are in the spectrum. But I will say this, if you don't do something, that plane will stay on the tarmac. It doesn't need to be perfectly built, but it needs to start to get into the air and then you can start building. Is it scary? Yes. Does it take courage? Yes. Do you have to do your homework and be responsive? Yes. But can anybody do it?"
+    },
+    {
+      "start": 458,
+      "text": "Absolutely. We all have this opportunity to reinvent ourselves. It just takes a bit of courage, but it's one of those things you don't have to jump into it. It doesn't have to be all or nothing. Like we hear that all the time from the gurus. It's all or nothing. It doesn't have to be that way."
+    },
+    {
+      "start": 474,
+      "text": "What happens is that you want to do if you're trying to reinvent yourself or do something different, start building small, you know, small steps, start creating some evidence, start stacking evidence that you know what, I think there's a possibility this works and keep working at it. And that's what I did. You know, when I started M1 Performance Group 3.5 years ago or 3 years ago. I didn't even know what social media was. The fact that I did a TEDx talk is crazy. But it would be small and it's so cliche, Justin, and you probably know this also, these small little intentional steps, just as we talk about how money compounds, which we all know"
+    },
+    {
+      "start": 509,
+      "text": "what that means, it's a curve, all of a sudden it doesn't look like anything, it starts to go, like, wait a second, now we're compounding. Behavior does the same exact thing. If you give it a chance to compound in your intention. So anything is possible. Right. I don't think a lot of people realize that compounding effect, so to say, applies to a lot of different areas and behavior. I guess it's one of the areas where people don't really think of it too much, you know, but it's very true. Behavior compounds, attitudes, habits, what is it, devices, everything, you know."
+    },
+    {
+      "start": 543,
+      "text": "And we get to take ownership of that, right? So when you have somebody managing money, whatever happens, whether it's a fund and it just goes up, you've outsourced that. But you have this opportunity to own it. Like you can control your behavior. I'm not saying you can control your destiny and fate. There's a possibility. But the odds are better if you take full ownership of what you're doing. And you don't have to be perfect to be great, by the way. Nobody's perfect. Maybe when you're six feet under, you're perfect. But give yourself the opportunity to go explore. Be curious."
+    },
+    {
+      "start": 571,
+      "text": "Incredible. Just to frame things out a little bit more for our audience as well, you know, you're also a restaurateur, founder of M1 Performance. Describe what M1 Performance Group is the mission, the value there, and also your history as a restaurateur. So a restaurateur is a stretch. I invested in restaurants. My identity is when brothers started a hell of a chain of restaurants in Australia and I was one of the early investors."
+    },
+    {
+      "start": 593,
+      "text": "So my path goes off to my brother who was just a beast. So I can't say I'm a restaurateur. I can say I was with my brother when he started. So I'm not taking any credit for that one. But you know what it is, though? It's interesting. And I'll go into the second question. Entrepreneurs or people who develop things, there's a different mindset."
+    },
+    {
+      "start": 611,
+      "text": "It's really this curiosity mindset of what's possible. And they have this ferocious appetite for risk. And for some reason, the emotions of fear of judgment, fear of embarrassment, fear of rejection, fear of loss, it's almost like they've taken that, they could see it and they just push it aside a little bit."
+    },
+    {
+      "start": 627,
+      "text": "But they know it's there. But they have now they train their minds to say what's possible. And thus it comes out in their behavior. So M1 Performance Group, we're behaviorists at the end of the day. We're in the game of making best decisions. So at M1 we marriage the why and the how."
+    },
+    {
+      "start": 644,
+      "text": "Why do we do what we do, which is psychoanical theory? How we were programmed as children? What were our environments like? What was I predisposed to? And is that in my circuitry, my program of how I really behave unconsciously? And then the how? How do I create change? But not temporary change. Long, last and fundamental change."
+    },
+    {
+      "start": 665,
+      "text": "And that's neuroscience, right? We know the brain has its ability to adapt. It's plastic, right? We talk about neuroplasticity, how we can have an existing emotion, create space, consciously choose a behavior, and the brain experiences something different. Now you do that over and over again, you start to build new circuitry in the brain at any age. So my goal is I can't tell people how to feel, but I can definitely train them to how to behave and be visible in the moment."
+    },
+    {
+      "start": 695,
+      "text": "So at M1 we leave about visibility. And what is visibility? Visibility is being conscious in the moment, making best decisions that is not reactionary, but proactive and responsive. So you'll hear a lot, and this is obviously a financial, you know, we've talked about finance here. We know what intuition is and we know what impulsivity is. So for the listeners, intuition is like a sense of calmness. Like we know something. We've experienced that. It seems familiar. Impulsivity is like an ocean that's rocky. It's chaotic. So we always want to be in a position to make decisions in a"
+    },
+    {
+      "start": 731,
+      "text": "calm nature. So to understand your impulsivity and your reactionary stance, whether it's making investment decisions, the world of trading portfolio management, being a CEO or C-suite executive athlete, having the ability to down regulate, put yourself in a state to be visible in the moment to make best decisions. It goes a little further than that at M1, but that's kind of the gist of I want people in the pocket aggressively patient to make best decisions. But this is repetitive, right? Justin, because I can make the best decision with the best"
+    },
+    {
+      "start": 764,
+      "text": "information and not have the result that I want. And people get thrown off by that. But that's an independent event. We start to group decisions together. The byproduct is what you're trying to accomplish. But if you're focused only on the out and not the inputs necessary to get there, because that's really where the dopamine lies, that's really where momentum lies, that's really where you want to be sitting. Because when you think about outcomes, why put a limit on yourself? If I could get my people to really concentrate on the inputs, you write your own story. It's just training and that's what we do at M1."
+    },
+    {
+      "start": 798,
+      "text": "So, that's an incredible mission, incredible journey and honestly you hit the nail on the head on more or less our second topic and just to reiterate, the second topic we had in mind was what makes a great founder and entrepreneur and I think you hit so much of that already there where, you know, just to recap and you know hone in on some points."
+    },
+    {
+      "start": 817,
+      "text": "Being able to function under pressure, especially in a high-stakes finance environment or any environment. Easier said than done. Having that proactive rather than reactive mindset. Being able to be coachable, right? There's just so much in there. For me personally, I think the hardest part is remaining consistent over time. Because you know, that compounding curve going back to that. Sometimes time takes longer than you think. The light will hit you with things you're not really prepared for, but the best way is the experience of you know, getting knocked down, getting back up. How do you, you know, some founders fail."
+    },
+    {
+      "start": 849,
+      "text": "How do you know? Most founders fail. Yeah, there you go. Most. Right. They fail at some point, but they come back. What makes them? What brings them here? You know what's interesting? You mentioned something about time. And time can be an ally or a foe. So when it's an ally, founders have this innate ability to be consistent and curious. And the thing about curiosity, curiosity in its essence is just information seeking. So the door of failure is open and the door and the door, excuse me, of possibility"
+    },
+    {
+      "start": 881,
+      "text": "is open at the same time. So what happens is when you have a curious mindset as a founder, we know both exist, but for some reason, the fear of whatever it may be does not hold them back because there's a possibility. So it's a great way when we talk about psychological theory, we talk about something called resistance. It's like deep in the unconscious, like why am I not doing what I should be doing? There's a poll, but the world of curiosity kind of lessens that poll a little bit because we're open the door of failure. It may not work, but it gives us this opportunity to go see and seek information. It's such a wonderful"
+    },
+    {
+      "start": 916,
+      "text": "place to be because it doesn't hold you back. We may be wrong, but let's go see. By the way, we may be right. So a lot of founders are very curious in nature, very inquisitive, very innovative, almost like for this podcast. That's a great characteristic of a fountain."
+    },
+    {
+      "start": 932,
+      "text": "Excellent. And so just going back to time, just real quick. So when you think about time, time is an ally of foe because time is an ally when you start stacking. When days, weeks, and months start to stack with intention and you look back in six months like, \"Wow, I can't believe where I've come.\" Being very intentional with your time and how you're making decisions and how you're thinking, metacognition. And time becomes a foe when nothing changes if nothing changes. If we're not consistent, if we're not intentional, if we're not clear and being visible on what needs to be done. Also, you look back six"
+    },
+    {
+      "start": 965,
+      "text": "months. And as Pat Riley used to say, if you're not getting better, you're getting worse. Nothing has happened. You haven't had the ability to stack. You haven't had the ability to compound because usually it's fear of something like Adam Grant, who's this great psychologist out of Penn has a great line. Procrastination is not the lack of efforts and fear of a future feeling. Excellent. Yeah, I really like that quote too."
+    },
+    {
+      "start": 987,
+      "text": "Just out of curiosity, what you're saying is truly resonating and all of it, you know, the aspect of curiosity being able to kind of continue in the storm, so to say, is definitely a quality that just, you know, you need to embrace. Just for the audience, do you notice from at least from people you've coached a lot of similarities, the people who've actually become great founders, operators, is there a lot of crosstalk with people who make great PMs, great traders as well. Do they share that same appetite and curiosity, the kind of ability to not shrug off risk but to accept risk and just keep moving on? Or are there different personas,"
+    },
+    {
+      "start": 1020,
+      "text": "so to say, in Europe? Well, one is they're very coachable, believe it or not. So they know, you know, when we think about performance, Justin, performance equals potential minus interferences. That's a simple equation, which was from Tim Galloway in the 70s. He wrote a book called The Intergame of Tennis, and they wrote a book, I think, called The Intergame of health. Great books, by the way. But the top performers know there's interferences happening, and they're not, everybody's susceptible to it, and they're aware of that. So like I was saying in the beginning of this podcast for myself, I wasn't willing to get help because I thought it was a weakness. For some reason, the top performers do not think that way."
+    },
+    {
+      "start": 1057,
+      "text": "People I serve who run billions and billions of dollars are constantly looking for help and improvement and being curious enough to know that they don't know, and they need to be adaptable within the structure and flexible. They know how important the mental game is. And these guys, if I, these guys are killers, but they have this insatiable mindset of that they're not there yet. And how do I need to get better? And it's this feed forward sort of mechanism where feedback is what I do wrong. It's a little bit of rumination. They're like, what do I do well? And where do I need to get better? What am I not seeing? And we talk about"
+    },
+    {
+      "start": 1091,
+      "text": "metacognition, which is to think about thinking, what am I not doing that? I should be, and they, and it's not like it's every day, it's got to be better and better and better. They'll consolidate. Right? When we talk about mental foundations, like how we wire, we want to build these foundations that we can leverage. And for these people who live in this left lane, are insatiable about looking under the hood and making sure everything is oil. And more importantly, when things are going well, and which is very, which is a very common denominator for entrepreneurs and people,"
+    },
+    {
+      "start": 1123,
+      "text": "there's a healthy paranoia, which isn't bad by the way. They want to make sure everything is operating smoothly. So usually people only do this when they're struggling. But what I know is people who do well, people who have success and want to stay successful are constantly in a mode of reflection. Very interesting point. Yeah, the ability to look back, be proactive when things are not only going wrong, but things are going well, because usually when things are going well, everything's, you know, you're in the left lane cruising, but you know, having that... That's where the blind spots start to show up. How do you stay successful? We all have moments of success,"
+    },
+    {
+      "start": 1157,
+      "text": "but how do you stay successful? We know in struggle we learn. That's the oldest cliche, but we forget that in success, that's really where foundations are really built. Because we can easily lay off the gas, easily get sloppy, easily get lost in thought. How do we recommit when things are going well? Foundation in the brain, that's when it really starts to clip. Because there's moments of we don't deserve this. Why me? Why am I lucky to be in this situation? My father's point was could I never really be anything? Now here I am, do I even believe it?"
+    },
+    {
+      "start": 1189,
+      "text": "All this stuff is literally playing in the unconscious. And I think we all can relate to that a little bit. I wholeheartedly agree that the subconscious is powerful. Moving on and then, you know, just everything you said so far is kind of the accumulation, a little bit of a curveball, so to say. You know, in your experience, everything at M1, and maybe as a PM in the past. You've had a lot of clients, trained a lot of people, made a lot of success stories."
+    },
+    {
+      "start": 1214,
+      "text": "In your opinion, is any kind of person generally unreachable, uncoachable, if they're just not, don't have the humbleness to accept that coaching? How do you decide whether someone is worth investing your time, your coaching ability, your wisdom into it? - That is an incredible question."
+    },
+    {
+      "start": 1231,
+      "text": "And then the answer is, I don't accept everybody. It has, you know, 'cause what we're doing is not positive psychology. It's really exploring the past and exploring the psyche and at the same time creating house. Right? Because if I just put somebody on a couch, it's more like therapy."
+    },
+    {
+      "start": 1247,
+      "text": "This is really... I don't need somebody to feel that good and I can still move them down the field. There's a lot of them changing behavior because behavior changes before feelings. So for a lot of people, they have to buy in that, you know, just when somebody asks me, \"When am I going to see results?\" And I say, \"I have no idea.\""
+    },
+    {
+      "start": 1263,
+      "text": "That's when I know if they want to come on this journey with me. Because I don't know when things start to connect. My goal is always like, I'm out here to make you feel good. I'm here to change behavior because I know behavior needs to change before feelings. So when I speak to Piddlehead and it's an intake, they have to understand that there are no guarantees here."
+    },
+    {
+      "start": 1281,
+      "text": "I got to know where you're starting from. I got to get to know you. And then we start to build this relationship and journey. So is everybody coachable? No. Some people are not curious enough or open-minded enough to actually see that there are interferences. But if you are, if you know something's wrong with your game, even if you're at the elite level or not even at the elite level, and you're curious to know why this is happening, and you're open to psychological theory, neuroscience, all these great things, it's always evolving, but maybe not psychological theory, this is the game you've got to be in."
+    },
+    {
+      "start": 1313,
+      "text": "Because at the end of the day, my goal is for people to have choices and to really become a better student of themselves. And it just like going back to the last question, It just seems that overachievers want to become better versions of themselves, but more importantly, they want to become students of themselves."
+    },
+    {
+      "start": 1329,
+      "text": "So when I get a feel for somebody wants to be in that lane, then it's a beautiful match. Incredible. Well said, Ed. I'm not sure why. Just keep going back to that compounding example. It's exactly as you said, maybe just to mentally illustrate it. The reason compounding works over time, in my opinion, is you don't take things out of the piggy bank, so to say."
+    },
+    {
+      "start": 1346,
+      "text": "Like if you're going compounding, you continuously take things out mentally, financially. You can't compound as much. So to say, people sometimes might be coachable in the beginning and might become uncoachable or whatnot. It's just interesting, maintaining that consistency over time. That's why, personally, you don't have the main issues."
+    },
+    {
+      "start": 1364,
+      "text": "The ability to keep showing up every day, have passion, be present, and remain consistent and continuously compound. It's tough, but it's just a mental battle to get over. And the ability to think, \"Hey, if you're with us, you're on from your piggy banks, you're actively negating that compounding effect.\""
+    },
+    {
+      "start": 1380,
+      "text": "\"And every day is not going to be a Picasso, right? It's not going to be a Picasso every day. But you know, I forgot who said it, but quit tomorrow. Just don't quit today. Quit tomorrow and do the same thing. Give yourself the opportunity to change. Give yourself the opportunity to change your narrative. Give yourself the opportunity for possibilities."
+    },
+    {
+      "start": 1399,
+      "text": "And that's the whole thing. Like when I say I don't know when it starts to connect. I wish I had that crystal ball. Maybe I don't, because I'm so curious to see how people tolerate it, but I know it works. I know through repetition and I know how the brain works, but I know that perception follows belief also. If we start to believe that we are consistent, even in the mucked, even when we don't want to do it, your perception of what's possible changes. You don't have to be the CEO of the biggest company in the world. Whatever you want to accomplish, it's a great road to go down. When you are able to take ownership"
+    },
+    {
+      "start": 1434,
+      "text": "of your behavior, and we're not perfect. And by the way, you don't have to be perfect to be great. I'm a wonderfully flawed individual. And my wife and brother will tell you that. Not my kids though. Well, maybe they do behind the wheel. But I have a lot of work ahead of me at 54. There's so many things that I want to get better at that I know that's going to take consistency and intention. You know, as I did at TEDx, I'm getting on bigger stages. I never thought I'd be a speaker. But I know how to talk. But I went to grad school at this place called heroic to really refine my craft and to learn and learn and"
+    },
+    {
+      "start": 1467,
+      "text": "learn. Some curious, I think I'm decent. What am I really possible of doing? You know, when you talk about capability, like obviously, I think many people are fans of Nick Saban, he talks about a capability gap. What are you really capable of doing in the face of any emotion? I'd rather be judged and not judged at all. That means I'm doing something."
+    },
+    {
+      "start": 1487,
+      "text": "Very well said. Yeah, as we wrap up everything, Mr. Marks, any final words of wisdom, lessons learned or advice regardless of topic you want to share with the audience? This may be delusional, but I really think anything is possible. If you really, not even your mind, if you put your behavior to it, like I'm not going to be an NBA All-Star, right? So I'm not that delusional. But give yourself the opportunity to succeed. And I have one thing, and we say it a lot of M1, you have to slow down in order to speed up."
+    },
+    {
+      "start": 1518,
+      "text": "And slowing down has nothing to do with gas. It's really being intentional with your attention and your behavior and give yourself the opportunity to start connecting those things because like we were talking about compounding it's the same thing you need to slow down in order to speed up you're gonna have negative thoughts say I'm a scared I feel this way I feel this way create space for you so but where do I want to be and start building that way and give yourself the opportunity to be successful or give yourself the opportunity to experiment"
+    },
+    {
+      "start": 1552,
+      "text": "and give yourself the opportunity to be curious and come visit M1 Performance Group. We've got a great website. I'm going to have a little plug-in. Some great resources, some great insights, some great podcasts. My team has done a great job, but change the narrative. You don't know what you can do. I'm telling you. Anything is possible. That's exactly the next point. You know, where can people learn more about your work, M1 Performance Group and, you know, your upcoming book, The Quiet Edge? Where should they go? So I'll tell you, the book is being written now on the Quiet Edge is, I don't know Justin, if you've ever read the book Tuesdays with"
+    },
+    {
+      "start": 1584,
+      "text": "Morrie by Mitch Albom. It's a fable. It's absolutely, you probably read The Alchemist, which is just one of us. So we're writing a fable on performance called The Quiet Edge. And it's a story about three people and lessons learned. And I'm very excited. I didn't want to write a how-to book, because I think those grab a lot of dust on the shelves. I wanted to tell a story. So that's coming out, hopefully second or third quarter of 27. M1PerformanceGroup.com is our website. We have great insights and we have some great resources and some wonderful podcasts that are on that. Evan Marks on LinkedIn, E-Marks 72 on Facebook, Instagram,"
+    },
+    {
+      "start": 1619,
+      "text": "and for people who are interested in this, we also have something called the M1 Mental Training Academy. It's a group coaching cohort that's six weeks. We launched in November, we're in November 1st, November 3rd, it's full right now. Our next one is January. It really teaches you the fundamentals of mental training, which is aggressive patience, intuition versus impulsivity, mental architecture, evidence stacking like we discussed today. So that's a six-week cohort led by me. It's a live, they're live sessions. So that's our, one of our verticals"
+    },
+    {
+      "start": 1651,
+      "text": "we're building out and we're excited about it. Incredible. Looking forward to hopefully joining the next group. That'd be great. Mr. Marks, thank you for sharing your story and your mission. I truly appreciate it. And to the audience, Approaching Infinity. Stay tuned for more insights. Talk soon."
+    },
+    {
+      "start": 1667,
+      "text": "Thank you."
+    }
+  ]
+}

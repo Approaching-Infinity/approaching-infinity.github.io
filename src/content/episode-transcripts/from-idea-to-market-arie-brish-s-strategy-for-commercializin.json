@@ -1,0 +1,370 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/83017816/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F83017816%2Fe23d9b3da48763271aa95a112cea8042.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now, here's your host, Justin Roopnarine."
+    },
+    {
+      "start": 25,
+      "text": "Welcome back to Approaching Infinity, the show where we focus on all things finance, innovation, and technology. Today, I'd like to introduce Mr. Arie Brish. He is the founder and principal of CXO 360, a leadership advisory and business consulting firm that's raised over $100 million for various projects."
+    },
+    {
+      "start": 47,
+      "text": "Mr. Brisch is also an integral part of the faculty at St. Edward's University where he plays an instrumental role shaping the minds of students through courses on innovation, business strategy, and entrepreneurship. Finally, he is a best-selling author with his business book \"Lay an Egg and Make Chicken Soup\" that focuses on all his compelling work, as well as insights and tools for successfully executing and commercializing innovation."
+    },
+    {
+      "start": 76,
+      "text": "Mr. Briche, welcome to the show. Anything I missed. Good morning, good morning. Thanks for having me. If you missed anything, we'll talk about it during the conversation. No problem. Thank you again for joining."
+    },
+    {
+      "start": 92,
+      "text": "Originally, I stumbled upon your profile just doing research various things. I noticed your roles serving on various boards, different CEO, managerial and CEO positions, and just your strategy in general. And I was intrigued by your work. For the listeners, we had a conversation about a week ago."
+    },
+    {
+      "start": 111,
+      "text": "We mainly focused on the different types of innovation, technology, the separation between the two, what makes it good or bad. But I want to give you a chance first to maybe do your hero's journey, kind of where you started off and how you came to where you were today."
+    },
+    {
+      "start": 129,
+      "text": "And maybe you're passionate about along the way. Okay, thanks for having me again. I made most of my career in the technology field, but what I realized over the years, and it took me several years to realize, to come to that realization, is that the success in innovation is in most cases not about the technology and not about the idea."
+    },
+    {
+      "start": 158,
+      "text": "It's more about the execution and the business model. Sometimes there is a technology component to it, but not always. So even when there is a technology component, in many cases the business model is what made it a successful journey."
+    },
+    {
+      "start": 182,
+      "text": "You can take several examples from history. For example, IBM PC, that's like 30-40 years ago case study, they did not succeed because they had the best technological solution."
+    },
+    {
+      "start": 201,
+      "text": "Their success initially was on the business model where they opened up the architecture for added components to the overall system."
+    },
+    {
+      "start": 217,
+      "text": "They coined the term value added reseller. Before that most companies when they designed their solution for a particular application, they designed it from A to Z."
+    },
+    {
+      "start": 233,
+      "text": "IBM were the first one to say, \"Okay, we'll do a generic basic platform and you guys come and we'll open it up. You guys come and add your software or your hardware or whatever it was and create the complete solution whether it's a system for a dentist or a system for an accountant or a reservation system for a hairdresser or whatever each value added reseller added their application specific component on top of the generic PC."
+    },
+    {
+      "start": 275,
+      "text": "Well, one other comment about the IBM PC when the microprocessor suppliers came to apply for playing with IBM PC. I was at the time working for Motorola Semiconductor. I think Motorola did not choose to apply for this."
+    },
+    {
+      "start": 294,
+      "text": "Intel applied with what was at the time the state of the art microprocessor and IBM told them that's too much. You have to scale it down. So basically IBM made the Intel scale down the microprocessor at the time, it was an 8086."
+    },
+    {
+      "start": 315,
+      "text": "They scale it down to the 8088 because the 8086 was too powerful, too expensive, blah, blah, blah. So the IBM PC was not, by design, was not the state of the art of its time. It was like an arch below."
+    },
+    {
+      "start": 334,
+      "text": "But the lesson learned here is the success was in innovating a business model that was not common at the time. I see. So they mainly, I don't know if you would want to call it like, they controlled the market early on because they were, I guess, the early mover."
+    },
+    {
+      "start": 354,
+      "text": "And then when other players, like you said Motorola, tried to come in with their chip, even though it was better, you know, most of the players were already on that IBM platform. And although, like you said, they mentioned, you know, they didn't have the best technology, but they had the users in the platform early on. And I think that model has even been helping. You can even see it today, like you said, many examples."
+    },
+    {
+      "start": 372,
+      "text": "That's interesting to think about. And on that note too, it's like not many people, you know, when they think innovation, they think of like, this is the idea, this is what I want to do. You know, it's going to change the world, but they don't really think of the marketing or the business strategy."
+    },
+    {
+      "start": 388,
+      "text": "And I was hoping maybe you can touch on that a bit. Yes. So, yeah, yeah. So, so, you know, the greatest idea in the world and the greatest technology in the world will not succeed if you do not execute properly."
+    },
+    {
+      "start": 407,
+      "text": "So the formula for success is good idea and a good idea definitely as we talked before doesn't have to be technology. In most cases it's a business model. So a good idea but excellent execution."
+    },
+    {
+      "start": 428,
+      "text": "You're going to fail no matter how good your idea is if you do not execute properly on the logistics, the marketing, the sales channels, customer relations, public relations, blah blah blah. There are so many components that needs to all come together successfully for the idea to be a commercial success."
+    },
+    {
+      "start": 456,
+      "text": "Another example from history, I like historical examples because you can look 50 years or 100 years back and see what worked and what did not work. So the classical model or the classical icon, I'd say even it made it to be an icon, a classical icon for innovation is the light bulb."
+    },
+    {
+      "start": 483,
+      "text": "So people give the credit to Thomas Edison, but Thomas Edison is not the one that invented the light bulb. It was like 70 years before Thomas Edison, a UK guy, Sir Humphrey Davis, invented the light bulb, but he did not try to make it a commercial thing."
+    },
+    {
+      "start": 515,
+      "text": "His motivation was a scientific one. He wanted to show that if you run electricity through a filament, the filament will glow. But from that, to make it a commercial success, Thomas Edison had to make extensive research on what's the best filament that will last for several months."
+    },
+    {
+      "start": 539,
+      "text": "You don't want it to burn off after a few minutes. What is the best shape for the glass, the thickness of the glass, the gas inside the light bulb. The screw, how to screw it and unscrew it from a socket. Even the switch on and off is one of Thomas Edison's inventions."
+    },
+    {
+      "start": 563,
+      "text": "And last but not least, he understood that you must recruit an ecosystem to make it happen. He started one of the first utility companies to deliver electricity to the homes and offices."
+    },
+    {
+      "start": 582,
+      "text": "Because without the delivery of electricity, the light bulb is just a useless gadget. So he invested in creating the Edison utility company. There are 300 patterns around the light bulb, all the components."
+    },
+    {
+      "start": 604,
+      "text": "It's a multi-discipline invention that there is no one person. That's another thing in modern innovation. If you take even the computer mouse, there are so many disciplines involved in making it happen."
+    },
+    {
+      "start": 623,
+      "text": "No one person can do it alone. You go to the light bulb. You need to create the metal for the filament, the glass, the socket, the screw, and bring the electricity."
+    },
+    {
+      "start": 640,
+      "text": "And above all, also the high-volume manufacturing because you need to make millions of them successfully and reliably to make it a commercial success if you make it. You know, 5 or 10, that's not good enough."
+    },
+    {
+      "start": 656,
+      "text": "So that's the success of Thomas Edison. The other thing he pioneered, and that's very important also to the mouse example and many others, he pioneered the multidiscipline innovation with a tin."
+    },
+    {
+      "start": 675,
+      "text": "Okay, before most innovations were like a one person invention and what have you, but he created the whole lab of team of people. Each one had their own specialty in a different discipline that requires to bring it all together to a successful product."
+    },
+    {
+      "start": 697,
+      "text": "That's interesting. So he, I mean, you really went end to end there too where, you know, although the light bubbles invent, the technology was there. Thomas Edison was the one who actually went end to end, you know, getting the patents, making the utility companies, bringing it to scale, producing it for the market and bringing the team on board to just keep the process going for until today. Well, more or less. Yeah, that's incredible."
+    },
+    {
+      "start": 724,
+      "text": "And I think you also had a quote or slogan from your book, right? The innovation is equal to the idea times the execution. Yeah, I think that summarizes it. So for all you mathematicians, you are a mathematician. I try to condense it into a simple formula and that idea times execution, if one of these doesn't work, it's like multiplied by zero."
+    },
+    {
+      "start": 751,
+      "text": "Exactly. One other thing to note too, focusing on that business strategy or marketing strategy, I guess based on the innovation or idea you have, is there a certain type of business strategy one should take?"
+    },
+    {
+      "start": 767,
+      "text": "Is there a one size fits all? Are there some general principles? That some shaker is everything going to be different. The business strategy will be different for every idea. The approach will be different every time. Another common thread I think that you see in different successes is what I call emotional innovation."
+    },
+    {
+      "start": 790,
+      "text": "Even when the... so emotional, we just had a Valentine's Day yesterday, I don't know when you were going to aeo it, but when you buy flowers to a loved one that's a pure emotional product, so to speak."
+    },
+    {
+      "start": 810,
+      "text": "But in many cases, even if the product is a functional product, in many cases the motivation to buy is emotional. One of my favorite examples is Tesla."
+    },
+    {
+      "start": 830,
+      "text": "When they first came with the initial electrical sports car they had, like in 2010 or whatever, the buying motivation for the early adopters, in many cases, was an emotional buying motivation."
+    },
+    {
+      "start": 852,
+      "text": "Because if you do the math, once again we're mathematicians and financial people here. If you do the math, I did the math, the return on investment when you buy an EV, saving on gasoline versus a little bit that you pay extra on your electrical bill, return on investment is close to 100 years. So there is no, what depends on assumption, how much mileage I drive and gasoline prices and what have you, but it's somewhere between 80 to 100 years."
+    },
+    {
+      "start": 891,
+      "text": "So the motivation to buy an electrical vehicle is not financial, financial or non-functional motivations such as I care about the environment, even though my one EV is not going to fix global warming, but that's my small contribution to reduce the global warming."
+    },
+    {
+      "start": 914,
+      "text": "So it's emotional, emotional motivation or partially emotional. When Tesla came with a sports car, it was pretty expensive. So people want to show off that I can afford a $100,000 vehicle or $120,000 whatever it was cost."
+    },
+    {
+      "start": 937,
+      "text": "It looked cool, it really looked cool. So people buy it because I look cool in this vehicle. So all of these things are emotional. I want to show my buddies in the office and my neighbors that I care about the environment that I can afford a $120,000 vehicle and I look cool in that vehicle."
+    },
+    {
+      "start": 959,
+      "text": "So all of these are emotional considerations to buy to be an early adapter of the electrical vehicle. The financial was not there. So reliability and quality, if you remember, Tesla at the time did not have dealerships in the different cities."
+    },
+    {
+      "start": 983,
+      "text": "So if something broke in the car, you had to ship it to California, get it fixed and get it back. So you lose two or three weeks. Even if it was something small, stupid, normal repair, you lose two or three weeks on the shipping to California and back."
+    },
+    {
+      "start": 1002,
+      "text": "So the liability was not the motivation. There was almost no functional motivation at all, except for the emotional thing. That's really incredible to think about too, because back in those early days, especially with that EV example, you could see now, it was really inconvenient."
+    },
+    {
+      "start": 1022,
+      "text": "Of course, like EVs, great innovation, amazing technology. But like you said, the issues were the right liability once you actually got on the road. I mean, I didn't know that statistic where it was like 80 to 100 years to get your ROI. That's something."
+    },
+    {
+      "start": 1039,
+      "text": "And then going on that point, I want to talk about a little bit like you mentioned, I think it was in your book or a quote, that most people confuse technology with innovation and also balancing that emotional aspect in there. Can you touch on that point a bit?"
+    },
+    {
+      "start": 1056,
+      "text": "Maybe how do people confuse it? What are the different types? Yeah, it's all about perception. People think that innovation has to be with the technology. But if you look at many recent successes, even if it's there is a technology component to the success, take Uber, for example, they call themselves Uber technology, but they did not invent any new technology."
+    },
+    {
+      "start": 1085,
+      "text": "They did not invent a GPS. They did not invent credit cards. They just took several different technology components together to create a new service. So their innovation was in the new business model to bypass, you know, taxis and buses and get this ride sharing."
+    },
+    {
+      "start": 1108,
+      "text": "That's an example of Uber. Same thing with Airbnb. They did not create any new technology. It's a technology-based service, but their innovation was in the business model, not in the technology that is creating this business model successful."
+    },
+    {
+      "start": 1132,
+      "text": "The technologies, in both cases, in Uber and Airbnb, the technology was there. Take Domino's Pizza, okay? Domino's Pizza is a perfect example for this conversation."
+    },
+    {
+      "start": 1150,
+      "text": "Why? Domino's Pizza went IPO about the same time as Google within a few weeks apart. If you invested $1,000 in Domino's Pizza IPO and $1,000 in Google IPO back in the days, Domino's Pizza did two times better than Google."
+    },
+    {
+      "start": 1173,
+      "text": "Even though Google is considered the darling of Silicon Valley or one of them, Domino's Pizza, they are technology based. You order your pizza on the internet or when they started, you order the pizza by telephone."
+    },
+    {
+      "start": 1189,
+      "text": "But they created a new service that they bring the pizza to your house very quickly. At the time they committed to 30 minutes, now they are not committing because of some liability issues."
+    },
+    {
+      "start": 1205,
+      "text": "Some of their drivers had accidents and people sued them and so they are not committing themselves to a certain delivery time. But their delivery time is pretty quick. So they did two times better than Google. But moral of the story, it's not about the technology, it's about good innovative business model and service."
+    },
+    {
+      "start": 1229,
+      "text": "Excellently said. Even today, I'm taking that Domino's example. They were one of the first movers to more or less put out an app where you can order the pizza from the app. That was much far ahead of their competitors at the time and now they have such a large market share. I believe they are number one."
+    },
+    {
+      "start": 1247,
+      "text": "The only better deal you can make is if you can fax a pizza or send it as an attachment to an email. But that's a little infeasible. Maybe it will be and somebody will figure out how to do it."
+    },
+    {
+      "start": 1267,
+      "text": "That would be something, a 3D printed pizza. One other item to note though, I know, so I'm convinced on the importance of the business strategy, the marketing for their overall innovation success, so to say. But how important would you say is the inventor's network? I know you mentioned team before with Edison's example."
+    },
+    {
+      "start": 1290,
+      "text": "But how do you build a network that will more or less propel your idea or innovation? Or how important is having a team or network for the idea of success? Well, there are two parts to your question. One is you call it the team. So I need to hire the right people."
+    },
+    {
+      "start": 1312,
+      "text": "And if you're a startup venture, you're very sensitive to how much money you spend initially. So you want to find the two or three co-founders that can do the job of 10, 15 other people in the corporate world. So that's very tricky to find people that are multi-disciplines who can operate and design the hardware, do the software, so that's the internal side of the network."
+    },
+    {
+      "start": 1346,
+      "text": "Know the right people to hire. There is also the outside two components, at least two or three components to the outside network. One is a network with an investment community, a network with the potential customers community."
+    },
+    {
+      "start": 1368,
+      "text": "So basically one of the important things in innovation is, in many cases if it's Sonyo, there is no ecosystem for it. So you need to create the ecosystem and that requires a network with the proper government agencies."
+    },
+    {
+      "start": 1394,
+      "text": "So if I invent a new medicine, I need to have access to the government agencies that need to approve it. I need access to the physician doctor's community that needs to prescribe the medicine."
+    },
+    {
+      "start": 1412,
+      "text": "I need access to the medical insurance companies that will approve my new medicine in the insurance coding system. I need a network with the pharmacies that are actually going to buy it."
+    },
+    {
+      "start": 1433,
+      "text": "So the actual transaction of seller buyer, if I am a pharmaceutical provider with a new medicine, my actual customer that put the purchase order and pay me is the pharmacy."
+    },
+    {
+      "start": 1450,
+      "text": "But I have all these other communities in the ecosystem, the governments, the doctors, even the patients you see on the TV ads, tell your doctor to prescribe this medicine. The doctors should know better than me why should I tell the doctor. So they are going to the customer, customer, customer, third level to the patients to tell the doctors to prescribe this new medicine."
+    },
+    {
+      "start": 1474,
+      "text": "The doctor is supposed to know about it better than anybody. That makes sense. The network is a lot bigger. Like you said, the team, you want a Pareto principle, essentially, you know, the people who... Even in a pharmaceutical, there are several disciplines."
+    },
+    {
+      "start": 1490,
+      "text": "There is the chemistry, there is the medical doctors that do the research, the chemists that, you know, mix and know what chemistry, the people that package it, so you need to be a packaging."
+    },
+    {
+      "start": 1506,
+      "text": "There is, by the way, in a medical, in a pharmaceutical field, packaging is a big thing to make it... they have all these fancy packages just to impress the clients. So if I see a fancy package, I think this is a fancy medicine, but it's not."
+    },
+    {
+      "start": 1525,
+      "text": "The package is designed to be fancy just to impress the patients. Yeah, that's definitely something to think about there. I want to pivot for a moment to talk about your role at St. Edward's and more or less how you structured the courses for, I guess, the dynamic and changing business world to focus."
+    },
+    {
+      "start": 1545,
+      "text": "You know, how your coursework focuses on innovation, business strategy and entrepreneurship. How has that changed over the years and how is it preparing future generations to think about innovation the way you're describing it? Yeah, so everything we talked about this morning is messages I try to deliver to my students."
+    },
+    {
+      "start": 1564,
+      "text": "The fact that innovation doesn't have to be technology, the fact that there is a strong emotional component. There is another thing that we didn't talk about is second guess what the customer really wants."
+    },
+    {
+      "start": 1581,
+      "text": "Sometimes the customers don't have the ability to articulate if it's something that totally doesn't exist. Henry Ford, there is a famous quotation. Henry Ford says if I ask my customer what they need, they will tell me faster horses because they didn't know that automobiles is something they can ask for because it did not exist at the time."
+    },
+    {
+      "start": 1607,
+      "text": "So the same thing with many other innovations. Customers will not tell you what the solution should be. The customers will tell you kind of what the problem. Sometimes they don't even realize it's a problem because they are used to a certain thing. They say if they are used to get a pizza within less than an hour, they don't think to ask you, \"Okay, I want a pizza right now.\" Because it's kind of business as usual"
+    },
+    {
+      "start": 1647,
+      "text": "and it's a pizza less than an hour. But what if I want a pizza right now? I don't want to wait. What's the solution? So that's kind of articulating. My wife is an architect for example, so she's doing very well in interviewing her clients because the clients don't have the vision of how to arrange things in the room environment."
+    },
+    {
+      "start": 1677,
+      "text": "So she interviews them about their lifestyle. How much you cook? What do you cook? How many people you cook? How many times you entertain in a house for more people? And when they tell her all this, she puts together a solution."
+    },
+    {
+      "start": 1695,
+      "text": "And I think with many, many other applications, people wouldn't know to tell you about the internet or artificial intelligence or what can it do for me. It's something you have to understand what the problem is and then come up with a solution that they don't even think is possible."
+    },
+    {
+      "start": 1719,
+      "text": "Right. What comes to my head is like, I don't know if you've heard the, like Apple, Walth Garden, so to say how they make their products the way they envision it, but they don't really, it's a term like Walth Garden, they basically make their products to work with one another. I don't, I guess, take a lot of user feedback as opposed to like the other providers like Android windows and using that method, that Walth Garden approach, they're able to have full control and actually make products that maybe the end user doesn't even know what they need."
+    },
+    {
+      "start": 1749,
+      "text": "Exactly. You'll use our environment. You live in our garden. Exactly. Final thoughts here too. I want to touch more or less, if people want to learn more about what we talked about today on your book, \"Lay an Egg and Make Chicken Soup.\" What could they learn about from that book? What are the main concepts?"
+    },
+    {
+      "start": 1766,
+      "text": "Okay. So the main concept of the book is the importance of execution. So the book is about commercializing innovation, but only one chapter talks about the idea part. All the other chapters, so I have a chapter about marketing, a chapter about finance, a chapter about people, management, a chapter about cell channel management, something by the way, something I did not intentionally put in the book."
+    },
+    {
+      "start": 1797,
+      "text": "One of my reviewers put it to my attention. In every chapter, on every topic, I talk about the people. And it was a subconscious, I guess, but important to understand what motivates the people in different disciplines to do and support your new product."
+    },
+    {
+      "start": 1824,
+      "text": "And you need to align all the motivational tools for the different disciplines into the same direction that you want things to happen. And it sounds obvious, but in many, especially in large corporations, one group gets the bonus plan based on efficiency, another group based on market share, another group based on staying on budget, whatever."
+    },
+    {
+      "start": 1854,
+      "text": "So there are different bonus systems to different departments and each one is pulling to a different direction. You have to create a motivational tool or system that will align the entire organization and the ecosystem and the customers to adopt a new innovation that you're coming up with."
+    },
+    {
+      "start": 1880,
+      "text": "So that's another component. The human side of innovation, I spend a lot of time subconsciously. My reviewer put it to my attention that subconsciously I spend a lot of mileage talking about people aspects in different disciplines."
+    },
+    {
+      "start": 1899,
+      "text": "It's very interesting to think about it. I'll definitely get it. I hope our listeners as well it's surely to be a world of knowledge. So it touches on each discipline. For each chapter in my book you can write a whole book. So it just gives you an idea of what to pay attention to and kind of how to put this entire puzzle together."
+    },
+    {
+      "start": 1922,
+      "text": "Thanks. On that note too, if people wanted to reach out to you or any additional questions or where should they go, what should they do and where could they also purchase the book if they wanted to? Well, the book is on Amazon, so because of its strange name sometimes comes up under a cookbook or whatever, the reason for the name is kind of the metaphor of chicken and an egg."
+    },
+    {
+      "start": 1947,
+      "text": "Sometimes you have that dilemma when you innovate new products. So the book is standard on Amazon, I'm pretty active on LinkedIn, so you can find me out and send me emails through the LinkedIn, that's the best way."
+    },
+    {
+      "start": 1964,
+      "text": "And there is a website, by the way, the website is CXO360.net, so no.com.net, CXO360.net, make sure that CXO, the letter O, 360 is the number zero, many people mix them up."
+    },
+    {
+      "start": 1984,
+      "text": "Excellent. Well, Mr. Brish, thank you again for joining us on the show. Thanks for having me. It was a pleasure talking to you. And then to our listeners, thank you again for joining us on another episode of Approaching Infinity. Take care."
+    },
+    {
+      "start": 2010,
+      "text": "Follow us to be notified of new episodes and feel free to reach out directly on LinkedIn at @justinroupenereen on Instagram at @JRLive7 or Twitter at @justin_777_"
+    }
+  ]
+}

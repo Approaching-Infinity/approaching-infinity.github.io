@@ -1,0 +1,378 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/82737417/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F82737417%2F014578ceba01373c5bf2fba5e88c8724.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them."
+    },
+    {
+      "start": 16,
+      "text": "Now, here's your host, Justin Roopnarine. Welcome back to Approaching Infinity, the show where we focus on all things finance, innovation, and technology. Today, I'd like to introduce Mr. Jonathan Nelson. He is the founder and managing director of HF Capital, whose focus is to help companies and startups raise capital by connecting them with the appropriate stock exchanges."
+    },
+    {
+      "start": 41,
+      "text": "And he is also a partner at Practical Venture Capital, whose focus is on the secondary market, as well as providing liquidity to VC funds. Mr. Nelson is also the founder of Hackers and Founders, the largest global network of tech founders with over 350,000 participants from over 200 cities."
+    },
+    {
+      "start": 61,
+      "text": "Finally, throughout his impressive journey, he's been a software engineer and ER trauma nurse. He served on the board of directors of the SEC's Small and Emerging Companies Division, and he grew his funds portfolio from zero to over 600 million in just shy of 10 years."
+    },
+    {
+      "start": 78,
+      "text": "Mr. Nelson, welcome to the show. Anything I missed? No, I was on the board of advisors of the SEC's Small Business Committee for two years. I just want to full transparency. No problem. Board of advisors, no. But myself and I want to start today off by kind of focusing a little bit on that with sharing your thoughts."
+    },
+    {
+      "start": 100,
+      "text": "You know, basically, we'll start off a little bit, in your opinion, the history of the capital markets and why are they important? Sure. And I can give just a symbol full of why I'm kind of an IPO and capital markets nerd. When I moved to Silicon Valley 15 years ago, I started this meetup group called Hackers and Founders."
+    },
+    {
+      "start": 118,
+      "text": "It was just me and a handful of nerds complaining about our lives as tech entrepreneurs. I was career changing from nursing to software engineering. And after, like, it was just a meetup. But the meetup started growing and the 2008-2009 collapse, economic collapse."
+    },
+    {
+      "start": 136,
+      "text": "And so there were, like, hundreds and hundreds of entrepreneurs showing up at our meetups over and over again. And they just kept on peppering me with questions like, \"Hey, Jonathan, I'm visiting from Europe. I'm visiting from Latin America. Hey, how do I raise a couple million bucks?\" And I was like, \"You know, I think it's going to take you, like, six to nine months.\""
+    },
+    {
+      "start": 156,
+      "text": "And I think it's just kind of a lot of brute force. But after, you know, I have a dude who was a nurse and was career transitioning. I'm like, \"Why are people asking me how to raise money?\" And that kind of started me on a path of how money works in Silicon Valley, how money works around the globe."
+    },
+    {
+      "start": 175,
+      "text": "I've had thousands of conversations with entrepreneurs about raising capital and how to do that. And so I just started this deep dive into why capital markets and how capital markets. And I think worldwide, if you look at where the most prosperous countries are, they tend to be where capital markets have been for centuries."
+    },
+    {
+      "start": 202,
+      "text": "And most of them tend to be former British colonies. You know, like Latin America, where I grew up, we were conquered by Spain. And in Spain, the conquest or their colonialism was financed by Queen Isabella."
+    },
+    {
+      "start": 220,
+      "text": "Same with Portugal. It was royal kind of financing of Brazil and Angola and, you know, the beginning of the slave trade. All of that revenue ended up kind of going into the kingdoms of, you know, Spain and Portugal."
+    },
+    {
+      "start": 236,
+      "text": "And at one point the Spanish peso, or the pieces of eight, was the world's first kind of reserve currency because of that. I mean, it was used from China, from Mexico to Spain all over the world."
+    },
+    {
+      "start": 253,
+      "text": "And that kind of blew my mind when I started kind of coming across this, especially because I'm talking with so many Latin American entrepreneurs about how to raise money and why. And then when you start looking at the British colonies, British colonialism was financed by the London Stock Exchange."
+    },
+    {
+      "start": 272,
+      "text": "You know, the Brits ended up setting up a private corporation, the East Indies Trading Company, excuse me, a public corporation, the East Indies Trading Company. And the Dutch did as well. And they raised money on the London Stock Exchange."
+    },
+    {
+      "start": 291,
+      "text": "So the British East Indies Company had 3000 initial shareholders. And so when the British started kind of doing their conquering, and you know, this East Indies Trading Company was kind of the original evil multinational, they had their own army, they had a license to pirate, they, you know, were able to..."
+    },
+    {
+      "start": 311,
+      "text": "That's depicted in Pirates of the Caribbean. Yeah, and they were, you know, conquered India and the United States, and a lot of that was financed by the Stock Exchange. And so the ex-British colonies got shareholder technologies a couple centuries before a lot of countries in the world."
+    },
+    {
+      "start": 332,
+      "text": "For instance, in Latin America, most of the countries in Latin America did not have the equivalent of a Delaware C-Corp with minority shareholder protections. Until 10 or 15 years ago, Mexico just created a legal entity called the SAPI, which allows kind of same shareholder protections."
+    },
+    {
+      "start": 354,
+      "text": "Colombia and Chile, they only recently created what's called the SAS with minority shareholder protections. And so you've had centuries of more maturity in the development of these stock technologies and shareholder technologies in ex-British colonies than in ex-Spanish colonies and ex-Portuguese colonies."
+    },
+    {
+      "start": 378,
+      "text": "And even still, you look at how companies are distributed and how they operate in a lot of the world. In Latin America, 95% of the big coes are family owned."
+    },
+    {
+      "start": 394,
+      "text": "And they're multi-generational family companies. They tend to be groups of conglomerates. You have kind of a top coe and they spin off a small coe. They siphon cash from the existing businesses. They pour it into the new kind of business."
+    },
+    {
+      "start": 412,
+      "text": "They get it up off the ground for five years and they can start siphoning cash out of that company and investing it into other companies and other areas of growth. And so you have this really cash flow based mentality of how you actually grow a company. Whereas in the United States and in Europe, large parts of Europe, UK especially, companies are built on maximizing shareholder value."
+    },
+    {
+      "start": 437,
+      "text": "I mean, how long did it take Amazon to get profitable? Was it like 20-ish years? Quite some time, yes. And why? Because they were focused on maximizing shareholder value, maximizing shareholder value. So now you actually have companies in Silicon Valley that are starting to approach the market, the equivalent inflation adjusted market cap of the East Indies Trading Company."
+    },
+    {
+      "start": 460,
+      "text": "At its peak, it was worth about $7 trillion-ish. Economists certainly might correct me, but I've read that number, and I believe what I read on the Internet, of course. You know, Apple's now with $2 trillion. We have a number of fang companies that are worth trillion bucks apiece."
+    },
+    {
+      "start": 478,
+      "text": "Why? Because you're focused on maximizing shareholder value as opposed to maximizing cash flow. And so you end up with these very different kind of mental models of how to grow a business and what's the appropriate way of going business."
+    },
+    {
+      "start": 495,
+      "text": "And as a result, Latin American tech entrepreneurs, and in fact, a lot of tech entrepreneurs around the globe, when they're starting to pitch their company, a lot of angel investors, i.e. wealthy business people or wealthy, you know, people who have a wealthy family, they will want to invest in a company, but they will want control of the company, so they will want 51% of the shareholders, and their expectation is that after three or four years, the tech company will start generating dividends or start spitting off cash."
+    },
+    {
+      "start": 528,
+      "text": "And it's really hard to grow a venture-fundable tech company that way. And so the VC community in a lot of the world has had to educate wealthy families on how this Silicon Valley model for the US and British model of kind of venture capital works, where I invest in companies, I buy 10 to 15% of their shares per round of funding, and then hopefully after four or five years of funding, UIPO."
+    },
+    {
+      "start": 561,
+      "text": "And so that's when you cash out. It's about a 10 year-ish process that's kind of slowly getting slower and slower, that requires more and more to become public in the United States. I guess on that note too, do you think that perhaps maybe striking a balance, how you said the US model is maximizing shareholder value?"
+    },
+    {
+      "start": 586,
+      "text": "Of course, the primary driver, whereas in Latin America or other developing nations, it might be maximizing cash flow. Do you think a balance might be the best approach or would it just be, hey, all the nations more or less transition, at least when they're starting out to the US model? Because by maximizing shareholder value, you're able to go after VC money, you're able to grow faster. What are your thoughts on, I guess, the best model and why?"
+    },
+    {
+      "start": 612,
+      "text": "The best model, it really depends. The venture model is obsessed with IPOs and liquidity events. And after 10 years, how we structure our funds, you got to have exits and liquidity at least one huge exit out of the 50 companies you invest in in VC."
+    },
+    {
+      "start": 630,
+      "text": "And so the entire model is geared towards, I got to invest in unicorns, I got to invest in companies that are going to become worth, you know, 3 to 5, 10 billion dollars. And so the entire model is obsessed with that and pushing towards that. And so you have a lot of great companies where you might be growing 30% year over year, you might be close to profitable or break even, you have to be if you're not receiving venture capital, that's the only way you can grow."
+    },
+    {
+      "start": 658,
+      "text": "And so, you know, those types of companies are called lifestyle companies. Oh, that's a great lifestyle business idea, Jonathan. That's not a venture fundable idea. Venture funded startups at the beginning need to have 200 to 300% growth year over year for them to be able to go from zero to 100 million in revenue. So if they can IPO in 10 years."
+    },
+    {
+      "start": 682,
+      "text": "That's just the maths, how you actually have to get there. And so what do you do if I have a company that's only growing 50% year over year? Like in normal land, not Bizarro Silicon Valley venture world, like a company growing 50% year over year, close to profitable, I'll buy that stock every day of the week."
+    },
+    {
+      "start": 703,
+      "text": "But that's not venture fundable. If I had a magic wand, companies would actually go public a lot earlier. And the UK model actually does that right now. Their capital markets are honestly probably five to 10 years ahead of us in some of these issues."
+    },
+    {
+      "start": 722,
+      "text": "And they've actually developed what they call the London AIM exchange, which is a junior stock exchange. You can IPO as a British company with 10 million bucks a year in revenue if you're growing 30 to 50% year over year. So kind of my point. Yeah, on that point too. So you're saying if you're, correct me if I'm wrong, if you're more of a larger, well-established, you have that 200 to 300% growth rate."
+    },
+    {
+      "start": 748,
+      "text": "It may not be casual, stable. Your best bet tastes you more or less, see if you can get the VC money and then go IPO as fast as possible. But if you're not that superstar, you haven't slapped AI onto your brand name yet or whatnot, you more or less want, you're focusing on cash flow, you're focusing on profitability, but you also want to, I guess, find an exchange for how should smaller companies, what should they look for? Say they're developing in Latin America, I want to focus on cash flow, I want a certain amount of ownership, what should they do? What exchange should they list on?"
+    },
+    {
+      "start": 778,
+      "text": "Kind of where should they go? Because for that company, you can't achieve 50% growth. I guess detail on it a bit more. In the rabbit hole as I've been kind of studying this, I've talked to 28 stock exchanges at this point in time, just kind of comparing how IPOs work across the world."
+    },
+    {
+      "start": 795,
+      "text": "The British Stock Exchange, the London Stock Exchange, has a very interesting model of helping small businesses raise money on the stock exchange. Europe, the EuroNEXT, also has a junior growth exchange that does it, kind of modeled after the British model. Not very many people know about them."
+    },
+    {
+      "start": 814,
+      "text": "The Canadian Stock Exchange has like nano SPACs with like 2 to 5 million bucks in them. And the economics of the SPAC founders are way different than US SPACs. And so you can sustainably raise 2 to 5 million bucks on the Toronto Stock Exchange and grow as a publicly traded company."
+    },
+    {
+      "start": 840,
+      "text": "Australia also has kind of this concept of mining companies, for instance, Can I P.O. You dig a hole in the ground, you find some really interesting rocks, you get some geologists to say, \"Hey, this is how much gold, silver, coal, what have you, we think is going to be in this hole and in this mine.\""
+    },
+    {
+      "start": 857,
+      "text": "And so you can raise money on the Australian Stock Exchange for that kind of speculative thing. As a small business in the United States, we just think of IPOs as, \"I have to have hundreds of millions of dollars a year in revenue.\" Because it costs us three to five million bucks a year in compliance just to be public in the States."
+    },
+    {
+      "start": 877,
+      "text": "That's a ton of money that would slow down, it's a ton of cash burn that would slow down your growth. If you are listed on the NASDAQ, listed on the NAISY. Other countries you're looking at probably three to five hundred K a year in costs, which is manageable."
+    },
+    {
+      "start": 895,
+      "text": "If I'm doing 10, 15, 20 million bucks a year in revenue. I know too, what are some difficult... Sorry, go ahead. Oh no, go ahead, finish the thought. No, no, it's just been fascinating kind of understanding that other countries do it differently. It's a different attitude of how do you actually raise a company."
+    },
+    {
+      "start": 913,
+      "text": "I think we would end up with a lot less stupid decisions being made in terms of like, you know, crazy companies with really stupid ideas and completely ignoring laws, regulations, what have you. If they weren't being pressured to hit two to three hundred million bucks a year in revenue in ten years, you could actually stop and say, \"I want to grow sustainably.\""
+    },
+    {
+      "start": 938,
+      "text": "I want to do something like clean water ATMs in India and Africa. I was pitched that company. They're doing incredibly profitable. Their margins are fantastic. They're providing clean water sustainably, completely not venture fundable."
+    },
+    {
+      "start": 955,
+      "text": "Do you want to have a company to do three hundred million bucks a year in revenue, just bringing clean water to poor countries? Well, that's what you have to convince VCs that you're going to do if you're going to raise broader from them. In my mind, that company should raise money on a stock exchange because they could grow 30 to 50 percent year over year."
+    },
+    {
+      "start": 975,
+      "text": "Let's say, for example, I'm a founder in a developing nation, right? I have this idea, of course, you know, we're not the two hundred three percent growth rate, but we have a good idea similar to that clean water for ATMs. We want to list. We've validated a few options."
+    },
+    {
+      "start": 991,
+      "text": "What comes to my head first, you know, as far as like, all right, what could be the catch is in my own country, say the protectionist laws like, OK, my idea will I guess it'd be on or so to say, you know, will I have, I want to say full control, but just the ability to like, hey, I'm listing on a foreign stock exchange."
+    },
+    {
+      "start": 1010,
+      "text": "This foreign exchange has these set of rules that I will follow. I have this set of rules in my own country and like figuring out the, I guess, legal ins and outs of one, establishing your entity in your own country, but also listing on a foreign stock exchange. And in my head, it seems like it might be a pretty convoluted and expensive process."
+    },
+    {
+      "start": 1029,
+      "text": "Earlier you said it should be about 300, 500K, so maybe we can detail. What does it look like? If we were to evaluate, find the stock exchange, is this the idea? It fits the investment. Maybe you can talk about that a bit. So UK capital markets, about 60% of all the companies listed on the London stock exchange are not UK companies."
+    },
+    {
+      "start": 1052,
+      "text": "And it just comes from being an empire, you know, at one point in time. They are just used to dealing with multinational companies. Why? Because at one point they conquered the vast majority of, or they invaded the vast majority of countries in the world."
+    },
+    {
+      "start": 1068,
+      "text": "And so they just have kind of an external facing economy. U.S. has been a lot more internally facing, although it's the destination of choice, just because capital markets are so deep and such a large economy. It's about 20% of the world's economy, 15 to 20%, depending on the year."
+    },
+    {
+      "start": 1086,
+      "text": "And so everybody kind of wants to list in the United States. But yeah, if I'm a Mexican company, if I'm a Nigerian company wrapping my mind around how would I raise money on a stock exchange in the UK, it's tough for people to kind of wrap their minds around."
+    },
+    {
+      "start": 1106,
+      "text": "You do have to follow UK rules. In that case, you don't have to be a UK company. You can be an international company. As long as you're subject to UK governance, UK financial transparency rules and that sort of stuff. One of the problems that you do have listing on a foreign exchange, however, is it's really hard for people in your home country to buy that stock."
+    },
+    {
+      "start": 1127,
+      "text": "And so your customers can't become your shareholders, which is a challenge because those people would be the ones to best understand and know that stock. And so you want to pull the thread of the sweater of cross-border security settlement."
+    },
+    {
+      "start": 1144,
+      "text": "That is a huge nightmare. I mean, stock exchanges, the New York Stock Exchange only became fully digital in like the early 2000s. Before that, it was people yelling at each other in a stock trading bid. And so they've kind of lagged behind a little bit."
+    },
+    {
+      "start": 1164,
+      "text": "We all expect to be able to trade our stock on Robinhood. And the vast majority of the world, you would have to have $50,000 with a brokerage account, and you'd have to call your broker to make a stock trade. So those are challenges that still have yet to be solved. Long term, I think they will."
+    },
+    {
+      "start": 1184,
+      "text": "That's good. Yeah, it can be challenging as an international company to do that. But where else are you going to get capital to grow your business? It's just not available in most countries around the globe. And then to touch on that point too, I know earlier you said to like wave a magic wand and like, all right, to more or less fix."
+    },
+    {
+      "start": 1202,
+      "text": "I don't know if it fixes the right word, but I guess to encourage or, you know, these founders and developing nations to, all right, here is the process. What should be the immediate next steps that you, in your own opinion, might take to facilitate maybe from just a capital point of view or just rules and regulations?"
+    },
+    {
+      "start": 1219,
+      "text": "Boardline the question is like, all right, what are the next steps to maybe more or less fix the system or make it easier? So that ultimately was the promise of crypto. I can crowdfund on the internet and people will buy my token and I can finance my company that way."
+    },
+    {
+      "start": 1239,
+      "text": "Also, the crypto industry has essentially been speed running 400 years of financial catastrophes and bubbles in the last 15. Just because of that, if I had a magic wand, I would build a publicly traded security that was actually based on a distributed ledger so that people around the globe could essentially buy that stock via cell phone."
+    },
+    {
+      "start": 1264,
+      "text": "It's legal to do. There is a regulatory pathway to do it. It's called the Depository Receipt System. I tried to do that for a couple of years. I couldn't get people to believe me that I would not end up in jail. But I was on an SEC advisory committee, and I know Gary Gensler. I've talked with him a handful of times."
+    },
+    {
+      "start": 1284,
+      "text": "There's no way I'm going to go to jail because SEC is friends with the FBI. They have guns in jails. I'm not going to break those rules. But eventually, I should be able to buy every financial asset from every country. It's the Internet of Finance. You should."
+    },
+    {
+      "start": 1305,
+      "text": "ETFs, for instance, are not available in the majority of the world. Like majority of the world cannot buy US ETFs. Or it's just really hard. And it's mind-blowing coming from the streets and kind of this gringo US model of, well, of course, you can buy anything and everything that you want on the Internet."
+    },
+    {
+      "start": 1324,
+      "text": "It's very kind of country-specific. I also would think that more countries should actually start sinking their securities laws and matching kind of UK-US securities models. A lot of British Commonwealth countries, securities laws are very similar in large parts of the world."
+    },
+    {
+      "start": 1346,
+      "text": "They haven't kind of come to terms with that. We might have free trade in open borders, but there's not a free trade in financial assets or a free trade of shares. That's the regulatory hurdle that I think more countries need to start thinking about. That's incredible. I think, yeah, I agree. Crypto might be a way forward."
+    },
+    {
+      "start": 1366,
+      "text": "And as far as, based on what you're saying, it seems like the technology, for the most part, exists. The idea itself, you explained it well. The regulations, those are things people or humans could hopefully just adjust one day."
+    },
+    {
+      "start": 1384,
+      "text": "I guess it's just a matter of when and how. And countries are also pretty protectionist about that. In the US, it's very hard for you to purchase, there are severe tax implications if you purchase an international publicly traded file."
+    },
+    {
+      "start": 1402,
+      "text": "In the US, you actually can't easily buy publicly traded stock in another country because the SEC doesn't recognize financial reporting. If you want US retail investors to buy your stock, you have to file with the SEC."
+    },
+    {
+      "start": 1420,
+      "text": "If you're not filing with the SEC, it does not want US retail investors to touch that. And so it's hard for people in the US to go directly to the German stock exchange and buy German stock. You can only buy that stock if it's dual listed on US exchanges, and those countries have actually filed with the SEC."
+    },
+    {
+      "start": 1441,
+      "text": "The US SEC does not recognize European kind of standards of auditing. In fact, we have our very unique form of auditing called US GAAP. Most of the rest of the world is IFRS, International Financial Reporting Standards."
+    },
+    {
+      "start": 1458,
+      "text": "We're kind of protectionist when it comes to that, which, you know, we're the 20% of the world's economy we can throw our weight around. But 70 to 80% of the world's economy is not. And they, you just have to have these cross border financial trading ideas. And, I mean, even in Europe, as much free trade that they have in the European Union, a big challenge that you have in the European Union if I'm a tech entrepreneur is what country do I incorporate in to start my business."
+    },
+    {
+      "start": 1496,
+      "text": "It should probably be a country like Luxembourg or maybe Amsterdam. And then you can create operating entities in each one of the countries. But there is no such thing as a European sequel. That's country by country. Security's laws are very still individualized and they haven't been unified in Europe yet."
+    },
+    {
+      "start": 1515,
+      "text": "And so it's going to take a couple decades to actually sort this stuff out. Governments just don't work that slow. And most people don't know that this is happening and that this are the challenges because most people don't necessarily think about cross-border finance and are obsessively like capital markets nerds like me."
+    },
+    {
+      "start": 1534,
+      "text": "I did have some hope during the whole crypto 2021 boom or whatnot where it was the most mainstream thing. I really had hope then. It feels like it's died off a bit. But as someone who's keeping track of the most recent blockchain and developments there, I truly think the technology is there. In fact, I know it is there. It's just a matter of policy regulations, like you said."
+    },
+    {
+      "start": 1565,
+      "text": "And a big challenge to the crypto industry is a lot of them were early crypto people, the vast majority of them were kind of like in our co-libertarians. This was kind of the new gold standard. It's going to be a governmentless currency. Screw the Fed. And that ethic is still present in a lot of the people who run the crypto foundations. I mean, I've talked to like a quarter of the top 100 cryptos. Yeah, so I was talking about this and they're like, yeah, no,"
+    },
+    {
+      "start": 1600,
+      "text": "like dude, just file with the SEC is a public trade and security. Like crypto is all about transparency, trust, but verify, right? Why do you have a problem filing audited financials and filing, you know, K's and Q's. Well, we're like, it's on the blockchain. Dude, sure. Just speak the language of the regulators. This is, oh no, we're not a security. Yeah, by the SEC's definition, actually by the Supreme Court's definition. It's not that the SEC is, it's the Supreme Court that defines the Howey test, that defines what is a security. So the crypto industry, I hate to say"
+    },
+    {
+      "start": 1638,
+      "text": "this because I'm such a nerd and an engineer, but it really needs some adult supervision. Like, I chafe against that. Look at what happened to FTX. You know, bunch of tech bros saying, screw the Fed, you know, we're offshore. And lack of transparency, lack of audited financials, they didn't really even have like decent board governance. Like they didn't have much of a board. Sequoia wrote him a check, didn't tell him to be a board, you know, to have a board."
+    },
+    {
+      "start": 1669,
+      "text": "I know people who invested in FTX early on, didn't tell them they had to have a board. Why? Because they didn't want to miss out on such a rocket ship. Well, look how that turned out. What? I have hope. For our final kind of closing thoughts, moments here, I want to kind of go back throughout, you know, you've had quite the extensive and impressive hero's journey, so to say."
+    },
+    {
+      "start": 1693,
+      "text": "So, for the audience, you know, we're mainly other finance entrepreneurs, tech bros. What are some lessons learned? You know, your top maybe lessons learned throughout your your hero's journey and maybe I usually do this thing at the very end, you know, a piece of advice you can leave for our audience regardless of topic. So we can we can maybe tackle two of those, you know, which have some lessons learned throughout your career and just a piece of advice regardless of topic."
+    },
+    {
+      "start": 1719,
+      "text": "Lessons learned, I don't know if it's actionable, but it's really hard if you're the wrong color brown or if you're the wrong gender and Silicon Valley to raise capital. There are very few people that come across here that are just like, oh, that person's a horrible racist, but you tend to invest in what you know. And if I have a dude who dropped out of Harvard, I know other people who went to Harvard. If I go to Stanford, you know, business school, I invest in my friends who went"
+    },
+    {
+      "start": 1755,
+      "text": "to Stanford Business School with. If you look at their, who gets into Stanford and Ivy League universities, you know, Hispanics, black people, women have been traditionally underrepresented in those markets. And so in Silicon Valley, less than 1% of venture funding goes to black people, less than 1% of venture funding to Hispanics and less than 4% to women, which is mind blowing to me."
+    },
+    {
+      "start": 1783,
+      "text": "So that's been a big surprise. Lessons learned as for advice for entrepreneurs, if you want to raise money from venture capital and play the venture capital game, you have to promise them implicitly the deal that you make with the venture capitalist is, you have to build your company into a multi-billion dollar company in 10 years or shut your company down. That thinking of your stock as a product,"
+    },
+    {
+      "start": 1818,
+      "text": "and the only buyers of that product right now in the United States are kind of the venture industry. Or you can go public way early, but doing that in the United States is challenging. And so the Silicon Valley, I don't think it's modeled, I don't think it's going to change much, I think it needs to evolve, but it's billion dollars a bust. And so that's a feature of venture capital as well as a bug that I think needs to be fixed. And hopefully someday I hope to be a small part of fixing that. You know, for me, one of my hero's quest and obsessions is"
+    },
+    {
+      "start": 1854,
+      "text": "poverty. I grew up in Central America. My parents did missionary work. How do we help solve poverty around the world? Well, we need to figure out what to export aside from bananas and coffee, in Central America's case. How do we build better companies in poor countries? Well, when we get more capital into poor countries, well, how do we do that? Well, we need better ways to finance and fund companies. We need to have better shareholder technologies in these countries so that we can finance them so that they can grow. And they need to be able to IPO"
+    },
+    {
+      "start": 1890,
+      "text": "on international stock exchanges, because I guarantee you that Guatemalan stock exchange is still going to struggle in the next 30 or 40 years. There should be a lot more cross-border securities transactions because of that. And once we figure out how to bring these capital technologies to emerging markets, that's when I think we will truly start to see poverty become reversed around the world and have shared prosperity, much more like we have shared shareholders. How you solve income inequality is shared ownership. You know, employee stock options, that's another advice I would give. One of Silicon Valley's innovations was that 10 to 15%"
+    },
+    {
+      "start": 1927,
+      "text": "of all the companies in Silicon Valley are publicly owned or are employee owned, excuse me. That's not something that happens in most of the world, but it's a huge advantage when your employees are your shareholders. Everybody's rowing the same way. That's incredible. I think, yeah, no, that's amazing. Fixing Silicon Valley, I guess more or less, we're distributing the funding so that it goes to the best idea. That's subjective, but regardless of"
+    },
+    {
+      "start": 1962,
+      "text": "demographic ethnicity and especially figuring how to solve that, that's definitely an issue there. Maybe it might, the answer might even be just decentralizing Silicon Valley. In my opinion, that's, I think it's somewhat happening today, but there's, it's still definitely the hub and as far as stock exchanges, robust capital markets, and honestly globally, yeah, I really think if you have a gun to my head, I would say, you know what, it would have to be crypto. But if we truly develop, each individual country had its own"
+    },
+    {
+      "start": 1995,
+      "text": "capital market and they had their companies listed on their own nation's companies, I think it would spur prosperity for that nation's citizens because you're essentially, you know, you're investing in your own company, like your citizens are investing in the best ideas in their country. And I don't know, that just seems like a course the way or it makes sense to leave people out of poverty."
+    },
+    {
+      "start": 2018,
+      "text": "Yeah, I remember that, you know, people used to say the next Bill Gates, there's our news articles about 10 years ago, the next Bill Gates is going to be, you know, a brilliant young woman in like, village in Ecuador. And if you go to villages in Ecuador, there's insane creativity, because you have to be creative to solve problems there. But how is that young woman with a brilliant new innovation? How is she going to finance the growth of a company around that idea? We have to to solve poverty worldwide in the sovereign income inequality. We really need to solve this idea"
+    },
+    {
+      "start": 2055,
+      "text": "of shared ownership, as well as being able to finance these ideas around the globe. And that's what I'm going to spend the next 20 or 30 years of my life on. So it's fun. I appreciate that. But thank you for letting me talk about this problem, man. I don't get to geek out about this stuff that much. Oh, no, not a problem. I'm sure, you know, I don't think it will take 23. I really hope it won't."
+    },
+    {
+      "start": 2076,
+      "text": "I think it would just be, I think with you on leading the tip of the spear, we'll get it done. Well, we'll get her done. Get her done. Yeah. Well, once again, Jonathan, Mr. Nelson, I want to thank you for coming on the show. You've been a wealth of knowledge. And to our listeners, thank you again for joining us on another episode of Approaching Infinity."
+    },
+    {
+      "start": 2100,
+      "text": "Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes and feel free to reach out directly on LinkedIn @justinroubnerine on Instagram @JRLive7 or Twitter @justin_777_"
+    }
+  ]
+}

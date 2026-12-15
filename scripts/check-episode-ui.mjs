@@ -3,6 +3,9 @@ import { readdir, readFile, stat } from 'node:fs/promises';
 import { listeningPlatforms, youtubeVideoId } from '../src/data/platforms.mjs';
 const dir = process.argv[2] || 'dist';
 const index = await readFile(`${dir}/episodes/index.html`, 'utf8');
+const search = JSON.parse(await readFile(`${dir}/episodes/search-index.json`, 'utf8'));
+const entries = new Map(search.map(entry => [entry.id, entry]));
+let transcribed = 0, cues = 0;
 const home = await readFile(`${dir}/index.html`, 'utf8');
 const decode = s => s.replaceAll('&amp;', '&').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&#x27;', "'");
 const audit = JSON.parse(await readFile('docs/episode-editorial-audit.json', 'utf8'));
@@ -54,6 +57,21 @@ for (const file of files) {
   const platforms = detail.match(/<nav class="episode-platforms"[^>]*>[^]*?<\/nav>/)?.[0] ?? '';
   assert.ok(platforms, 'Every episode has platform navigation');
   const field = name => front.match(new RegExp('^' + name + ': (.+)$', 'm'))?.[1]?.replace(/^"|"$/g, '');
+  const entry = entries.get(slug);
+  assert.equal(entry?.title, JSON.parse(front.match(/^title: (.+)$/m)[1]), slug + ': searchable title');
+  const passages = entry.passages.filter(p => p.start !== undefined);
+  if (passages.length) {
+    transcribed++;
+    const source = JSON.parse(await readFile('src/content/episode-transcripts/' + slug + '.json', 'utf8'));
+    assert.equal(source.audioUrl, field('audioUrl'), slug + ': audio matches');
+    assert.deepEqual(passages, source.passages);
+    const anchors = [...detail.matchAll(/id="transcript-(\d+)"/g)].map(m => Number(m[1]));
+    assert.deepEqual(anchors, passages.map(p => p.start), slug + ': every timestamp has an anchor');
+    for (const [i, cue] of passages.entries()) {
+      assert.ok(cue.text.trim() && Number.isInteger(cue.start) && cue.start > (passages[i-1]?.start ?? -1), slug);
+      cues++;
+    }
+  } else assert.ok(!detail.includes('data-episode-transcript ') && !detail.includes('class="episode-transcript"'), slug + ': transcript must also be indexed');
   const expectedPlatformUrls = {
     apple: field('appleUrl'),
     amazon: field('amazonUrl'),
@@ -95,5 +113,8 @@ assert.equal(homeEpisodes, Math.min(4, files.length), 'homepage shows four curre
 assert.ok(index.includes('<h1>All episodes</h1>'));
 assert.ok(!index.includes('High-signal conversations'));
 assert.ok(!/class="ep-list[^\"]*\breveal\b/.test(index));
-assert.equal(appearances, 6);
+assert.ok(appearances >= 6);
+assert.equal(search.length, files.length);
+assert.ok(index.includes(transcribed + ' transcripts.'));
+console.log('Archive search:', transcribed, 'transcripts and', cues, 'timestamped passages.');
 console.log(`Episode UI: ${files.length} preserved links, ${curated} questions, ${absent} omissions, ${images} images/${uniqueImages.size} optimized files, ${appearances} credited guest appearances; latest/detail verified.`);

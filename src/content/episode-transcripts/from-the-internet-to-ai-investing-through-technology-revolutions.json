@@ -1,0 +1,206 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/123154278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-5%2F433409204-44100-2-c5b8fa3fdac39.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome back to Approaching Infinity, the show where we focus on all things finance, innovation, and technology. Today I'm joined by Mr. Jeff Camp. He's the founder and CEO of J.C. Venture Capital and various other efforts. Jeff brings more than 35 years of investment and operating experience throughout public markets, long short equity, venture capital, and other technology startups."
+    },
+    {
+      "start": 24,
+      "text": "He's also helped build Miami's innovation ecosystem through organizations like the University of Miami's Cane Angel Network while serving on numerous boards and helping to mentor the next generation of founders and investors. What makes Jeff particularly interesting is that he's slipped through multiple technology revolutions from the commercialization of the internet to today's AI boom, giving them a rare perspective on what actually creates long-term value versus temporary hype. Mr. Camp, welcome to the show. Anything I missed?"
+    },
+    {
+      "start": 50,
+      "text": "No, Justin, it's great to be here and I really appreciate you having me. It's a real thrill. Thanks. Thanks very much. Thank you. I think our audience is really going to enjoy this conversation because there's very, I guess, few investors who've experienced multiple technology cycles from both the public and private market from quite some time to today."
+    },
+    {
+      "start": 67,
+      "text": "Today, we're going to discuss what the AI revolution gets right, wrong, compared to the internet era and how institutional investors kind of... What's going on in their mind when they think about technology disruption and where AI might fundamentally change this space. But before we dive into that, every investor has a framework, a story. I would like to get into your hero's journey, where'd you start and kind of the path I led to you."
+    },
+    {
+      "start": 90,
+      "text": "Yeah, great. Thanks. So again, thanks very much for having me. And I hope you had a fantastic Fourth of July, by the way. I know you're a veteran, so appreciate your service. Thanks for your support. A little bit of my background. I've lived and worked all over the world. The one common thread is that I've always been a technology investor. And so starting out early on, I got hired out of Tokyo. I speak Japanese and spent time there in college. I was brought back as a sell side research analyst, which is really the first 10 years of my career. So combining that a little bit, I led the technology and telecom group at Morgan Stanley based out of"
+    },
+    {
+      "start": 126,
+      "text": "first in Tokyo and then in Hong Kong. Literally was making evaluating investments from Australia to India to Korea. You have it. And that went very, very well. That was actually early on, really pre-internet days. Kind of the emerging technology at the time was mobile communications."
+    },
+    {
+      "start": 142,
+      "text": "I know that all sounds strange that this wasn't everywhere always, but it wasn't. Some really good stock calls got me noticed a little bit. We became the number one team out of Asia for Morgan Stanley at the time. And Morgan Stanley asked me to come back just as the internet boom was going, was starting to take off. So they moved me back to New York to head what we now call the cloud. But at the time it was called something different. It was part of the telecommunications world that overlapped with the internet. Netscape had just gone public."
+    },
+    {
+      "start": 171,
+      "text": "Mark Andreessen, now Andreessen Horowitz, but that was his first big exit for a company he started. And I was coming into that. And so I started what we called at the time the Internet Infrastructure Services Group. Again, took that to a number one team. And the comparisons today with the internet and AI is interesting. I know we'll get to that in a little bit in a moment."
+    },
+    {
+      "start": 193,
+      "text": "But when AI really started to first make its debut, call it when chat GPT came out in fourth quarter 22. It's very similar in my mind to the comparisons of when Netscape went public. And I've been saying, kind of since chat GPT jumped out that AI is to Gen Z what the internet was to Gen X. And I know we'll touch on that in a few more minutes. But again, took the mortgage LA team to a number one team at the time. And then I got recruited actually to run a long short equity fund based out of London. I ended up co-founding long short equity fund myself."
+    },
+    {
+      "start": 223,
+      "text": "I did that for about seven odd years or so, and then decided to have a family and left the business. I moved back to the United States. I had a home here in Miami. So came here, you know, I like to call myself an early adopter. Came back and I had my daughters. One is now turning 18 in August. Younger one 14, turned 15 in November. And I took some time off while they were young."
+    },
+    {
+      "start": 244,
+      "text": "But I love investing. And you know, frankly, I love technology investing. It's, you know, keeps you up to date on things. It's intellectually challenging. And I really wanted to get back into the market. And that brought me to kind of the third phase of my career. So first being the sell side, second being writing a log chart equity fund, and then more recently, really investing my own capital. And I started doing early stage venture. So kind of seed and A round, you know, investments went on the board of a couple of companies. And one of those investments was a company that actually came out of the University of Miami, just started by some of the students and"
+    },
+    {
+      "start": 278,
+      "text": "professor there. And I got to meet some of the University of Miami folks who were just at that time looking to put together an angel investment network. And I could explain what that is, if you want, but your audience may know, but effectively, I started working on that with them got more integrated into the Miami tech world and early stage venture world here. And of course, with COVID and a lot of companies now moving down here, that's that's really taken a life of its own."
+    },
+    {
+      "start": 302,
+      "text": "So anyway, I'll leave it at that. But yeah, that's me in five minutes, I suppose. Wow. Excellent. Yeah, from from from Tokyo at 22 to VC for that is quite the incredible career, a very extensive and you know, I'm sure there was a lot of lessons learned great things, you know, highs and lows and just, we'd love to pick your brain here."
+    },
+    {
+      "start": 323,
+      "text": "I mean, just one question, you know, if you could, you mentioned earlier, chat cheap tea might have rhymed, so to say, with Netscape in certain aspects. What did you learn or maybe, or how did you tell when you were recognizing that mobile telecom opportunity to kind of the infrastructure build out? How did you know it was going to be a theme or why did you hone into it so much or became so to say obvious theme of today's modern world?"
+    },
+    {
+      "start": 350,
+      "text": "Sure. And a little bit of this is, I guess, by approach to investing. Look, the future is something we don't know, right? As investors, we're paid to try to figure that out. And I don't want to get too bogged down in the details, but I really look at the future as a probability distribution. And what I mean by that is quite simply, you know, just use a simple example."
+    },
+    {
+      "start": 371,
+      "text": "What is the probability that Jeff is going to run another marathon next year? You know, most people might say, well, 5%. Okay, but if you, Justin, saw me getting up in the morning and going for a run every day at, you know, 6 a.m., you might say maybe Jeff is training for something. So you might put it at 10%. And then you see me at some run clubs in the afternoon and I'm doing half marathons and all of a sudden I've got a high probability that I'm going to run a marathon."
+    },
+    {
+      "start": 392,
+      "text": "What you've done is effectively the investment business. We recognize patterns, we extend those to the future, and we see what is likely to happen. And our job is to figure out what do other people think is unlikely that we think is likely. And that was really going back to your question, what was happening in the mobile communications market in the early 90s when I was sitting in Japan. And it was an interesting time. The Japanese were not very fundamental investors. There were a lot of chardists. So, you know, 200 day moving average, you buy when it hits that sort of thing. And it's a longer story than we'll get to here. But I got hired, I was right"
+    },
+    {
+      "start": 427,
+      "text": "out of college. I didn't even know what an analyst was. I was working for a British investment bank where they use the term analyst as a sell side analyst. If you're an American getting hired as an analyst, they're probably hiring you at a college as an investment banking analyst. So long story short, I had to figure out what an analyst was. And I started taking the CFA, and I started to apply that to my analysis in work because it was easier to learn if I would do it."
+    },
+    {
+      "start": 450,
+      "text": "And before you know it, I was looking at the fundamentals of businesses. And one of those was the mobile communications industry. The US was probably about five years ahead of Japan at the time. So I got to look at and connect the dots, if you will. Well, look, here is the likelihood of how things are going to develop. And before you knew it, Japanese mobile communication company, probably called DDI, went public, was totally ignored by the Japanese investors. And I got quite a few of our Maurice Allie's investors to invest in it, Tiger being one of those, Tiger at the time being a very large hedge fund. And I think it tripled or quadrupled over the first year."
+    },
+    {
+      "start": 483,
+      "text": "And at 23 years old, the Nikkei Shimbun, which is the Japanese equivalent of the Wall Street Journal that names their top analysts every year. And all of a sudden this foreign name was on their list. And it was simply because I was able to put the dots together, right? So going back to the marathon analogy, I saw them running every morning and realized, \"Ah, there's something here.\""
+    },
+    {
+      "start": 506,
+      "text": "Yeah. Wow, excellent. They have really, really good insight there. And then it's incredible to put the dots together. And I really like that analogy as well. It seems that early telecom experience gave you true like fraud rosy into more or less the infrastructure that was being built out from Marker set really didn't exist. Maybe they existed but didn't exist. And I really developed mature form yet. Ironically, that leads us to directly into today's AI cycle and kind of a centerpiece of our conversation."
+    },
+    {
+      "start": 535,
+      "text": "In earlier conversations, we wanted to talk about the comparison between today's AI build out and how it rhymed with perhaps the early internet infrastructure cycle. Now, given your direct experience in covering telecom connectivity, data centers to what ultimately became cloud infra, what generally rhymes would you say between the internet infrastructure, so to say, back then, and today's AI build out? Yeah, and it's interesting that people make the comparison so easily because the differences might even be more profound than the similarities. And let me"
+    },
+    {
+      "start": 569,
+      "text": "touch on those first and then I'll get to the similarities. So the internet was fundamentally about accessing information. Like prior to the internet you needed a book. You need the Encyclopedia Britannica, for example. Now we have Wikipedia. So you are able to access information, but it didn't necessarily help you implement or execute on that information, which is what AI is doing. And that's a critical difference, I think, where, you know, how they how they split, if you will. But let's go back to the example I was using a minute ago. So Netscape goes public in 1995. Morris Allen took"
+    },
+    {
+      "start": 601,
+      "text": "a public. Let's use that as a comparable time to chat GPT coming out in second quarter of 22, or sorry, fourth quarter of 22. The comparisons there are interesting, though, when Netscape went public, you and I or somebody's parents were accessing the internet on a 28.8 kilobit per second modem. That's where we are today in the AI world. We are at the 28.8 kilobit per second modem era of AI. Now, if you said home and you, you know, put it into your web browser and said, you know, test my Wi-Fi, you're probably a 400 megabytes second right now, give or take."
+    },
+    {
+      "start": 634,
+      "text": "So 14,000 time difference just to use a round number. And that's kind of the difference between where we were and where we're going in AI. So in other words, we're at the 28.8 kilobit per second modem period of AI. And what that means is there's a lot of stuff that's going to happen that we have no idea where it's going or what it's going to be. Nobody knew at the time that, hey, are we going to be, you know, ordering all of our food and getting, you know, Ubers and downloading videos, all those sorts of things. But that's where we are. And the reason I start there is because the framework I'm trying to paint is that AI is going to be very impactful as we go forward,"
+    },
+    {
+      "start": 667,
+      "text": "but it's hard to know exactly how impactful. Now what's different? And the difference is, whereas a lot of the infrastructure that was being built back in the internet era, it was a, we'll build it and they will come, right? So the fiber optic cable that was being put into the ground way back when didn't actually have users yet, right? Mark Cuban, we all know from, you know, Shark Tank and NBA and so forth, made his money selling broadcast.com, which wasn't broadcasting videos. They were literally just, you know, people talking about sports that you couldn't, you know, find in your local network because, you know, it was a game that was happening across"
+    },
+    {
+      "start": 702,
+      "text": "the country. But the point is, is that with AI, demand is there today. All of the infrastructure that's being built is being built and being used on demand right now. And that wasn't the case. The fiber that was being put in the ground back in the 90s didn't yet have users. Whereas, current AI is already using all the capacity that we have. And that's a critical difference. And the other thing is that there's no dot-com equivalent today. The dot-coms were actually a thing, right? It was pets.com or van.com. And the common thread of those dot-coms was that they had very little"
+    },
+    {
+      "start": 734,
+      "text": "revenue and a lot of losses. We don't really have that equivalent right now. The revenue, anthropics growing revenue, $10 billion a quarter, and it's accelerating. And so there are differences with AI to the internet comparison that make me feel a little bit more comfortable with where we are today. And look, we will get to a dot-com moment at some point. I mean, these markets always do, but I don't think we're that close to it yet. Excellent. Very well said. And actually, wholeheartedly, root your points. It's very early stage. And I like the analogy you mentioned with the 28 kilobit, so to say modem, that we are at just precipice right now. It's just a little bit"
+    },
+    {
+      "start": 772,
+      "text": "scary in a way to think about. I don't know if the... Maybe you've shared the same opinion if the true endgame is AGI or artificial general intelligence or what do we do with that or what comes with it. And it's just interesting to think about. It's hard to fathom at times, but I like how you did that. What's different in this time around and why it matters."
+    },
+    {
+      "start": 792,
+      "text": "On that note, I'm sure you've seen the headlines and the bubble, the AI bubble or whatnot. In your opinion, what warning signs might suggest that this infrastructure investment is moving from necessary capacity? You mentioned the demand is here now, we're using it, revenue is actually being realized. But how do we kind of... In your opinion, would be these warning signs that maybe, hey, we're overbuilding, we're doing a little bit too much, so to say."
+    },
+    {
+      "start": 820,
+      "text": "Sure. And let me say something just to frame that, and that'll kind of help to give context to my answer. And I didn't come up with this, Sam Altman and others have said it, Elon Musk as well. What AI is doing is it's making expertise common. So the world's best cardiac surgeon, for example, can only look at so many medical reports. You just didn't feel unwell, and you'll go to your local doctor as opposed to maybe the world's best in some specialty. What AI is doing is essentially"
+    },
+    {
+      "start": 852,
+      "text": "putting that at your disposal. And we'll talk about that in a few minutes. And that's why I think the demand is there for what it can deliver, because it delivers value by bringing that expertise to you. And I'll use an example to that in a second. But back to your question, I think we'll start to get to that, when is this a bubble as opposed to a real investment opportunity, when we start to see those dot com equivalent companies coming to market?"
+    },
+    {
+      "start": 881,
+      "text": "I don't think we've seen those yet. But look, can I envision an agentic AI dot com equivalent? Of course I can. Right? Is there going to be a pets dot AI? And a van doc AI? Sure, probably. And I think when we start to see those, which will be a lot of the, you know, frankly, they don't cost a lot to set up just the same way it didn't cost a lot to set up a website back in the dot com era. And if the market starts to value those at multi billion dollars with very little revenue, except for the AI attached to it, you're at the dot com moment."
+    },
+    {
+      "start": 909,
+      "text": "Excellent. Well said. And as you kind of hinted towards the infrastructure filled out, it's kind of one side, an early side to this AI story. The other side is how technology actually changes the work in this case, let's focus on investors, analysts, advisors, institution. So moving on from AI more or less as an investment theme to more towards AI as a tool that fundamentally changes how capital may be research allocated managed. Where in your opinion you think AI could add the most immediate value in maybe institutional research or wealth management?"
+    },
+    {
+      "start": 940,
+      "text": "And I think in going back to the context I just gave where expertise is becoming common, I think that is going to be the really impactful phase of the next arc of AI. So the infrastructure will enable what I just described. And I'm going to use a real life example. So in my own, you know, personal portfolio, unless it's called a, you know, family office, however you want to, it doesn't really matter how you phrase it. But what I've been able to do, and this is me as a non-technical person, by the way, so it's not like I've got a software engineering background, or what have you, I've been able to devise what I call a family office operating system."
+    },
+    {
+      "start": 972,
+      "text": "And that means that I have, I literally have a chief of staff, which is an AI agent. I have a tax strategist, not a CPA. It doesn't replace any of my actual professional advisors, but it helps enable them. It brings that really great expertise, it makes it common."
+    },
+    {
+      "start": 991,
+      "text": "So my tax strategist looks at my tax reverend and says, \"Hey, Jeff, you've got two daughters who have 529s. Did you know you can convert some of those to a Roth IRA if you don't use all the 529 number?\" Well, geez, thanks. I didn't know that. And it's bringing that expertise that adds value to me and others that AI will really help. But going on to that, and let's just now relate it directly to investing, I have stood up an agent, Warren Buffett, an agent Ray Dalio, an agent Howard Marks. And I've done that based on all of the things that they've published over the years, which has been volumes of information. And those agents, my AI agent, studies everything that"
+    },
+    {
+      "start": 1026,
+      "text": "Howard Marks has written. And now Howard Marks can work for me to look and say, \"Hey, Jeff, by the way, this is what's happened to get fed right now. Here's what I think about that.\" And by the way, your portfolio is positioned in X, Y, and Z. You might want to consider doing this and that. So I now have some of the world's best investors advising me personally on my portfolio, which as you can imagine, I'd like to think has some value. And that's where I think a lot of the AI value will come, bringing that expertise to bear to the common person. Interesting. Yeah, I agree. It's interesting to think now on your investment team, you would have said to say,"
+    },
+    {
+      "start": 1060,
+      "text": "AI buffet or DALIO or whomever, Ken Griffin, or you can have the latest, I don't know, market making a research, so to say, to at the palm of your hand. And it's incredible. It's just, you know, the other headline or point where, you know, or maybe I don't want to call it fear mockery. But would you say we're at a point or do you think we'll come to a point where AI ultimately replaces investment or human investment judgment, judgment, you know, replace the value of like experienced human judgment or does it remain towards kind of like lower level, not lower level, but just more analytical rigor and you expect maybe,"
+    },
+    {
+      "start": 1097,
+      "text": "you know, so to say responsible AI. What does it look like in its current state right now? Where do you think it's doing towards when we ever get to a state or a Warren Buffett, EGI versions in the best of army? What are your thoughts? Yeah, and so I actually think I describe AI as middleware. You need a human at the front and a human at the back. And in between, the AI can do a lot of the work for you."
+    },
+    {
+      "start": 1120,
+      "text": "I tell my daughters that my two most valuable assets are my time and my attention. What AI lets you do is it lets you free up time and free up attention to focus on the things that are really important. And if you do that, and you do that well, you then can spend your time and attention on the things that really matter. And that things that really matter might not be investment. It might be, hey, look, I finished my investment work a little early now, I could spend time with my family. Or it could be, I'm going to focus on the really important decision that needs to be made, because my AI has now done all of the basic work for me to get me to do that."
+    },
+    {
+      "start": 1153,
+      "text": "So AI is a great enabler. I don't see it as a particularly good decision maker. Interesting. Yeah, I agree right now. To my knowledge, it's an estate where workloads are just compressed to such a significant amount where the work that would have taken probably a whole team or two teams that you now have at your fingertips. It's not a bad thing, not to say you're replacing a team, but now that team could be used and just make so much more faster efficient, doing better research, doing better analysis, helping out, you know, be more prudent, so to say. And that's where I think hopefully it's neutralized. On another note,"
+    },
+    {
+      "start": 1188,
+      "text": "I mean, just as we more or less wrap up, you know, I was reading a few articles, not sure if the figures are 100% accurate, but yeah, McKinsey estimated that data centers require roughly $6.7 trillion in investment capital by 2030 with like $5.2 trillion just tied to AI workloads."
+    },
+    {
+      "start": 1206,
+      "text": "Yeah, in your experience, does that look economically justified? Because I can't even fathom that right now. But you know, if, you know, based on this conversation, it kind of what I'm thinking to you, I mean, we don't know what the future holds. It's hard to kind of put what does it look like physically or even like a cyber realm 6.7 trillion, but what are your thoughts on that? Well, you know, we open those by saying, you know, the future is a distribution of probability, right? So if I were to lay out a probability, I think it's still higher that we find good use for the infrastructure that's being"
+    },
+    {
+      "start": 1240,
+      "text": "invested in the same way we eventually found good use for all the fiber optics that was being put in 20 years ago. And the real question is, is does it add value to the user at some point? And going back to what I used my personal experience, it does add value. Now, eventually we have to quantify how much value that actually is to see if the investment is worth it. But where we currently are on the learning curve, it seems like, and again, going back to all of the capacity is committed. It's not as if, you know, use the SpaceX and the, you know, the anthropic"
+    },
+    {
+      "start": 1272,
+      "text": "deal recently, right? So, you know, SpaceX built a bunch of capacity and anthropic took it up in five seconds as soon as they got the opportunity. So, I think that, you know, to answer your question, at least the current level of investment that's being made is proving to be, you know, certainly valuable. And the next question then really is, well, how does AI become useful to the average user and what are they willing to pay for that? And again, in my experience, you know, if you're paying $10 a month, you're probably getting a lot of value out of it. Even if you're paying $100 a month, you're probably getting a lot of value out of it. I mean, I literally close my books, my download,"
+    },
+    {
+      "start": 1307,
+      "text": "you know, or actually give access to my various financial accounts or whatever, I download them, and my books closed in less than a minute. I have a full 12 month spreadsheet based on, you know, my forecast income expenses, all that sort of thing. And it takes no time at all once I have it set up. And that's valuable. Really great. I have something quite similar. Mr. Kapp, before we wrap up, are there any final words of wisdom, less as learned or, you know, sage advice you'd like to share with our audience regardless of topic?"
+    },
+    {
+      "start": 1339,
+      "text": "You know, we touched on it a little bit. I did, again, these are probably words of wisdom I transferred about my daughters more than anybody else. But, you know, again, time and attention to my two most important assets. And the more I think about it, and a little bit based on this conversation, I try never to make money the why. It's only really ever the how for me. And money in my opinion, you know, lets me do the things, lets me devote the time to the things that I want to devote it to. And it lets me give my attention to things I want to give it to. But the other thing is that, and I get asked this a lot, you know, what do you like to do? What do you like to,"
+    },
+    {
+      "start": 1373,
+      "text": "I like to do interesting things. And in my experience, interesting things that add value to other people generally, you know, accrue, you know, value to yourself, you know, money or what have you. So, you know, pass it on to your audience, you know, make your time and attention the most valuable assets you have and let the money be the how and not the why."
+    },
+    {
+      "start": 1389,
+      "text": "Excellent. Well said, Mr. Camp. Thank you again for joining us and sharing your perspective across technology cycles, you know, VC, the future of AI driven investing. Truly, thank you. And to the viewers and listeners of our project, any thank you for tuning in again. Stay tuned for more conversations exploring the intersection of finance, technology, innovation, and especially the people shaping what comes next. Thank you. It's a real pleasure. Thank you very much for Thanks for having me."
+    }
+  ]
+}

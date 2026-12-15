@@ -21,19 +21,25 @@ export function missingCuratedMetadata(text) {
   if ((/^guestAppearance:/m.test(front) || (Array.isArray(visuals) && visuals.some(v => v?.kind === 'show'))) &&
       !(appearance?.show && appearance?.host && appearance?.url)) missing.push('guestAppearance show/host/url credit');
   const question = value('listenerQuestion') ?? value('listenerSummary');
-  if (typeof question !== 'string' || !question.trim()) missing.push('listenerQuestion');
-  const publisherArtwork = /^artwork: https:\/\/\S+$/m.test(front);
-  if ((!Array.isArray(visuals) || !visuals.length) ? !publisherArtwork : visuals.some(v => !v?.src || !v?.alt)) missing.push('episodeVisuals');
+  if (typeof question !== 'string' || !question.trim() || /(?:…|\.\.\.)$/.test(question.trim())) missing.push('listenerQuestion');
+  if (!Array.isArray(visuals) || !visuals.length || visuals.some(v => !v?.src || !v?.alt)) missing.push('episodeVisuals');
+  else if (visuals.every(v => v.src === '/guests/approaching-infinity-logo.webp')) missing.push('verified guest portrait');
   return missing;
 }
 
 export async function reportEpisodeMetadata(directory = 'src/content/episodes', summaryFile = process.env.GITHUB_STEP_SUMMARY) {
   const pending = [];
+  let knownLogo = false;
   for (const file of (await readdir(directory)).filter(f => f.endsWith('.md')).sort()) {
     const missing = missingCuratedMetadata(await readFile(join(directory, file), 'utf8'));
+    if (file === 'building-and-scaling-a-bank-inside-the-world-of-globify-bank.md' && missing.includes('verified guest portrait')) {
+      knownLogo = true;
+      missing.splice(missing.indexOf('verified guest portrait'), 1);
+    }
     if (missing.length) pending.push({ slug: file.slice(0, -3), missing });
   }
   const lines = ['## Episode editorial review', ''];
+  if (knownLogo) lines.push('Known exception: episode 4 retains the show logo until an identified guest portrait is available.', '');
   if (pending.length) {
     lines.push(`${pending.length} episode(s) need curated metadata. Feed import remains nonblocking.`, '',
       '| Episode slug | Missing metadata |', '| --- | --- |');
@@ -53,5 +59,6 @@ export async function reportEpisodeMetadata(directory = 'src/content/episodes', 
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  await reportEpisodeMetadata(process.argv[2]);
+  const pending = await reportEpisodeMetadata(process.argv[2]);
+  if (pending.length && process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, 'pending=true\n');
 }

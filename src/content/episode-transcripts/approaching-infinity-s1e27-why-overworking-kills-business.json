@@ -1,0 +1,246 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/127087482/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F433664481-44100-2-ae9eb846daef2.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome back to Approaching Infinity, the show focused on all things finance, innovation, and technology. Today, I'm pleased to introduce Mr. Dean Guida, the founder and CEO of Infragistics. Enterprise software company, he started all the way back in 1989 and he's led through nearly four decades of technological change. Dean bootstrapped the company without outside funding and grew into a global organization with a community of more than 2 million developers and U of X professionals. He is also the author of One Grip is Not Enough. We will get into that a little bit later in the show, but it's powerful book on more or less how to scale your business"
+    },
+    {
+      "start": 35,
+      "text": "and the lessons learned and advice he followed. Today, we will follow the full arc of that experience when building without outside capital enabled cost by grip eventually had to give way to systems and delegation and how Dean decides which long term opportunities deserve continued investment. Dean, welcome to Approaching Infinity. Anything I missed. I know that was great. Thank you. Glad to be here. Of course, not a problem. So, you know, just for our audience, right, I think you offer quite a valuable perspective on more or less what did building without outside capital teach you about control and trade offs, you know, what had to replace founder grit as the"
+    },
+    {
+      "start": 71,
+      "text": "company scale. And then how do you decide now which long term bets deserve more capital time commitment, etc. And I think that's the takeaway. I want our audience to get away from this episode. Now, enough with that, right? You've led Infragistics since 1989 without any outside fund. At the beginning, was bootstrapping more deliberate, was the only option? And kind of what made that choice possible to just get started off? Yeah, I mean, in the beginning, we, it was necessary because we had to like create a product, create customer, create revenue. And so, of course,"
+    },
+    {
+      "start": 107,
+      "text": "bootstrapping was at the time probably the only choice for us or for me. As we continue to get more successful and expanded, I always questioned whether we should take capital and, you know, was it the right route we were going? But we struggled like any other entrepreneur in the beginning and then we had success and then we struggled and then we had success and we struggled because, I mean, it's just an organic market where, you know, technology changes, competition changes."
+    },
+    {
+      "start": 137,
+      "text": "Your own organizational capability changes and so it's been a, you know, win, struggle, win, struggle, you know, path. Excellent. Well said. And notice how I didn't really, you know, usually I start off asking like, hey, what exactly is in logistics for the audience? I wanted to start off with that just to kind of illustrate the path, right? You know, in your opinion, would you say like, hey, I don't know how many, what the statistic is or whatnot, but most companies are usually founder of it when they start off, right? They're bootstrapped to a certain extent. Like you said, their success, failure, I don't know, I guess the mindset and perseverance of getting through that"
+    },
+    {
+      "start": 173,
+      "text": "is could you speak to the importance of that for a moment? And then we'll actually get into, hey, what exactly is it for logistics? How did you grow and scale it up? Yeah, I think every entrepreneur has to have grit. Like, you know, my book says when grit is not enough. No, every entrepreneur has to have grit. And they have to be opportunistic and positive."
+    },
+    {
+      "start": 193,
+      "text": "You know, believe that they can win against all odds. And I mean, that's the only way that you have a chance, a fighting chance. And so just your own determined, you know, your own strength and their strength to keep persevering, you know, against and usually everything goes wrong, or a lot goes wrong, and then things go well, then bad things happen in your and you say you could say to yourself, why me, but no happens to everybody. So it's part of the journey. And you just have to have a lot of conviction in what you're doing. And even though sometimes it hurts and you can question yourself. And I think that's critical that most people quit before they become successful."
+    },
+    {
+      "start": 229,
+      "text": "And like so, but if you persevere and add value and keep working hard at that, you know, solving a problem and adding value in the market, just doing that doesn't make you win, but the perseverance and staying in the game does. Excellent. And now just for our audience, if you don't mind, can you touch on Infragistics exactly what kind of company it is? What was it at the beginning? How did it grow? What is it now so they can understand? Yeah. So we've been a software development tools company and we build UI components for professional developers. And this is going way back in the time machine. I mean, we built user interface components for"
+    },
+    {
+      "start": 264,
+      "text": "Windows 2.0 way back when. And then when Windows 3.0 came out and had overlap windows, that was the big UX innovation, you know, we've come so far from there. But we build these components and sell them to developers so that they can have high performance data intensive grids, spreadsheets, pivot grids, data visualization, all kinds of UI patterns of like dock managers. And so we became very successful at that. Like we were in some of a lot of Microsoft's developer tools products. And"
+    },
+    {
+      "start": 296,
+      "text": "we went a bunch of different languages, C, C++, Java. These are some older technologies. And then today to the web stack with Angular, React, Web Component. And so we've been really successful at these UI components that are in every equity trading system. So if you trade with Schwab, Fidelity, Morgan Stanley, they're all built with our tools on the front end where Hitachi built this incredible app that controls all the power of Japan and Poland with our UI components. We're in every 911 system in America. And you name these commercial brands or ERP systems or things you"
+    },
+    {
+      "start": 334,
+      "text": "know, they're probably built with our user interface components. So that was the foundation, that was our foundation that we built. And then we started investing in other technology. Like today we have a AI analytics engine that we sell to other SaaS companies so they can quickly plug in and have data access, have beautiful visualizations, have conversational analytics through the AI and analysis. And so instead of software companies building that from scratch, we sell them prebuilt capabilities like that. We've also ventured into non-developer tools with Slink Shop, which is a"
+    },
+    {
+      "start": 369,
+      "text": "AI agentic marketing go-to-market platform. So we've invested in different technologies over the years and have formulated new businesses. Excellent. And it sounds like Infragistics is solving all sorts of problems, making all sorts of processes more efficient, helping businesses answer all sorts of different questions. That's incredible."
+    },
+    {
+      "start": 387,
+      "text": "I do want to, you know, feel free to correct me if I'm wrong. When you started off, so thanks for painting out the timeline for me as well. You know, bootstrapped, you were a software expert or one night at least had more knowledge than the average everyday individual. You had passion for these, building these things out, you know, bootstrapping up until a certain point."
+    },
+    {
+      "start": 407,
+      "text": "And then you grew InfraGistics to what it is now serving all these massive companies. But then, you know, kind of skimmed over it a little bit and the intro, but are you InfraGistics currently founder owned and operated? Is it undiluted? Is it solely your skill?"
+    },
+    {
+      "start": 423,
+      "text": "So about 21 years ago, I merged my company with my number one competitor in the UI tool space. And so that added some new shareholders to our cap table and where we actually formulated a fiduciary board and where and some of the processes around that are really beneficial where we do a strategic plan, annual budgeting, my pay gets approved by the board. So there's a rhythm of these quarterly board meetings that have actually created a good rhythm for us to execute at a higher level in a fiduciary way with our board. So excellent. Yes, that kind of"
+    },
+    {
+      "start": 460,
+      "text": "happened with a merger of 21 years ago. Excellent. I'm just trying to paint the picture here too. So you're growing up in your bootstrapping it for 21 years, persevering, there's grit. You're building new products and innovating. Year 21, I don't want to say exit, but you more or less continue to grow just in a different manner. But did that grit perseverance change at all? Or was it just different missions, different problem sets? Could you touch on that up to the acquisition point, kind of how you keep going? Yeah, I mean, I think it's ingrained in who you are. None of that's changed the desire to win and persevere and to handle adversity and problems and setbacks."
+    },
+    {
+      "start": 496,
+      "text": "And like, now that I'm older, you know, you think about should I sell one of the businesses? Should I sell a company? What am I going to do? And I wasn't sure. And, but then I realized that I like to struggle and I, and I hate to struggle, you know, so like, I can't, you know, you hate the struggle because that means you're not, you're having struggle. But then I like to struggle because like you figure it out with the team, you win and it's a little bit more sad. It's more satisfying. And so I figured that my own internal intrinsic motivation is I do it like what gives"
+    },
+    {
+      "start": 528,
+      "text": "me pleasure is like some geniuses and great people have been with us for 10, 15, 20 years. And they can go work anywhere that like gives me a lot of pleasure that they enjoy who they're working with, what they're working on and stay loyal to the mission into the fight. And then I really enjoy these customers that have built such substantial important systems in the world. And they're appreciating us and the work we're doing. I enjoy that. Yeah, I do enjoy the money too. Like I'm not like doing this just for that enjoyment, but I get great satisfaction out of those two things."
+    },
+    {
+      "start": 560,
+      "text": "And I realized that you want to wake up every day with purpose. And so like every day is a challenge. And now with AI, it's like 10 fold challenge to everybody, including us. And it makes you think really hard. And I guess I wouldn't have it any other way. Like people like you can go relax, you can go travel the world, you can do whatever you want. I'm like, yeah, well, I actually realized that I like to struggle and I like to, I like what I'm doing. You know, so."
+    },
+    {
+      "start": 586,
+      "text": "Now, that's interesting too. The statement of I like to struggle, right? Because some struggle, some stress isn't inherently bad. Right? It means you're doing something hard, doing something tough. If you're passionate about it, minus what you're doing it one. I hate to struggle too. I like it and I hate it. I'd rather not be there, but that's just not real."
+    },
+    {
+      "start": 605,
+      "text": "What a time to be alive. Hey, we can have it both ways. But yeah, hate to struggle as well. It's an interesting dynamic there too. I guess we'll touch back on this point. But the one last question I want to ask before we move on is, for a lot of the founders or operators or investors listening on the show, I've heard different answers throughout our various episodes. At what point or what decision do you think the average founder operator and I realize it's a little bit broad, do they stop bootstrapping? Do they actually seek outside capital? Could they do the whole thing bootstrapped? Should they seek"
+    },
+    {
+      "start": 639,
+      "text": "outside capital from the beginning? Is there a one size all fits path? Any recommendations or thoughts there? I think it's different now. Most people go get seed money then get around A, B, C. And I think you just need to know the pros and cons to it. I'm not a proponent of doing it and not doing it. I question whether we should have taken capital. Maybe we'd be a billion dollar company and size company who we are today. I'm sure we would be bigger and have more capability just because what capital gives you. But then capital also hurts you because you dilute round"
+    },
+    {
+      "start": 671,
+      "text": "A, you dilute whatever it is. Maybe dilute 20%. And then now you have new preferred shareholders that where they get to take their money out first. They have some governance and see that decision making. And they're in it financially. They're not in it to struggle. They're not in it to, you're in it to build great software, take care of customers, grow the business. They're in it just to make money. And so they have a different decision process than you have, which is good and bad because they put pressure on you. Okay. But they also can make, and then you go to round B,"
+    },
+    {
+      "start": 704,
+      "text": "you dilute more, and now your governance and your voting rights and your ability to make different decisions gets less and less. And then you go to round C, and now maybe you're a 20% to 40% owner of your business. You don't have any, you don't make the decision anymore."
+    },
+    {
+      "start": 720,
+      "text": "And this whole time you have these investors putting money in, exiting at the next round, entering at the next round. And it's funny, like Airtable, those founders created a, at one point they were valued at 14 billion and then AI hit. And then they were valued at like one and a half billion. They sold it for 1.1 billion dollars, right? And the three or four founders, well, people say that's a lot, they only made like 30 or 40 million dollars, you know? And then where did that all that rather money go to? It went to all these investors and it did go to employees,"
+    },
+    {
+      "start": 754,
+      "text": "so they had options. But I have another friend that had a $10 million software company, took capital and exited after like round B and he made $70 million dollars. And like the paths are just changed. And so like the levels of dilution, the levels of rounds, you're running a different company and you're attracting different people. You get talent. I'm not saying you don't, but it's a different risk reward scenario. And where you may have more patience to build something or to acquire a channel or a market or they have less patience. And so this is the"
+    },
+    {
+      "start": 790,
+      "text": "dynamics change and it could be fun or not fun. When you're growing, it's fun. When you're not growing, you're answering to a lot of questions, a lot of board meetings and a lot of pressure. And they could force you to make decisions that are not good for the culture, but at the same time, they can give you money where you can build a great culture. So I'm not for or against, but know what you're getting into. That's a very powerful story and lesson there."
+    },
+    {
+      "start": 814,
+      "text": "And I guess the story truly is different for every company business. Some people, maybe they stay a little bit less diluted throughout the rounds, some a bit more that air table example. That's really powerful. I mean, 40 billion to one, I guess, you know, it's still a significant amount of money, but it really depends, I guess, how you structure these from the founder point of view. Really well said, incredible story. And then it just talking through these, these lessons learned, well, not lessons learned, just experiences you had, right? I think this moves us into our next topic, your book, One Grid is Not Enough. So we touched"
+    },
+    {
+      "start": 847,
+      "text": "on or talked about at length, kind of your bootstrapping days and not exit, but continue to grow with outside capital, what it took persevering just from the top. One Grid is not enough. Can you explain the core idea behind it for us? Well, it was hard to write. I'm proud that I did it. I did it before AI. So it took me two years to write. I think you can write books pretty fast now. And with AI, still getting your unique point across, but I was kind of proud that I did do it before AI, I think, gives it more credibility. But I wrote it to share everything I learned over the last 37 years running the companies and to help entrepreneurs. And so I"
+    },
+    {
+      "start": 884,
+      "text": "have a real passion for entrepreneurs because I know what it takes and all the pain and sacrifice. And I just respect other entrepreneurs that are trying to build something great. You know, I love builders myself. I've always loved people who want to be creative and build. And then, you know, if you're a builder and an entrepreneur, I just really love those kind of people. And so the books about like, it really covers a broad spectrum of, you know, creating culture, creating trust, being data driven, the scientific method of driving business outcomes, recovery. Like I came from a generation where it's like, yeah, you work all day, all night, and you do it for 30 days in"
+    },
+    {
+      "start": 920,
+      "text": "a row and then you keep going, you know, and you know, that's the easy part. But like, it took me almost 20 years in business and almost dying to realize that like I spent one time three months on the road three months. One week I was 50 hours in the air. And I was going everywhere Asia, South America, Europe, I was like everywhere. And I ended up getting a blood clot that went into my lungs because of just all that travel and stress. And I finally realized that like, recovery is important if you want to perform at a high level, like just pushing yourself 24/7, you know,"
+    },
+    {
+      "start": 954,
+      "text": "like the values I came from was like, okay, that's the easy part of what you're doing. It's hard to make money. It's easy to work hard. But then I realized from professional sports and others that no, you need to like sleep, you need to have recovery. And if you have recovery, you're going to be 10x more performant than just working crazy hours all the time. Now, you're going to have to work crazy hours, you can't get rid of it, but you don't have to do it all the time. And so there's a chapter on recovery and the value of that around performance. And 20 years ago, I wouldn't have believed that chapter, but I wrote it, you know, and I learned it. And I have some"
+    },
+    {
+      "start": 989,
+      "text": "things in there around budgeting and go to market planning and strategic planning. And so the rhythm of the business, how you use data driven and goals, and then the rhythm to keep checking in and talking about the problems you're having, how you can experiment and go to market and experiment and learn from those purposeful experiments to drive growth or drive a new channel or, you know, achieve something. So it covers a lot of topics. Got it. Quite the variety there."
+    },
+    {
+      "start": 1017,
+      "text": "I like the points you made. I think we had a few episodes in the past too about the importance of, you know, of course, work hard, play hard, rest and recover. But I get to hear your harp on that again. There was, you know, we only have a short amount of time here and we can't hop into all the HRCs of the book. But there were some topics I did want to touch on a little bit more. Right. So, you know, when leaders need to more or less build beyond grit, of course, with appropriate rest and recovery, you know, how does an individual corporation develop the appropriate culture?"
+    },
+    {
+      "start": 1047,
+      "text": "How do they know when to delegate, make the appropriate, you know, decision making processes? So we can start with maybe one at a time. I think the interesting thing, let's define culture, maybe as our shared beliefs, behaviors, etc. How do you define a good culture over time and keep it consistent? Yeah, I think it's the culture you want. So that's different for every entrepreneur. And so you define, you know, what do you want? And culture is just really how you guys behave with each other and how you get work done. And so you define it. And then by defining it, people will gravitate to it. And people that aren't into that type of culture will"
+    },
+    {
+      "start": 1081,
+      "text": "leave. And so you're building this kind of tribe of people that kind of share that thought process. And which it's critical that any entrepreneur will tell you that culture is a, you know, is a fabric that gives resilience and competitiveness. And you learn to love it and appreciate it. And so it's your culture, you know, don't, you can learn from other cultures and take the pieces that you like, but it's your culture, you create it. And the way you reinforce culture is, yes, you can, you know, you should speak like I speak once a month in front of our team globally. You should reinforce your, you know, all these, you know, your thoughts and everything. But what they're"
+    },
+    {
+      "start": 1115,
+      "text": "really doing is, so you should do that, saying don't do that. But they're watching you every day, how you behave, like you as a leader, they're watching you every day, how you behave, how you act, your body language, and not so much the words you say, even though they're listening to them, but what do you do? Are you really living that? And that's how you create an environment that can be a competitive advantage. So culture starts with the entrepreneur, the leader, you have to nurture it because it gets harder and harder as you get bigger and bigger in geographic locations. And so"
+    },
+    {
+      "start": 1147,
+      "text": "you have to keep working at it and nurturing it. It's a never ending effort. Excellent. And then just one follow on that, which might be useful. In your experience, was it harder to kind of steer or develop that culture and infragistics over time? Did it go hand in hand with generating revenue and profits? What were these things ever diverging in a certain point of the culture? Hey, I need to keep everybody happy, but at the same time, we got to make some tough decisions here."
+    },
+    {
+      "start": 1175,
+      "text": "What takes precedence? Do they vary at times? Do you go for company profits revenue? Do you go for cultures? They're away from coexist. Can you speak to that in your experience? Yeah. So I think that creating culture should be natural to you because it's really the kind of environment you want to create that. And so it should be natural now you can spend time learning on other people's culture and you may want to incorporate that into your culture for sure."
+    },
+    {
+      "start": 1199,
+      "text": "I don't think culture trumps cashflow profits revenue. You have to run a business. Like if you can't live to see another day, what it doesn't matter. It doesn't matter. You preserve your culture, you're gone. So like you have to take care of your business first. That doesn't mean you can't take care of your people. But what's kind of amazing is when you make a hard decision and then you finally do it, everyone around you is like, we were wondering when you were going to do that. Everyone knows way more than you think, as I can say. But they're like, yeah, I get it."
+    },
+    {
+      "start": 1230,
+      "text": "Or like if you let somebody, I'll tell you a thing to watch out for is like you bring in a high level executive. They can be either, they can be very lethal to your culture. So you have to be really careful about VPs and executive roles of bringing in outsiders and to like, because we brought in some like heavy hitters from big time companies and it didn't work. And like they had all this experience and they worked at Google or Microsoft or whatever. And that was a whole, it was like a whole different thing where it started wrecking our culture. So you"
+    },
+    {
+      "start": 1262,
+      "text": "have to be careful that execs can really screw your culture. You know, of course, the right exec can help you nurture and foster a culture, but circling back to running the business, you can't take care of people if you're not taking care of the business. And so you have to do sometimes make tough decisions understood and well said, right, those lessons or experiences are from your own experience and growing it for just what it is today and what it will become. So extremely powerful stuff, extremely powerful lessons, principles, you know, when grit is not enough. Amazing story there. I do want to switch gears for our last topic here. It's more or less how did you determine"
+    },
+    {
+      "start": 1299,
+      "text": "your long term bets? You know, albeit you said you mentioned slingshot and I think reveal as some of your infragistics major technologies from the beginning when you were bootstrapping or just developing the company, how do you determine what is a good long term bet to, you know, hey, what should we actually focus our resources, our time, our money on, you know, what makes sense?"
+    },
+    {
+      "start": 1319,
+      "text": "How do you know what to cut your losses? How do you know if you keep making your next bet? Essentially, end of the day, how do you determine what long term bets to make for the healthier company? Well, I think the you as the leader, you have to have a lot of conviction around your bets. And then the way you get conviction is to be in the market. So and what I mean by that is I don't, you know, you need to get out there, you need to get out there and talk to customers, you need to get out there and talk to competitors, you need to get out there and talk to other technology platform vendors, you need to get out there trade shows, and then you can feel it and kind of see the patterns in the future and the opportunity. So, you know, I think that's a critical part of where"
+    },
+    {
+      "start": 1355,
+      "text": "you can start formulating where you're going to make bets and where you're going to invest and where you think you're going to compete. And it has to come from the leader. And then what happens is you make these bets, half your company may not agree to it. Sometimes your execs don't agree to it. And that's where you have to have a lot of conviction. You have to respect that they don't believe in it. And so you have to do your part to share your point of view, share your wins, share your losses, don't hide the problems and share your problems. So it takes a lot of inner strength. And that's where outside investors may not have as much patience as you may have in"
+    },
+    {
+      "start": 1392,
+      "text": "having your conviction. But outside investors look for it and want to hear that you're smart, intelligent. Yeah, it makes business sense. But I think what's really important is you have strong conviction out of what you're looking at. And there's no easy answer how long you feel. I've made lots of bets that didn't work out and spent lots of money. And I've made bets that worked out. And there's current bets that are, I'm waiting for them to work out. But it starts with you having strong conviction and really learning the world and where it's at and where"
+    },
+    {
+      "start": 1424,
+      "text": "it's going. And know that people are going to be against you and you need to not look at them as adversaries but you need to bring them along and also know that you may never be able to bring them. Excellent. So following up on that point, conviction completely and wholeheartedly agree, having the mindset to make a decision about the future and what the resources and time we need to spend today on it. I guess in addition to conviction, what else in your opinion gives us a long horizon initiative, the right to receive the company's time resource"
+    },
+    {
+      "start": 1456,
+      "text": "and the capital before it can even produce any near term revenue. Like, hey, this is a 10, 20 year bet, but we need to spend our time, money, resources now. How do you convince your execs, employees, or even yourself to kind of make a decision like that? Besides conviction. Yeah. Yeah. Well, what happens is that all your money's coming over here and sometimes it's an easy bet where you see technology change, but you have to take so long. It used to take a long time to build technology. It's faster now, but so you have to start diverting resources and money to build out a new product because this is where the market's going. And sometimes"
+    },
+    {
+      "start": 1492,
+      "text": "that's easy and you just have alignment because everyone agrees with you. But when it's hard is when people don't agree with you. And then also what's typical is where the market is today, where you see opportunity, it's a point in time. And what happens is company, other companies get funded technology changes, big players in the market start adding features or capabilities that you're building. And that's more of the norm that as you're going down a path, all these new market pressure starts happening with competition and funded competition or big platform owners adding capabilities that you were going to add. And"
+    },
+    {
+      "start": 1526,
+      "text": "so you have to constantly be agile and adjust. And sometimes you have to build fundamental capabilities that are not competitive advantage, but they're fundamental capabilities that you have to still build that. And they have to keep kind of adjusting to your how you can compete your competitive advantage. Like what problem are you solving? Is there, you know, what ICP, what unique customer, how you're solving their problem, go after it."
+    },
+    {
+      "start": 1549,
+      "text": "And there's a lot of adjustments in learning because of all this market dynamics that has only accelerated with AI, like everything's accelerated and, but the market dynamics haven't gone away. And so you have conviction, you make a bet, you're constantly adjusting and going for it. And the strong conviction part happens when everything's against you and bad things just keep happening. And you just have to keep going. Most people quit."
+    },
+    {
+      "start": 1573,
+      "text": "And then if you don't quit, you have a better chance of succeeding, right? If you quit, you're out. So it's like game over. So the conviction is what keeps you going. And you can question it too, because it's so damn hard. But then you get a good nice sleep in a few days and then get back in the game. I think I'm in a similar boat to you after a good night's sleep. Sometimes it's not good to make that decision at the heat at the moment. Sometimes you really do need that good night's sleep in a couple days. Yeah, and it's a game. If you kind of look at it as a game and not life or death, because it feels like life or death, if you don't"
+    },
+    {
+      "start": 1607,
+      "text": "succeed and you're working so hard and you're burning cash and you're running out of money, it feels like death. But it's not death. You're going to wake up and have a dinner tomorrow. So it's like the journey between being born and dying. All these chances you're taking in between is, people forget, it's to enjoy the journey. When we moved out, our first year, I didn't even work at our company. I was a freelance consultant at IBM writing software. And my partner, I was paying for his food and he was in his mom's house writing code. And I was writing"
+    },
+    {
+      "start": 1641,
+      "text": "code at night. And the first day when I went full time was a year after we started the company. And we got a two room office. It felt like success. It was amazing. And you just have to appreciate every point in the journey. And that's what gives you fuel to keep going."
+    },
+    {
+      "start": 1658,
+      "text": "So I just want to let you know, everyone struggles. You only hear about how everyone made it and it looks easy, but they all struggle. Everyone struggles. The love-hate relationship. Yeah. Gotta love it. Dean, I want to thank you again for coming out of Pershing Family. We do like to do this thing. Do you have any lessons learned? Words of wisdom, sage advice, regardless of topic that you're going to share with the audience? Now's the time."
+    },
+    {
+      "start": 1684,
+      "text": "Yeah. I guess my words of wisdom or advice is just that the people around you are so important. So selecting the right people, getting rid of the people early on if you've made a bad hire, which is, it's easy to do. And just kind of nurturing that relationship that you have, share your problems and that you have the team in the fight with you and don't burden it all yourself, goes a long, long way. And having tough conversations, you know, it's not easy. Like if something, if there's bad behavior or something not going right, but learning how to have those tough conversations in private actually ends up strengthening the team. And when it doesn't"
+    },
+    {
+      "start": 1720,
+      "text": "strengthen the team, yeah, you need to get rid of that person. And so like, at least for me, it's been the people are key and nurturing the team. And, you know, is what allowed us to kind of be here 37 years later, building great products and having great customers."
+    },
+    {
+      "start": 1736,
+      "text": "Excellent. Dean, if our audience wanted to reach out or learn more about you, your book, where should they go? What should they do? So I have a personal website for my book, DeanGaida.com. And then for our company, Infragistics.com is our UI business. And then we have RevealBI.io, which is our AI Embedded Analytics product. And then we have Slingshot.io, which is our agentic go-to-market platform. We also have another product called App Builder. It's"
+    },
+    {
+      "start": 1768,
+      "text": "appbuilder.dev. So those are the different properties, how to at least see what we're doing. And then for me, you could reach out through LinkedIn or my email is DeanG@infragistics.com. Excellent. Dean, I want to thank you again for being a guest on the approach and the show. This one was a powerful one. And to our listeners, thanks again for checking out another episode."
+    },
+    {
+      "start": 1789,
+      "text": "Stay tuned. Until next time. Thanks Justin. Appreciate it."
+    }
+  ]
+}

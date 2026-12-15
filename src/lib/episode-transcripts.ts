@@ -7,6 +7,7 @@ export interface TranscriptPassage {
 
 interface EpisodeTranscript {
   audioUrl: string;
+  source?: 'feed-captions' | 'whisper.cpp';
   passages: TranscriptPassage[];
 }
 

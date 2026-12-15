@@ -1,0 +1,378 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/128405125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F435400175-44100-2-4da2a900ff56e.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome back to Approaching Infinity, the show focused on all things finance, innovation, and technology. Today I'm joined by Mr. Lanyon Blair, Senior Vice President and Head of Manager Research at Voya Investment Management. He's also a portfolio manager on Voya's multi-asset team."
+    },
+    {
+      "start": 17,
+      "text": "Lanyon leaves manager research across equities, fixed income, and commodities for Voya's target date and risk-based retirement portfolios, deciding which investment managers get hired to run that money and keeping them accountable once they do. Before joining Voya in 2015, he did manager research at Wells Fargo as well as Fidelity, where he covered managers for Fidelity's retirement platform."
+    },
+    {
+      "start": 38,
+      "text": "He is a CFA and a CAIA charterholder. What makes Mr. Blair particularly interesting is that his job is deciding who gets trusted with retirement saver's money. A question every allocator, operator, and saver eventually has to answer. Mr. Blair, welcome to the show. Anything I missed."
+    },
+    {
+      "start": 55,
+      "text": "It's always fun to hear my own bio. To forgot I worked at some of those places. Thank you. Oh, that was a good refresher. I think our audience is truly going to enjoy this one because you sit on the, so to say, buyer's side of the table where you get to pick the managers. Today we're going to discuss and get a little bit more into building our time portfolio around your constraints where alternatives may fit and what makes a good manager, a good steward of capital."
+    },
+    {
+      "start": 80,
+      "text": "But before we dive into all of that, where did you start? What led you into management research? Do you mind giving a bit of your hero's journey? Sure. Yeah. So I guess it started in college. I was mathematically inclined and I loved economics. So I sort of double majored in that and then thought about going to graduate school in economics."
+    },
+    {
+      "start": 97,
+      "text": "And so I was in graduate school down in D.C. when a company called Faxset was recruiting on campus. In Faxset is like a Bloomberg competitor. It's a smaller firm, but very well known in the industry. And that's where I got my start. I got to work with a lot of different types of investment firms."
+    },
+    {
+      "start": 113,
+      "text": "So large investment banks, small hedge funds, private shops, public shops, mutual fund companies, you know, etc. Some of my clients were fund funds. So they were picking other managers and building products. And I thought that was really interesting. So that's what sort of at Faxset is when I identified that I wanted to be a manager research analyst."
+    },
+    {
+      "start": 134,
+      "text": "I really liked portfolio construction. I really liked quantitative analytical tools. I really liked factor analysis. Doing individual security analysis was really not for me. I wanted to be more of a macro portfolio thinker and I loved interacting with the senior investors."
+    },
+    {
+      "start": 152,
+      "text": "So that's when I pursued manager research after Faxset a couple years there. I went to Fidelity up in Boston. Great firm, great platform, very large. Obviously I had access to a lot of different teams and that's where I really started my manager research career. Loved it up there. I would have stayed there forever, but my wife is very important in this whole thing and she was less keen on Boston."
+    },
+    {
+      "start": 174,
+      "text": "So we had to move back to New York and that's when I worked at Wells Fargo. Doing manager research for the private bank clients. So think high net worth clients, more customized portfolios, but still same general concept of trying to choose managers and advise people on how to invest their money."
+    },
+    {
+      "start": 190,
+      "text": "But Wells sort of is a very large firm, obviously, and they combined a bunch of teams internally a few years after I joined. And so I wanted to be more of a senior person on a smaller team and really managing real client assets rather than just advising third party advisors on how to do that."
+    },
+    {
+      "start": 208,
+      "text": "So then I went to Voya, which really offered me the potential to be a portfolio manager, really handle live client assets, work on a multi asset team where we hire both internal Voya strategies and external strategies. And so same concept applies. I'm still doing analysis on individual managers, trying to put together portfolios of teams that are very, very skilled at this and not being biased by the home team."
+    },
+    {
+      "start": 232,
+      "text": "We also use a mix of active and passive investing. So I think you think about a typical 401k plan or retirement plan. There's typically options in there that are actively managed, passively managed and from a bunch of different firms. So that's how our team invests across all of our multi asset portfolios. It's that same concept."
+    },
+    {
+      "start": 250,
+      "text": "So I've been a boy now for 12 years and they've treated me very well. It's a wonderful company, very good corporate citizen, very, very embedded in the community. It's not a cutthroat corporate environment like some firms in our industry are. So it's a great place to work. They've treated me very well."
+    },
+    {
+      "start": 266,
+      "text": "So I'm here now, you know, I run our team. I work on our multi asset team about 25 people and I work for our CIO. Her name is Barbara Reinhard. She and I are the co-portfolio managers for all her multi asset products. So she is more involved on the asset allocation and I'm more involved in the manager research and the portfolio construction."
+    },
+    {
+      "start": 283,
+      "text": "So we tag team it in that sense. But that's my journey. Yeah. Hey, that is that is quite the journey, honestly and truly. I'm incredible all the way even from where you just started to you. It takes an incredibly skilled technical and you have to be able to think on the fly, but also be great at long-term planning and we'll dive into a little bit of all that."
+    },
+    {
+      "start": 303,
+      "text": "And we both touched on it a little bit briefly, but just for the audience, kind of like an explain me like I'm five. What is manager research? I just, you know, quick and simple. Yeah, manager research is the process of choosing underlying investments, both active and passively managed investments for a portfolio."
+    },
+    {
+      "start": 323,
+      "text": "So it's evaluating investment teams and their ability to generate consistent outperformance over some benchmark or achieving some objective that you're looking for. So it's really assessing skill and we do that both qualitatively and quantitatively. There are lots of tools in the market to help you analyze a portfolio through time, factor analysis, dissecting sort of luck versus skill."
+    },
+    {
+      "start": 349,
+      "text": "A lot of tools that can help you quantitatively, but qualitatively just as important, if not more important. And that's I sit down with portfolio managers every day. Last year, our team had about 300 meetings with investment managers over the course of a year."
+    },
+    {
+      "start": 365,
+      "text": "I'm talking with senior investors about what they believe in, what anomaly they think they're exploiting in the market, why that anomaly will continue to exist, how they do that, who they work with, how their investment process works, what they think their unique edge is in the market."
+    },
+    {
+      "start": 384,
+      "text": "There are so many investment products. I'm sure that some of your listeners know that there are more ETFs than there are stocks to invest in. So there's an endless amount of investment products that people can choose from. My job is to identify the ones that we think are truly special and unique, worth paying for, good stewards of capital."
+    },
+    {
+      "start": 405,
+      "text": "So we spend a lot of time on that. It takes us years to identify a team that we think is worthy of our clients capital. Excellent. Now, thanks for that explainer and incredibly well said because I think it's very important in shaping the rest of the episode as well where it's unique, right? I've never really had someone who's done this manager research and had that extensive research on what is the right manager for this portfolio or whatnot, which more or less kind of leads us into our next topic, right?"
+    },
+    {
+      "start": 431,
+      "text": "A little bit of a, you know, not side ball, but in your opinion, just given your expertise and boy management expertise, how do you think someone should, you know, begin to build a retirement portfolio, get around their constraints like time arising, risk tolerance, where do most people go wrong?"
+    },
+    {
+      "start": 451,
+      "text": "I realize it's kind of a more broader question, but you know, how do you typically approach this kind of problem? Yeah, so it's a, there's a lot to that answer, right? So it's different for everyone, but there are some key elements that I think are true for every saver for retirement. And one is you've really got to take the time to map out what your view of your retirement is going to be."
+    },
+    {
+      "start": 473,
+      "text": "Like when do you plan, when do you want to retire? How much money do you want to have at that point? What type of retirement do you want to have? And work backwards from there. And you have to establish a consistent savings plan. So obviously people need a certain amount of money now to live and enjoy their lives."
+    },
+    {
+      "start": 493,
+      "text": "But if you can commit to saving a regular amount on a calendar basis, either biweekly, monthly, quarterly, whatever it is, if you can stick to that automatic saving pattern, you will forget that you're doing it eventually. And that is the best way to do it so that it's just gone."
+    },
+    {
+      "start": 512,
+      "text": "It's in a separate account. It grows, it compounds interest over time. The magic of compounding interest is a miracle that I think people don't really fully appreciate. So it doesn't matter how little you start saving, that amount will grow and grow and grow over time. So a big mistake that people make is they don't take the time initially to try to map out and do the math on how much money they think they need, what type of return they think they should reasonably expect over the life of their saving pattern, and how much"
+    },
+    {
+      "start": 545,
+      "text": "they need to put aside on a regular basis. So it's a little bit complicated, but I think it overwhelms a lot of people, and that's why there's a lot of professional advice. There are a lot of people that can help you do this. If you don't have a financial advisor or someone who can give you financial advice, do what most people do, which is invest in something like a target date fund, which is professionally managed."
+    },
+    {
+      "start": 568,
+      "text": "It adjusts its asset allocation over time. It takes a lot of stress and worry off of the individual savers plan. Most people are too busy to think about their investment portfolio on a regular date. They also don't know what they're doing. Smart people, friends who are doctors, accountants, lawyers, incredibly intelligent, they have no idea how to invest money."
+    },
+    {
+      "start": 590,
+      "text": "It doesn't make you unique. That is a common challenge in the industry. Hand it to professional investors who you trust and who can help you on that journey. One other problem that I think most people have is they are much more conservatively invested than they should be."
+    },
+    {
+      "start": 608,
+      "text": "I think it's a behavioral bias that people just don't want to see their account value go down. They invest in cash, they invest in money markets, they invest in very conservative municipal bond funds, things like that. They're forgoing so much return by being just under risk."
+    },
+    {
+      "start": 626,
+      "text": "I think people have to acknowledge that there are times in the markets where things go down. It is a regular occurrence. Don't worry. If you don't need the money in the short term, don't sell it. Just stay invested. Continue contributing."
+    },
+    {
+      "start": 642,
+      "text": "The average return for the S&P 500 is about 9% annualized. There are years when it goes down, but think about what 9% over time does to an account. For 20, 30 years, it's a very good number. That's just the S&P. There are other asset classes that outperform that, but you can get a very inexpensive, very broadly diversified portfolio that can generate 8%, 9%, 10% a year with a little bit of volatility, but not much."
+    },
+    {
+      "start": 670,
+      "text": "I think that's something that people don't fully understand is when the market goes down that they tend to sell, and then they tend to buy after the rebound, so they missed out on returns, and they're under risk. They have a lot of cash, money market portfolios. They might think of interest rates being high now and say, \"Hey, I can get 5% in a money market fund with no risk.\""
+    },
+    {
+      "start": 689,
+      "text": "And yeah, that's better than it was five years ago, but that's pretty normal, historically. 5% interest rates is pretty normal in the world of economics. Rates are higher, and that means that other asset classes are offering much more return as well. Don't be under risk."
+    },
+    {
+      "start": 705,
+      "text": "Don't be in cash. Don't try to time the market. Stay invested. Stay broadly diversified and be with someone that you trust. So I'd say those are the big key lessons I've learned over time is that most people just don't take enough risk. So they try to time the market and they try to build their own portfolios without really knowing precisely what they're investing in."
+    },
+    {
+      "start": 725,
+      "text": "So that's what we try to help them with that. Excellent and well said. Yeah, an equity risk premium. I don't want to date this episode too much for the future, but yeah, interest rates, I don't want to sit right now. Like 4 or 5%, that's pretty decent for historicals."
+    },
+    {
+      "start": 741,
+      "text": "It's very powerful what you said too and digesting it right now. It is relatively simple. If you were truly mapping out your retirement age, how much you want to have, your horizons, you can easily put those numbers. I want to retire about 65, 70."
+    },
+    {
+      "start": 758,
+      "text": "I want to have a simple one, 1 million in the bank, but not and live off social security. It sounds simple, but to a lot of people, time is, it weighs on you. A lot of people I see sometimes make mistakes, like you said, the doctors, lawyers, whomever."
+    },
+    {
+      "start": 777,
+      "text": "It's just the set and forget strategy. I agree to a certain extent too. It's simple, easy, target day fun, don't have to worry. But then how do you kind of stray people away when they come to you or void and say, \"All right, I want to invest here or do this here.\" How do you kind of keep their risk tolerance in line, so to say, based on their goals?"
+    },
+    {
+      "start": 796,
+      "text": "Yeah. So we try to tell people that, how much are you willing to see your account value go down? What's your pain threshold over a 12 month period? Is it a month or a quarter? Because everyone's different. And if you're a person where if you see that your account value is down 20% in a quarter and you're going to get scared, then you shouldn't invest in things that can do that."
+    },
+    {
+      "start": 820,
+      "text": "You should be more conservatively invested. Now, 20% in a quarter is a big number. But I think a lot of people get more concentrated in things that have recently performed very well. Obviously, AI stocks, technology stocks have done incredibly well all over the world in the last 12 months."
+    },
+    {
+      "start": 836,
+      "text": "And I think a lot of people kind of bought in late and they chase returns. So I think we try to say, look, what are you behaviorally willing to accept in terms of a drawdown because that will tell you how much risk you should be taking."
+    },
+    {
+      "start": 852,
+      "text": "And it will, you know, if you are unwilling to accept a certain amount of loss, then you need to forego a certain amount of potential gain. You have to be more conservatively invested. There are no free lunches in the world of investing. You can't get all the return and none of the underperformance."
+    },
+    {
+      "start": 868,
+      "text": "So we try to manage people's expectations and we say, okay, look, you know, if your account goes down by this amount, are you going to be worried and are you going to sell? If you're not, then okay, we can go up a little bit more on the risk threshold. So we manage lots of different portfolios for different types of risk tolerances."
+    },
+    {
+      "start": 886,
+      "text": "So one of our biggest clients is an advisor group in the Midwest where we have six different options in terms of risk tolerances. And it's the advisor's job to put their clients in the most appropriate risk tolerance, but they decide that based on questions."
+    },
+    {
+      "start": 903,
+      "text": "And these are basic questions that basically get at what are your liquidity needs over the next six, 12 months, two years, three years? How much money do you need to have to meet certain obligations?"
+    },
+    {
+      "start": 919,
+      "text": "And that dictates a lot of what they can invest in. How much risk are you willing to accept? What types of returns do you want to generate? Because what do you need this money for eventually? Is it to fund something in five years or is it for retirement in 30?"
+    },
+    {
+      "start": 935,
+      "text": "So time horizon is a big, big piece of it. What the needs are for the funds is another. I mean, if you don't need the money for 30 years, then you should be taking a lot of risk, a lot of equity risk, a lot of alternative risk. But if you need some amount of money in three years, three years is not that long."
+    },
+    {
+      "start": 952,
+      "text": "So we would be a little bit more conservatively invested for that horizon. But it also starts with like how knowledgeable are you about the markets and how knowledgeable are you about what you're investing in? Because if you don't really understand what you're investing in, at least at a high level, then you should not invest in it because you will be surprised at times by how it performs."
+    },
+    {
+      "start": 972,
+      "text": "And then you'll be confused and you'll be scared and you'll probably sell it at the wrong time. So know what you're investing in, try to do as much research. And if you don't have time, then let a professional do it. There's a reason why targeted funds have been the most popular form of retirement investing for decades now."
+    },
+    {
+      "start": 992,
+      "text": "It is not perfect for everybody, but it is perfect for the vast majority of people who save for retirement. So we try to build portfolios that are very broadly diversified, very low cost, and really efficiently managed from a tracking error and volatility standpoint."
+    },
+    {
+      "start": 1010,
+      "text": "So we're not swinging for the fences. We know who our clients are in these products. In most cases, it's the most important saving vehicle or pool of assets for the individual. It's their retirement plan at their company. So we don't play around with it."
+    },
+    {
+      "start": 1026,
+      "text": "We don't take big bets. We try to add incremental performance over various benchmarks and peer groups. And we've done that for a long time. So we are not the firm that will be gambling with your retirement assets. Some firms invest much more aggressively than we do."
+    },
+    {
+      "start": 1043,
+      "text": "We want a smoother ride because we have a long horizon for our clients. Excellent. Very well said. And I think that actually caveats us or moves us on to our second topic where when you hear alternatives in retirement, that could vary a bit."
+    },
+    {
+      "start": 1060,
+      "text": "And the more I think about it and some of the earlier points you mentioned where markets are dynamic, people are dynamic, the traditional 60/40 portfolio as, at least to my knowledge, kind of underperformed, I wouldn't necessarily consider a bond an alternative. But how do you determine that mix?"
+    },
+    {
+      "start": 1077,
+      "text": "Like you said, if you have a 30-year time horizon, you probably want to get accept perhaps a little bit more risk depending on your situation. At what point do you maybe invest in municipal or different type of corporate bonds? At what point do you go for partnerships, oil and gas?"
+    },
+    {
+      "start": 1094,
+      "text": "Do you want to think about all of these but you're more sophisticated? How should an individual kind of approach that? And you already mentioned risk tolerance but out of curiosity, let's take myself for just a generic example. How do I know when I want to go into municipal bonds?"
+    },
+    {
+      "start": 1110,
+      "text": "How do I know I want to go into private partnerships, oil and gas? Is there a formula for it? What do you think? Yeah, so there's no formula. I'd say it depends on your liquidity needs, I'd say. So when you say alternatives, I think about private investment vehicles, private asset classes, real estate, infrastructure, stuff like that, like truly diversifying to public market, public market stocks, public market bonds, treasury bonds, corporate bonds, et cetera."
+    },
+    {
+      "start": 1140,
+      "text": "So when you say alternatives, I think like private equity, venture capital, stuff that's illiquid. And the truly illiquid asset classes are more expensive. So you need to be conscious of fees, right? You are going to pay higher management fees with that stuff."
+    },
+    {
+      "start": 1156,
+      "text": "So that's just something that you have to accept, but they're illiquid. They're truly illiquid. So you should not expect to be able to get that allocation back when you want it. So the time horizon is really important. You need to commit to three, five, 10 years of not being able to get that money back."
+    },
+    {
+      "start": 1176,
+      "text": "Because if you can commit to it, if you don't need that money for that period of time, then a lot of alternative investments are very good long-term investments. But you won't be able to get the money back in the way that you want it. I think that surprises a lot of people, especially with the proliferation of retail vehicles of illiquid and private strategies."
+    },
+    {
+      "start": 1198,
+      "text": "So they're closed-end funds, integral funds, stuff that is in the news a lot now because of the stresses in private credit. The asset classes are really appealing. And there's a great case just to be made for a 20 or 30-year investment in a private asset structure."
+    },
+    {
+      "start": 1217,
+      "text": "But people are very confused when they're not able to get their money back. And it starts with education, right? Oftentimes you can only get a very small portion of your initial investment back every quarter. So I think educating yourself on what you're buying and what the liquidity profile is of what you're buying is hugely important because then you won't be surprised."
+    },
+    {
+      "start": 1238,
+      "text": "But many of these things earn 15%, 20% annualized. Do they do very well with not a lot of volatility? But you need to be willing and able to commit to the long term investment horizon and basically just forget that you own it because the assets are not going to be there for you when you do."
+    },
+    {
+      "start": 1258,
+      "text": "That's an excellent way to put it. And yeah, agree to your points. You might be able to via the use of alternatives, increase the precipitation. Yeah, these might truly be uncorrelated and sometimes the liquidity that then becomes your main concern because if you can't capitalize on your gains when you want or whatever you might be seeking, then it defeats a lot of the point."
+    },
+    {
+      "start": 1282,
+      "text": "Yeah. The other thing is that people tend, well, not everyone, but don't put too much of your portfolio into something that is a liquid. And so you might be tempted by the returns that they've historically generated, which in many cases is really, really attractive. But if you have half of your assets as an example and something that is a liquid and you think you can get it back quickly because it's in a publicly available vehicle, that's a problem."
+    },
+    {
+      "start": 1309,
+      "text": "That is a mistake. So we tend to think of a responsible portfolio for someone who's trying to save for retirement, having at most 20% of your portfolio in privates and probably less because public markets are very appealing."
+    },
+    {
+      "start": 1325,
+      "text": "Large cap stocks in the US, these are the best companies in the world. So they should be returning strongly and they are, and they should over the long term. These are dominant businesses. So you can reasonably expect very good returns from public market stocks and there are private assets, private asset classes that can do better, but they're illiquid."
+    },
+    {
+      "start": 1346,
+      "text": "So you should have to be a complement to the core portfolio, not the dominant allocation, not by any stretch. Well said, and switching gears for a bit for our final topic, more or less, when you're evaluating these managers for retirement portfolio or strategy, what do you look for in that particular manager to know there'll be a good steward of capital, especially for the retirees?"
+    },
+    {
+      "start": 1371,
+      "text": "Many things. It typically takes us, I'd say, eight or nine conversations that are multiple hours each over the course of multiple years. So we do a lot of work in between all those meetings on a manager, but you've got to learn a couple things about an investment team. So at the end of the day, it's a people business."
+    },
+    {
+      "start": 1388,
+      "text": "So there are a lot of quantitative investment firms and systematic firms out there, but it's still people building the investment processes, making investment decisions, training the machines and the computers on what to buy and sell. So you've really got to know who the people are. So it starts with, you know, what humble are they?"
+    },
+    {
+      "start": 1408,
+      "text": "Investing is a very, very challenging thing to do well. A lot of smart people, you know, obviously it's an industry that pays people very, very well. So it attracts a lot of smart people, brilliant people, but most of them are not very good investors. So vast majority of people that manage money are not very good at it."
+    },
+    {
+      "start": 1424,
+      "text": "And I think that might be news to your listeners, but it's a fact. There's a lot of mediocrity in the investment world. And that's why passive investing has been on such a good run for so long is that there are too many people managing money that don't add value."
+    },
+    {
+      "start": 1440,
+      "text": "So my job is to identify who the people are that add value. So there are some key characteristics of people that do. And one is that they're humble. They understand how challenging this business is and how competitive it is and how efficient so many markets are. So they don't get too positive when they're outperforming and they don't get too negative when they're underperforming."
+    },
+    {
+      "start": 1459,
+      "text": "They have sort of a quiet confidence and they have a lot of appreciation for their clients. So they understand how important it is what they're doing and they understand how important it is to demonstrate that they're adding value. So we spend a lot of time with managers on sort of who they are, what their backgrounds are, what drives them, how they're incentivized."
+    },
+    {
+      "start": 1479,
+      "text": "Are they paid on the assets they manage or are they paid when they add value over certain benchmarks? And we strongly prefer the latter, right? So we want their incentives to be aligned with the investors and at a minimum they're investing their own assets in the strategies that they're managing, but much more beyond that because that's pretty common now."
+    },
+    {
+      "start": 1500,
+      "text": "It's how is there they get paid more when they add value for their clients, not just when they raise more assets. So that's a really important thing. And then we spend a lot of time on the team, right? Who helps them do this? What are their backgrounds? Like where have they worked? Why are they particularly unique with what they do?"
+    },
+    {
+      "start": 1517,
+      "text": "So we spend a lot of time, not just with the key decision makers, but everyone on the team that helps generate investment ideas. How is their team structured? Again, how are they incentivized? What's the culture of the firm and the team? That takes a lot of time to really understand."
+    },
+    {
+      "start": 1533,
+      "text": "I mean, you can't understand that in one or two conversations. It takes years of meeting with people in their offices, really asking them a lot of questions about the firm dynamics, what keeps them at a certain firm. So it's very clear over time which firms have a culture that fosters like really independent thinking, rewards, strong investment performance, and sort of frees up the teams to generate ideas and not just focus on raising assets and having a healthy business."
+    },
+    {
+      "start": 1563,
+      "text": "So we spend a lot of time on the culture, you know, a lot. But then quantitatively, right, there are a lot of things we do with the portfolios. So we ask for all the holdings historically, and we have lots of tools to sort of analyze and dissect the decisions that they've made over time."
+    },
+    {
+      "start": 1580,
+      "text": "We ask them a lot of specific questions about individual investments. We usually focus on the ones that went wrong and what did they learn from them. So the best investment teams have a very disciplined process where they learn from their mistakes. Everyone makes mistakes, but the best teams really do learn from them, and they learn from them by spending a lot of time analyzing why they got something wrong."
+    },
+    {
+      "start": 1603,
+      "text": "It's still surprising how few teams do that, but we find that teams that really self-reflect and spend a lot of time on their mistakes, learn from them over time and make fewer of them going forward. So we do a lot of that, but there are many other aspects of doing manager research and identifying skill, but conversations with the investment teams over many years is sort of how we ultimately get to a decision of whether they should manage portions of our clients' portfolios."
+    },
+    {
+      "start": 1632,
+      "text": "And then a wholeheartedly agree. Several conversations over the course of many years to evaluate humility, the culture, our shared beliefs, behaviors, how well something will perform. And the last, you've already hit on it, but just to really hit the nail on the head, humility, culture, a good team over alpha performance, is there any case where, hey, this portfolio is just doing so well, I don't understand why."
+    },
+    {
+      "start": 1659,
+      "text": "I might even dislike the team or their thesis, but I'm just going to put it in or select this management with any thoughts on that or is it always just truly based on the persona team? Yeah, so don't do that. I'd say don't ever just buy something because it's done well. And sadly, I think a lot of people do, right?"
+    },
+    {
+      "start": 1675,
+      "text": "Especially like with mutual funds and ETFs, they'll look at the trailing performance and they'll typically buy it because something's done really, really well, not really knowing why or how it did well or how it's invested. And that's almost always a mistake. You can get lucky and they can keep outperforming, but that's why there are professionals who do this and that's why it takes me years to really understand how a team invests and get comfortable with them."
+    },
+    {
+      "start": 1698,
+      "text": "So no, when we have a manager that's really outperforming materially, we actually get worried because we start to think, well, are they too concentrated? What's driving this performance? Is it a few stocks? Have they really concentrated in an individual company?"
+    },
+    {
+      "start": 1714,
+      "text": "So we spend a lot of time on that. We tend to trim them when they've done that well and we recycle that capital into managers that haven't done as well. So I'd say we have a very contrarian approach on that because we've seen it time and time again that typically when a manager has performed well beyond expectations, they've either gotten something really right, which is unusual, or they bet way too heavily on something than they should be betting."
+    },
+    {
+      "start": 1739,
+      "text": "So we usually take that as a warning sign to reduce risk, not to add at risk. It's a reason why it's so hard for individuals to invest their own money in ETFs or mutual funds because they tend to not have access to the investment teams and they tend not to have time to sit down and analyze what's been driving the results."
+    },
+    {
+      "start": 1758,
+      "text": "So they assume that these are brilliant investors and whatever they've done historically is going to continue and that's almost always not the case. Yeah, we've said it a couple of times. I just think if you don't know what to do with your retirement assets, talk to someone. There are lots of good investment professionals out there."
+    },
+    {
+      "start": 1776,
+      "text": "There are lots of friends that might have better ideas. Don't just assume what you're doing is right because you've been doing it and you're comfortable doing it. It's a very important part of your life is saving for retirement. So make sure that you have a portfolio that's working for you, that's broadly diversified."
+    },
+    {
+      "start": 1793,
+      "text": "It's in the market and it's not under risk because if you're under risk, it's going to be really, really hard for you to save enough to retire the way that you want it. Excellent. Mr. Blair, if our audience wanted to learn more about you, your work, where should they go? Yeah, you can."
+    },
+    {
+      "start": 1809,
+      "text": "You can go to voyafonential.com. I'm on LinkedIn, Lanyon Blair. Connect with me anytime. I'm happy to chat with you guys and get you in touch with anyone here at VOYA to help you on your retirement journey. Thank you so much."
+    }
+  ]
+}

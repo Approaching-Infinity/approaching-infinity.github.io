@@ -20,7 +20,8 @@ function setupArchiveSearch(form: HTMLFormElement, input: HTMLInputElement, clea
   let timer: number | undefined;
 
   function loadIndex() {
-    index ??= fetch('/episodes/search-index.json')
+    // Revalidate on the first search after navigation, then reuse the index for each keystroke.
+    index ??= fetch('/episodes/search-index.json', { cache: 'no-cache' })
       .then(response => {
         if (!response.ok) throw new Error('Episode search index could not be loaded');
         return response.json() as Promise<EpisodeSearchEntry[]>;

@@ -1,0 +1,194 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/129243792/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436469421-44100-2-c2db2e44e6b9c.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome back to Approaching Infinity to show folks on all things finance, innovation, and technology. Today, I'm joined by Dr. Layne Gneiting, founder and CEO of Way of the Hero, where he designs adventures that help founders and executives step away from the noise and change how they think and lead. Layne spent about two decades in Arizona State University classrooms most recently on the organizational leadership faculty and holds a PhD in communication from ASU. He ran the dream management program at Fusionsoft and in 2009 he rode 4,300 miles"
+    },
+    {
+      "start": 33,
+      "text": "across America with his family. He has since cycled 38 countries and led treks in 18. What makes him particularly interesting is that he left a stable academic career to prove what he taught, that people change how they think when their routines are interrupted, which is exactly where most founders and leaders get stuck. Dr. Knight, welcome to the show."
+    },
+    {
+      "start": 54,
+      "text": "Thank you for that amazing intro. Not at all. Thank you for coming on. I think our audience is really going to enjoy this one because you work on the one thing no real spreadsheet really captures, and that's how leaders actually change and evolve. Today, we're leaving the classroom, so to say, for the open road, 4,300 miles teach you and the way of the hero method. But before we dive into all that, I'd like to hear your hero journey. Where'd you start? What was the path of legend year? Floor is yours. So, great question. You know, when we get"
+    },
+    {
+      "start": 89,
+      "text": "into a certain rhythm, we have a story in our minds that thinks, that says, \"Here's the way I need to live.\" And we get it all charted out. We have our goals set and get it mapped, and then something disrupts it. And the disruption for me was reading about some crazy guy that hopped on a bike and cycled clear across America. And I thought, \"I want to do that, but how do you when it looks impossible?\""
+    },
+    {
+      "start": 116,
+      "text": "That's incredible. I think even still then, before all that even began, I understand the impossibility of all that. But going back to, so to say, to the beginning too, from your early days and going forward, how did that shape it? What made you go to ASU? A little bit of the background too on all that. Sure. I thought I wanted to be a speech and debate coach and the deeper I got into it over at Arkansas State, I had a fabulous time, but I realized that's not exactly what I want to do. So I decided to be a professor, moved over to"
+    },
+    {
+      "start": 151,
+      "text": "Arizona and the thing that attracted me there was a fabulous mentor named Kristin Bervig-Valenta. She had an expertise in story, not just the way we perform stories on a stage, but how we live them in our lives. And I thought, \"Oh my gosh, I want to work with her.\""
+    },
+    {
+      "start": 172,
+      "text": "She said, \"Yeah, I like you. I want to work with you. Come on over.\" So we moved our family over and started at a fresh place. It was awesome. That's incredible too. I can tell how you come across like the great enthusiasm and storytelling ability. Incredible. So now I get want to focus on the journey because that's one of the more interesting parts. How does those 4,000, I guess it's above at this point, what do those miles teach you? A 2000 ride or 2009 ride with across"
+    },
+    {
+      "start": 205,
+      "text": "America, your family. What is cycling through a country's touch? What was the lessons learned throughout the journey, the ups and downs, just shape that journey. You realize you're opening a Pandora's box, right? Oh yeah, we're going for it here. I agree, you can go for days. You know, Justin, but I love the question and what I love about it is the curiosity. And I think that is the number one thing that I learned, that when you go in with a certain mindset that I know what I'm going to discover, then curiosity goes to the wind. But everything we do, if it's driven by"
+    },
+    {
+      "start": 243,
+      "text": "curiosity, then there's always possibilities. But when we go in with a fixed mindset that cares what's going to happen, and if it doesn't happen, then I'm pissed off, then all we're doing is setting ourselves up for pain. So that's the biggest thing. And the second thing kind of goes along with that, that everything we do is a process. And there are three phases to that process."
+    },
+    {
+      "start": 267,
+      "text": "There's the build up, the preparation, everything we got to do to make this thing happen. Then there's what happens. There's the journey, the adventure, the going after something big, and then the part that most people miss. And that is the reflection and integration into life beyond it. Like you think about workshops that you go to, speaking events, whatever it may be, you go in and what usually happens? Not a lot of prep. You go in, hey, you're entertained or learn something and you think that's great. But then what happens Monday morning? You forget it,"
+    },
+    {
+      "start": 303,
+      "text": "you go back in the grind, it's gone. Wow. And I think that happens more, well, much more often than not, admittedly too. I mean, just going back to some of those earlier points, opening up Pandora's box, revealing the layers a little bit more. Now, curiosity made a good point about that. When you know all the possibilities or you already think the journey, you have the path mapped out. So to say there's a little bit of, it's a little bit lackluster. You need that sense of whimsical. And I guess that carries over to business, a lot of areas. You have a general"
+    },
+    {
+      "start": 338,
+      "text": "inclination of what you want to do, and then you run with it for a while, build it, and then just keep going with it. You don't want to have that path that will draw on our front. Maybe you do. Maybe there are right and wrong answers there. But let's say when you're discovering these new possibilities, journeys, adventures, stop and know when to take things in, how when you're learning lessons, when you're experiencing something new, how do you understand and feel that, so to say, on your own journey? If you don't mind touching on that."
+    },
+    {
+      "start": 366,
+      "text": "So great. I love that, Justin. For me, it's about being sensitive. And so that's why creating the conditions or creating rhythms is so essential to what we do. It doesn't matter what you're in. It can be science, innovation, technology, business. It doesn't matter across the board."
+    },
+    {
+      "start": 388,
+      "text": "Ultimately, what happens is, Justin, right now, the person who shows up is you, your curiosity, your experience, your questions. And so the biggest thing to work on isn't your skills and your talents. It's you, who you are at the core. Because who you are at the core is going to naturally express itself in everything you do. So in answer to your question, what that 4,300 miles taught me is that it doesn't matter what title I have, doesn't matter what role I have, doesn't"
+    },
+    {
+      "start": 426,
+      "text": "matter my name, my credentials, none of that matters. The only thing that matters when I'm meeting somebody is they're wondering who is this guy? Can I trust him? How is he showing up right now? Incredibly. Yeah, I think, yeah, just not to focus on or stray the discussion. One of my mottos is, you know, or mottos or ethos or whatever you want to call it is they show up, be present, have passion, remain consistent, right? And it's going back to your point, it's a little bit, maybe even for myself, speak, it's easier said than done, right? Sometimes where it's like, hey, you got to take that journey, explore the possibilities, have that,"
+    },
+    {
+      "start": 460,
+      "text": "you know, I don't want to maybe call an ego death, so to say, where it's like, this is the realization, this is who I am as addict in my present state, this is where I want to go, or maybe I want to change some things, or maybe I want to just reflect and kind of doing that, and being honest with yourself as a little bit, I mean, at times it's hard in this continuous process, you continue to have to show up, be present, have passion to keep doing what you're doing, and then remain consistent is my argument, the toughest part, say, I mean, just carrying that over, you know, you live this, you breathe this, how do you coach others into doing this? I know you"
+    },
+    {
+      "start": 492,
+      "text": "do treks with other founders, operators, can you talk those a little bit, how you guide them through some of the processes? Absolutely. And that goes into what you said earlier, which I loved, Justin, about creating the conditions. So what I do is I take people through all three of those phases. It's centered around some epic adventure by bicycle someplace in some hidden corner of the world. And so to do that, we take four months where we're preparing not only our body, but the body is just the vehicle for training the mind,"
+    },
+    {
+      "start": 529,
+      "text": "for training attention, for thinking about what is possible for me. Um, I'll give you an example. I just rode with a woman this morning. She joined me last month on a trek in Spain. She's 63 years old. She's a self-proclaimed couch potato. And now she's an athlete because before eight o'clock this morning, she rode 40 miles. Now in a previous version of her, that was impossible. She wouldn't do that. She's too busy. She's got too much going on."
+    },
+    {
+      "start": 562,
+      "text": "She carved the time. And that's what I love, Justin, is, you know, I get, I get dentists, I get executives, I get people who are busy, busy, busy. And somehow they've got to figure out how to get the training miles in. And the ripple effects are that makes them tighten up their time. It makes them slice out the things that no longer serve. It makes them live a different story rather than the one they think they've got to live into. Excellent. Yeah, that's an incredible point you brought up. These people who are showing you on these tricks, on these journeys,"
+    },
+    {
+      "start": 599,
+      "text": "they're busy people. And as you mentioned, the women you wrote with earlier, former couch potato, other executives, how do you convince someone? I don't know if they find you or you find them, or it's like, yeah, the greatest breakthrough in your opinion, correct me if I'm wrong, would be kind of learning to think differently and to change the rhythms or rhymes that they follow for decades and just come out, refocus their time. How do you approach that problem? People find you, do you approach them? Yeah, both. There's a lot of referral, there's podcasts"
+    },
+    {
+      "start": 631,
+      "text": "where people find me, speaking events. I'm speaking at a TEDx event next week. There's different ways that we connect and then we just have a conversation and I ask them, hey, what's going on in your life right now? Great. Is that getting you where you want to go or do you feel like there are roadblocks holding you back? Okay. And then from there, like you do, I simply listen to people because people are incredible. And if you listen to what they say, our words reveal"
+    },
+    {
+      "start": 665,
+      "text": "what's really going on under the surface. And so I just listened and respond to that. I love how one person said it. He said, you know what? I'm just simply a curator of experiences. I'm here to pair people with the right experience. And I'm not trying to convince or persuade or cajole anybody into doing something. I just simply present an opportunity and say based on what you're saying, this either may be or may not be a fit. Do you want to explore it? Very interesting. And then"
+    },
+    {
+      "start": 699,
+      "text": "just to, once again, correct me if I'm wrong here, and then to frame it out for the audience, via Way of the Hero, your program, your initiative. Or as an individual, you come on it, whether you're a visiting executive, you have too much time, you're trying to seek change."
+    },
+    {
+      "start": 715,
+      "text": "And long story short, as you kind of alluded to earlier, you're not really sure how to do it. You want this ego to be able to be more honest with yourself, understand it. There's a various variety of ways to do it. Way of the Hero really focuses on cycling, riding, you know, getting that, I don't want to say maybe independent, but just away from your traditional rhythms and rhymes, right? Self-discovery. And then kind of doing that consistently over time."
+    },
+    {
+      "start": 739,
+      "text": "Can you maybe share, you know, let's say if you had like a, hey, this is my case study, this is my best student, so to say. Where were they before? How long did it take them? What did they realize? What were their office now so they could be anonymous? And then what was their end result, so to say? Absolutely. So I'll give you, one of my greatest case studies was the, ironically, the very first client I ever had. He was an executive at a big tech company here in the Phoenix area and I invited him to go and he thought, you know, I've always wanted adventures"
+    },
+    {
+      "start": 778,
+      "text": "and I've strived for that. Sure, yeah, I'll come along. What was fascinating is that he thought he would just experience a nice bike ride going through Scandinavia and then he had an incredible experience right at the end. He'd always thought of himself as an athlete, you know, and the athletic mentality stayed with him. Everything was a fight. Everything you had to conquer, you had to beat it. Well, our second to the last day in Norway, he was trounced. We rode this epic"
+    },
+    {
+      "start": 814,
+      "text": "trolls road right up to the top. We celebrated. And then I said, Hey, we still got to go another 30 miles. So man, I don't know. I thought we'd just be done. Oh, no, no. We still got some, some road ahead of us. So we went along and at the end of the day, I told him, man, look, our legs are jelly. If you want, we can just end it today because tomorrow is the same amount of climbing in half the miles. And I didn't realize Justin, but he told me later, and I was just"
+    },
+    {
+      "start": 848,
+      "text": "pissed off because all day I saw the rain and the climb and the mountains. And I thought, I can't do it this way anymore. I've got to somehow partner with the mountain, partner with the wind. He said, if you're willing to do that and go go my pace, we'll, we'll do the last day. So we did."
+    },
+    {
+      "start": 869,
+      "text": "When we got to the top, he threw his bike to the side, fell on my shoulders and wept. And he said, after that, he said, I realized that the triumph is in the climb. It's not in getting to the top of the climb, it's through the climb because he's, instead of making all these forces, his enemies, he made them his allies. And that's carried with him for the rest of his career."
+    },
+    {
+      "start": 896,
+      "text": "Oh, yeah, it's an incredible story, actually. Ups and downs, I can't even imagine, too. When you're... I don't know how many of our audience members have actually taken a long... I mean, me personally, I think the most I've done is a couple miles. But to do 30 plus miles on an incline, then the next day come back to have a realization or two is quite astounding. And that's quite the achievement there. From listening to your story just now, I kind of want to touch on more or less the principles behind your coaching. How do you design these adventures"
+    },
+    {
+      "start": 931,
+      "text": "or treks that interrupt these familiar patterns and change the way people think, like you said, how people lead? Do you customize the trek, the plan, the journey, the individual? Can you touch on that? How does that work? And how do you ensure they learn or follow the path they were intended to do? Yeah, it begins with orientation. What are they oriented toward? What do they want out of the experience? And that's going to change. Everybody is going to come in with something different. I go, great, what we're going to do is we're going to use that as our North Star for you."
+    },
+    {
+      "start": 968,
+      "text": "So everything we do, you bring it back to that. Then second is disruption. We are disrupting their rhythms, disrupting their time rhythms, their physical rhythms, their eating rhythms, their communication rhythms. And we say, \"Great, from this disruption now, what is the revelation?"
+    },
+    {
+      "start": 991,
+      "text": "What did you gain? What insight did you gain through this experience?\" Like for example, one of them is they've got a training tier that they've got to meet before they go. They've got five of them. One of them is, \"I want you to ride 25 miles, not according to the clock.\" You've got to stop at least 10 times to take photographs of things that arrest you or journal insights that flow into your mind. It's not about busting it out, it's about being in flow."
+    },
+    {
+      "start": 1025,
+      "text": "And that disruption of rhythm has been the toughest for my guys who are at the top of their game because they're used to drive, drive, drive, go, go, go, and push everything else out because I'm in the zone, man. And that pulls them out of that to realize there are things outside that would come into their lives if they didn't have tunnel vision. So it's the toughest and it's the most revelatory. So after that, that's the third state. The fourth is now reorientation,"
+    },
+    {
+      "start": 1064,
+      "text": "new rhythm. Exactly. And I actually touched on that reorientation and new rhythm, so to say. You know, after your best clients or former clients, more or less return back to their, not to say every day or normal lives, how do they carry the lessons over they learned? Or I'm guessing it's different for every person, for every experience. Maybe it's just a psychological shift that they now they're a changed person. Once they return, do they have a relapse, so to say, back to their old ways? Is there a variety there? Or how do you ensure? Yeah, go ahead."
+    },
+    {
+      "start": 1097,
+      "text": "Yeah, no, and that right there, that is the golden question. Because we have all had experiences where we've come back and pretty soon we're back in the rut. Well, there's two reasons for that. One, we have a story about who we are supposed to be around the people we left. And two, we think they have a story about who we're supposed to be around them. So we disrupt that in a very intentional way. When they come back, I guide them through the story they used to tell."
+    },
+    {
+      "start": 1131,
+      "text": "What is the story now? What is the one key disruption that's shifted something for them? Then we have an online forum where all their friends, family, and coworkers come. And they tell their story and say, \"Here's who I was. Here's what happened. Here's who I am going forward. I'm inviting you to please support me in that because they're exciting things ahead and I'm going to need you with me.\" So it's a way of enrolling them in the ongoing evolution of growth instead of being the unwitting gravitational pull that pulls them back."
+    },
+    {
+      "start": 1168,
+      "text": "I think you already touched it there too, and thank you for explaining it. I've seen a lot of your articles and whatnot. I know you've touched on it in the past, but why, in your opinion and from your experiences, do you think that return back to normal life to carry over those behaviors is the hardest part for individuals on average?"
+    },
+    {
+      "start": 1185,
+      "text": "Yeah. Do you mind if I flip it back? Why do you think that, Justin? In my head, all right, when you have a profound emotional, psychological business, whatever you want to call it, change. And you've been doing this for years, to explain. Even, you know, just from my own experience, I've just done it this way, maybe I don't even realize it."
+    },
+    {
+      "start": 1204,
+      "text": "Yeah. Then I figure out, hey, I'm wrong or this needs improving or whatnot. Yeah. There's something could be changed, the process, a process would be made more efficient. You know, there's another problem to solve. There's another question I've now answered. And I need to bring that back. This is the first time I'm doing this. I don't necessarily know if I, you know, if the question I answered, so to say the problem I solved is actually what I'm going to continue on doing."
+    },
+    {
+      "start": 1225,
+      "text": "Am I doing it the right way? Because this is the first time I'm my new version of me, so to say, uh-huh. Does that make sense? It's just, you know, take it one step at a time. Maybe you're stepping in the wrong direction when you come back. You're just not stepping far enough, right? Yeah, that's my answer to it. So what I love about what I just heard and what you said, Justin, is the difference between the old rhythm and the new rhythm. Or you could say, I've heard it said, a finite game versus an infinite game. A finite game is one that is focused on, \"Hey,"
+    },
+    {
+      "start": 1259,
+      "text": "I got to do this. I got to get this done.\" Whereas what I heard in you is, \"Hey, I'm not sure I'm doing it right because this is new, but I'm going forward.\" And that is curiosity. It's playfulness. It's saying, \"Hey, there are possibilities. Let's see what happens if I do this.\""
+    },
+    {
+      "start": 1279,
+      "text": "And I know you didn't use those words, but that's what I heard underneath what you said, and I loved it. Thank you. I had to think deeply about it, but inherently, what possibilities are like now are out there. Life is infinite in that aspect. You don't know until unless you try."
+    },
+    {
+      "start": 1298,
+      "text": "Mr. Nighting, as we wrap up more or less, do you have any final words of wisdom, so to say lessons learned or advice from the audience, regardless of topic that you want to share? Yeah, absolutely. It doesn't matter whether it's in business, communication, interpersonal relationships, or any other part of your life. When we move toward the horizon, the horizon recedes into the distance. There's always more. And so if we can go with curiosity and what I"
+    },
+    {
+      "start": 1330,
+      "text": "think of as an adventure mindset rather than a conquer mindset, then the horizon continues to open and we don't just discover new things about our business, clients, and people around us, but about ourselves. And ultimately, we discovered that we are infinite. And so why not just go after all that we could do instead of staying stuck in one spot. Incredible. Well said. If our"
+    },
+    {
+      "start": 1362,
+      "text": "audience wanted to learn more about you, your work, or Way of the Hero, where should they go and what should they do? Hey, thanks for asking. My website is wayofthehero.com. By all means, please hop on. You can also reach me at guide@wayofthehero.com. I welcome conversations with anyone because I'm passionate about helping people discover things that they couldn't see before."
+    },
+    {
+      "start": 1393,
+      "text": "It doesn't matter what area of life. And so I welcome the opportunity to meet anybody. Mr. Knighting, thank you for taking us on the road with you. I appreciate it. To all our audience members listening, thank you for taking this time with us. If this one was useful, share it with the one person or persons who need to hear it. You know, we never quite get there, but we keep getting closer. Until next time, keep Approaching Infinity. Thank you. Justin, you're fun."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 name: Sync episodes from RSS
 
 # Pulls any newly published episodes out of the podcast feed and commits them
-# to src/content/episodes/. Later runs fill missing verified provider links
+# with their transcripts, guest portraits and listening cues. Later runs retry missing assets
 # while preserving existing editorial copy and embed IDs. With no changes, this is a no-op.
 #
 # Run it by hand any time from the Actions tab -> "Sync episodes from RSS" ->
@@ -25,7 +25,9 @@ concurrency:
 
 jobs:
   sync:
+    if: github.event.repository.private == false
     runs-on: ubuntu-latest
+    timeout-minutes: 150
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -40,9 +42,11 @@ jobs:
         run: npm ci
 
       - name: Sync episodes from the feed
+        id: sync
         run: node scripts/sync-episodes.mjs ${{ github.ref != 'refs/heads/main' && '--dry-run' || '' }}
 
       - name: Report episodes needing editorial review
+        id: editorial
         run: node scripts/check-episode-metadata.mjs
 
       - name: Verify the published episode cards and player links
@@ -50,18 +54,19 @@ jobs:
           npm run build
           node scripts/check-episode-ui.mjs dist
 
-      - name: Commit new episodes
+      - name: Commit new episodes and missing assets
+        if: github.ref == 'refs/heads/main'
         id: commit
         run: |
-          if [ -z "$(git status --porcelain src/content/episodes)" ]; then
+          git add -- src/content/episodes src/content/episode-transcripts src/assets/guests docs/guest-portrait-sources.json
+          if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No episode or platform changes."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/content/episodes
-          git commit -m "content: sync podcast episodes and platform links"
+          git commit -m "content: sync episodes, transcripts, portraits and platform links"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
@@ -72,3 +77,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run deploy.yml --ref main
+
+      # Keep valid updates live while making gaps visible and retrying next run.
+      - name: Flag incomplete episode assets for review
+        if: steps.sync.outputs.pending == 'true' || steps.editorial.outputs.pending == 'true'
+        run: |
+          echo "::error::An episode needs review. See the summary for missing assets. The next sync will retry."
+          exit 1

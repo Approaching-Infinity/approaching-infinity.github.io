@@ -1,0 +1,242 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/75849424/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F75849424%2Fb54cfbb67a6266df6192958edfcab0db.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now, here's your host, Justin Roopnarine."
+    },
+    {
+      "start": 22,
+      "text": "Welcome back to Approaching Infinity, the podcast refocus on all things finance, innovation, and technology. Today, I'm pleased to introduce Mr. Ryan Mackman onto the show. He's the director of planning and market research at the Medical College of Wisconsin, as well as a business development lead at the VBC exhibit hall. He's also on the advisory board for the digital marketing program at the University of South Florida. And finally, Ryan graduated with a master's of health administration and a MBA from Florida-Alent"
+    },
+    {
+      "start": 54,
+      "text": "University. Ryan, anything I missed? No, I think that's pretty much it. Thank you, Justin, for having me on. I appreciate it. Thank you. So a quick background on my end. So myself and Ryan, we actually graduated from the same school, Florida Atlantic University, albeit in different programs. And I always like to have fellow alumni on and kind of look of what else is our alumni network doing? I looked into Ryan's work and he's doing some incredible stuff and I hope to focus and touch on some of that during the show. But that's enough"
+    },
+    {
+      "start": 87,
+      "text": "for me. Ryan, why don't we go into the hero's journey? How did you start off? How did you find your passion for healthcare, transforming it, and let's just go from there? Well, my story is a little bit unorthodox to say the least. Everybody's journey, I think, is their own, but my path to success has certainly had its ups, downs, turn backwards, go back around. That's a good thing, because I think you learn a lot when you have to have a lot of different industries under your belt,"
+    },
+    {
+      "start": 122,
+      "text": "a lot of different challenges in front of you. I ended up merging my love for healthcare and my love for data together, and that's what got me to where I'm at now. But my true career really started, my data, the data piece started way back in 2006 when, so I was at Florida Atlantic University, but I was also working for the Florida Panthers. Your current 2023 Eastern Conference Champion,"
+    },
+    {
+      "start": 155,
+      "text": "Florida Panthers, they were not quite as good back when I was there. But I was with, at the time, the head coach was Jacques Martin and the assistant GM was Randy Sexton. And I had the opportunity to actually work in their front office using a program that they called RinkNet, which was sort of my first foray into data analytics. So we would have to be calculating ice time and trying to figure out which players should be or should not be in the lineup, which players were available to us as far as trying to acquire, say, a fourth line guy that was not being"
+    },
+    {
+      "start": 191,
+      "text": "used by other teams that was being healthy scratch and maybe we could bring them to the Panthers and they could contribute. Anyway, needless to say, when you're in the sports industry, if you don't win very often, which the Panthers didn't, then you're going to be out of a job fairly quickly."
+    },
+    {
+      "start": 208,
+      "text": "So new ownership came in, they gutted everybody. I actually went on to work for the Atlanta Thrashers for a little while and then decided, I don't want this chaos that happens, it's up and down that happens when you work in the sports industry. So inevitably, I took my MBA, I eventually got into some recruiting and then found my way into healthcare ultimately because that's really where a lot of my family has all been involved in. My father was a radiologist,"
+    },
+    {
+      "start": 243,
+      "text": "he was the president of the North Broward Radiology Group, which was down there in Broward Health, so he was connected to Broward General. It's not called Broward General anymore, it's Broward Health Medical Center, but at the time it was Broward General and it's all in that Broward Health umbrella. My brother is now a pediatric cardiologist in Orlando. I have an uncle who's in the dental space. Heck, my mom was an X-ray tech before she got pregnant with me. We've all been in the healthcare space one way or another. I took my love already for healthcare and connection"
+    },
+    {
+      "start": 280,
+      "text": "to the healthcare industry, combined it with the data analytics that I got working in the sports industry, and ended up, after getting my MHA at FAU, joined Premier Family Health and Wellness in Wellington, which is just outside of West Palm Beach. That is a level three patient center medical home. And what's really cool about Premier Family Health, so we have, I say we, I'm not there anymore, but we had primary care, we had urgent care, we had a wellness center, we had a dental office, some limited imaging, there was chest x-rays and whatnot, we had a"
+    },
+    {
+      "start": 318,
+      "text": "phlebotomy lab, we ended up going ahead and building a cafe. So there's now, it now exists on their campus, Premier Cafe and Roasters. So we built that, I had no experience in the food and beverage industry, I was just on their admin team trying to work my way up within Premier Family Health. And, you know, we basically project managed that along with the medical director, Dr. Vincent Apachella. And so we built that up. And it was kind of funny because after we created"
+    },
+    {
+      "start": 351,
+      "text": "the cafe, what ended up happening, we acquired, you know, a little bit of a clientele early on because people wanted to see what was going on. Why was there a cafe connected to a medical center? We had contracted with Panther Coffee based out of Miami. So if anybody's a big specialty coffee fan, they'll know the name Panther Coffee. It is really, really good. They have their main HQs down there in Wynwood, but they've opened up a couple of other locations around the Miami area."
+    },
+    {
+      "start": 386,
+      "text": "So we started serving Panther Coffee. People were coming in for that. They would learn about the medical center that way. They would learn about the dental office that way. So we were getting patients as a result of it. But it was also, it was meant to, at the end of the day, provide kind of an oasis because when you've got a patient center medical home that is meant to be community focused that is meant to be there for the Wellington area and people are going to spend a whole day there, right? You can get all your services done all in one day on the campus. Well,"
+    },
+    {
+      "start": 420,
+      "text": "you need a place to stop and eat. So if you're going to go get your dental work done and then go down, get some lunch, come back and get your annual wellness visit done, get your physical done, get your whatever it is, or go spend some time. You can be the dental office and your wife or your kids can be in primary care doing something else. And that was the idea because people don't want to take days and days off of work to go get. That makes perfect sense."
+    },
+    {
+      "start": 448,
+      "text": "You want to get especially with the senior community that's down there. And they have a lot of things that they have to take care of from a health standpoint. It also created a little bit of transparency and connectivity between the different providers. So that was easier for them. So there's a lot of reasons from a population health standpoint that makes a patient center medical home work. Just kind of a funny side story. We ended up acquiring a famous,"
+    },
+    {
+      "start": 480,
+      "text": "I guess you could, I mean, yeah, a famous Palm Beach County resident, Vanilla Ice, started coming in for the company and got to know all the providers and people would come in looking for Vanilla Ice to see if he would be there, which he was every once in a while. And for those who don't know, he's not doing his music as much anymore. He's a general contractor building houses in the area. So he would come in for his morning coffee just because he liked Panther Coffee and everything about it, which is kind of fun. Anyway, I was at Premier Family"
+    },
+    {
+      "start": 512,
+      "text": "Health for about four years. And it was a great experience. We were the number one performing medical practice at the number one performing accountable care organization in the US and that is Palm Beach ACO. So Palm Beach ACO. Thank you. Yeah, so Palm Beach ACO. And for those who don't know about accountable care organizations and value-based care, the ACOs, there's about 500"
+    },
+    {
+      "start": 544,
+      "text": "ACOs around the country and what they do is they have a series of mostly primary care offices underneath them and what they're going to be doing is trying to practice population health instead of creating transactional medicine where you may call in and say, \"Hey, I need to schedule an appointment because my arm hurts and I can be there on XYZ day,\" and then that's it. You never hear from them again. This is more of a continuity of care where you can then come in and we will follow you through every stage, especially if you're a senior, if you're a Medicare patient."
+    },
+    {
+      "start": 581,
+      "text": "It's a really important Medicare ACOs. It's a big deal. They're trying to achieve the Medicare ACOs, achieve shared savings by they're all engaged in capitative payments. So CMS, the idea is that if you have a certain number of beneficiaries, those beneficiaries should cost a certain amount. That's your benchmark. And if you can bring the patients in and you can give them access to care, quality of care, if you can achieve the triple aim, and you can do all of"
+    },
+    {
+      "start": 613,
+      "text": "that coming in under that benchmark, then basically the difference between the two is going to be your shared savings. And then CMS gets a portion of it and you get a portion of it. So that way, it stops duplicative procedures. We know a lot of our senior community likes to, they dock shop, right? They're going to go to this guy and then get the same procedure done by the next guy to the next guy because their friend down the street maybe told them, \"Oh, try this doctor.\" Or, \"I didn't like the bedside manner of this doctor.\" And that costs a lot of money. So basically,"
+    },
+    {
+      "start": 648,
+      "text": "CMS is losing or was losing money. Well, they're still losing money at this point, but Value-Based Care is their big experiment designed to try to curve all of that. And right now, CMS is hoping that 100% of Medicare beneficiaries will be in an ACO in the next seven years. That was their last mandate that came down. You think it's achievable, in your opinion?"
+    },
+    {
+      "start": 676,
+      "text": "It could be achievable. It's ambitious. Part of the problem is, number one, value-based care is something that, you know, I'm speaking to you about it on the most basic level, because every time that I run into people, they don't know about value-based care. They don't know value-based, people that go through FAU's MHA program, they don't even know value-based care is an option for them to get into. But the patients themselves don't even know if they're in an ACO or not."
+    },
+    {
+      "start": 706,
+      "text": "Typically, they're going through so many different papers, they're signing so many different things when they're in the office. They don't know what letters they're getting or what they're signing away. They're certainly discerning from a sense of they don't want to share their data, but they don't always know what programs they are. And if it takes me this long to explain what value-based care is to you, it's hard to sell it to a patient. So a lot of them don't even know if their practice is involved in an ACO. But rest assured, if you're a Medicare beneficiary,"
+    },
+    {
+      "start": 740,
+      "text": "CMS wants you involved in that in the next seven years, which I think is, I personally think is a good thing. It seems like an important goal to reach. Oh, absolutely. Well, so here's the thing, right? We, especially in Florida, you have such a large senior population. And CMS states that 70% of their beneficiary population has two or more comorbidities. So really, that's a lot."
+    },
+    {
+      "start": 771,
+      "text": "A lot of those comorbidities are often one of them being diabetes. And so having a staff available to the patients and watching them through their whole continuity of care is critical, especially from a cost standpoint, because how many patients do you think they don't have a relationship with their provider and they go start using the ER as their primary care provider?"
+    },
+    {
+      "start": 800,
+      "text": "Well, guess what? If you go to the ER and send your primary care for primary care services, costs five times the amount that it would normally cost for you just to go to your PCP. So part of the job of these ACOs, part of the job of the practices that are connected to these ACOs is educating patients on the best way to use our healthcare system."
+    },
+    {
+      "start": 824,
+      "text": "Nice. Right. So if you go to the ER, we already know from a transparency standpoint, you might get a surprise bill because you might be at a, your doctor that you see might not be on your insurance, but the facility is, you get these hidden fees and then you get dinged for that. I mean, it just, there's so many issues right now with, with healthcare. And I'm not saying that value-based care is the silver bullet because I don't think there is a silver bullet. I think there's so many layers to our healthcare system that are not in the best position right now. It might take,"
+    },
+    {
+      "start": 862,
+      "text": "it might take some time. It might take you and my whole generation to, to continue to work on this over the next 30 plus years, 40 plus years of our career to iron these out. But I think value-based care is certainly a step in the right direction. No, that's understandable. That makes sense. Personally, myself, I didn't know about any of this. And now after this, I'm definitely going to research this more because it seems like such, I don't want to say simple, but it seems, there's definitely layers to understand it, but it's definitely a concept that should be pushed out and pushed to patients because it helps them understand the treatment they're going for,"
+    },
+    {
+      "start": 897,
+      "text": "the cost they might incur and it just, you get a more well-informed patient, it seems like. Yes, and I think to your point, more well-informed patients, just like any kind of well-informed consumer, I don't want to say a patient is a consumer, but I mean, they are, right? They're a consumer of the healthcare system, you're always going to be better off that way. I see. Okay, no, thank you for touching on that point. I also want to, our listeners, some of them are also in the healthcare field themselves. They are curious"
+    },
+    {
+      "start": 932,
+      "text": "about exactly what does it mean to be the director of planning and market research at the medical college of Wisconsin. You can kind of explain maybe what does a typical day look like, you know, what are you, current events or current research or just whatever you're working on right now, what interests you? Yeah, so it's, I'd like to say it's complicated, right? That's what we say about people used to say on their Facebook relationship, it's complicated. But kind of my path to getting to MCW here in Milwaukee, Wisconsin, well, it's certainly colder up here,"
+    },
+    {
+      "start": 968,
+      "text": "it's wonderful up here right now in Milwaukee. To get to this point, I kind of had to go through a couple of other hoops, right? After I was with Premier Family Health, I had to get in with, I joined a group called Salient Healthcare, and we did data analytics specifically for ACOs."
+    },
+    {
+      "start": 985,
+      "text": "So we really then dove into the nuts and bolts of value-based care to understand the spend, the risk, the quality, the attribution, and patient utilization. You've got to really know those KPIs, and you have to learn how to develop, essentially, operational goals for medical practices and for ACOs based on that data. So remember, I said in the beginning that I started out working on data with Florida Panthers, then I had to use that data or the knowledge of data to kind of figure"
+    },
+    {
+      "start": 1018,
+      "text": "out what was going on at Premier. And then we were solely data. We actually created a data solution with Salient that we brought to other ACOs around the country. So pre-COVID, I was flying around dealing with those ACOs and participating in various speaking engagements at NACOS, the National Association of ACOs, and the Florida Association of ACOs. We would run various educational events through ACO exhibit hall, which is how I met them. And one of the reasons that I'm helping them out now as well. And then after that, I joined a group of actuaries."
+    },
+    {
+      "start": 1056,
+      "text": "I am not an actuary. They are called Validate Health based in Chicago. And then that led me to MCW. And what we do at MCW, I'm part of the strategy team. And so what we're doing is trying to help the medical school. It is the largest private medical school in the state of Wisconsin."
+    },
+    {
+      "start": 1075,
+      "text": "And we're trying to work on various plans to create the healthcare education system for the future. And for me, value based care has to be a part of that. Understanding that technology has to be a part of that. Population health has to be a part of that."
+    },
+    {
+      "start": 1096,
+      "text": "One of the biggest challenges that I ran into in value based care is that I would have to educate and reeducate people all the time. And you're constantly doing the, you know, the one on one version of value based care because the doctors that have been in the industry for a long time, they're used to practicing a certain way, it is not easy for them to turn around and say let me change the way that I practice care, you know, 10, 15, 20 years into my career already."
+    },
+    {
+      "start": 1130,
+      "text": "And so now I realized if I can get involved with a school like MCW and we can teach the important things that are going to be coming down the pipeline to the providers of tomorrow, we have a better shot at actually making changes to our healthcare system in the long run."
+    },
+    {
+      "start": 1148,
+      "text": "Because that's the healthcare system that I'm going to use when I'm a senior. That's the healthcare system that my son who's one years old is going to use when he's in college, you know. And so for me, that's kind of the important piece is thinking about the future being as much, I wouldn't call myself a futurist, but working towards that goal of repairing the way we use our healthcare system and the types of doctors that we're putting out there and the knowledge that they have in population health. No, I think that's a great summary. I mean, I understood it there where it's"
+    },
+    {
+      "start": 1185,
+      "text": "basically trying to make the doctors of tomorrow by educating them on the material that might be valid for the patients themselves. No, that's great. It makes sense to me. I also want to touch on where do you think, what is the current status of it right now? So like, hey, are there already doctors in the field? I'm sure there are that are practicing these ADOs, but how much, I guess, is there a timeline? Like say, I know you said seven years before, but honestly,"
+    },
+    {
+      "start": 1217,
+      "text": "from what you're seeing, I don't know how many doctors or physicians go through the MCW, but what do you think is the timeline for just like, hey, at this point in the future, maybe it's seven years, maybe it's 10 years, everyone's educated on these benefits. Everyone's kind of on the same page and could you speak to that a bit? I hope it's seven years. I think that would be great. If I'm being honest, I think the healthcare, we've seen already,"
+    },
+    {
+      "start": 1249,
+      "text": "healthcare is slow to change. It's always been slow to change. I mean, how many doctors' offices are still not on EMRs? I don't think people realize this, but there are still doctors' offices that are not on electronic medical records. Yet here we are, we have companies out there trying to develop EMR 2.0 and they're trying to use various interoperability like fire, FHIR, API to be able to connect and provide interoperability between these EMRs and be more transparent"
+    },
+    {
+      "start": 1286,
+      "text": "in the data that they're sharing, but yet there are still medical practices, especially rural medical practices that aren't even on EMR. So to answer your question, we probably have to solve some of the outstanding issues that are still going on from bringing healthcare practices out there up to today before we're even going to get them all into value-based care. So it's going to be something where it's a slow turn. It's always been a slow turn. If I had to give an honest timeline, it's not going to be seven years. You may get all the"
+    },
+    {
+      "start": 1320,
+      "text": "beneficiaries into an ACO in seven years, but I think it's going to be 20 years before everybody starts to really understand at a broad level what value-based care is. I mean, if you're listening to this podcast now and you say, hey, you know, value-based care sounds interesting to me. It's something that I might want to get into."
+    },
+    {
+      "start": 1343,
+      "text": "I would encourage you to look up NACOS, N-A-A-C-O-S. I would encourage you to look up FLACOS, F-L-A-A-C-O-S, and see what they have on their websites. I think it's as good a start as any, but it's certainly something too where if people have other questions, they can reach out to me on LinkedIn or I can try to point them in the right direction."
+    },
+    {
+      "start": 1365,
+      "text": "But I think the resources are available both with NACOS and FLACOS. And then certainly go look on the CMS website. I'm not saying it's going to be fun because CMS's websites are not known for being particularly user-friendly, but there is information on there on it."
+    },
+    {
+      "start": 1381,
+      "text": "Excellent. And then I know you said previously, and we touched on it, there's many layers to healthcare, right? I don't claim to know them all, but even knowing that there's numerous layers, even though there's numerous layers of problem solutions, what do you think is the best way to cut through? I know right now through MCW, by educating the doctors of tomorrow, that's one way. But what are some other, I guess, industry problems that you think could be addressed relatively simply? That won't be this seven to 10 year timeframe that could be addressed"
+    },
+    {
+      "start": 1414,
+      "text": "now. Things that are more doable. I've brought up interoperability already, and I think that that's going to help a lot. I think we need to get to the point where people's medical records are easily transferable. We have apps on our phones now that are able to, I can log in to whatever your bank is, and you can see what your current balance is, and I can log out of the app, and we know that it's secure and no one's going to steal that data or information from you. So why"
+    },
+    {
+      "start": 1446,
+      "text": "can't we do something that's equally secure from a medical records standpoint? And then that way, people can bring their records from office to office, and we can create a little bit of transparency and cooperation between various providers. I think that that's one thing that I think is going to be corrected maybe sooner than later because the technology already exists in some capacity to be able to do that. I also think we've already started down the path of making telehealth more ubiquitous. We already do a lot of things from home, right? People are"
+    },
+    {
+      "start": 1480,
+      "text": "working from home. People are ordering everything from Amazon, and they're not even going to go shopping themselves. So if you can do everything from home, why not be doing your, you know, having your doctor's appointments from home? And I think you're seeing more and more people start to accept telehealth as an option for them. And I'm hoping that in time that will actually drive more engagement with your primary care provider. I know some of us young guys, you know, we don't we don't think that we need to see a PCP that often because we don't have a lot of aches and"
+    },
+    {
+      "start": 1512,
+      "text": "pains, but it is worth it to just get a baseline and develop a relationship with your primary care provider going once a year. And if you got to do that via telehealth, great, I mean, that's a positive to me. Oh, no, that, yeah, that's understandable too. I think for the, like, the electronic medical records, like you said, the technology is there. I don't know, I haven't really delved, you know, deep into the issue, but I'm assuming it's like a money logistics problem maybe or just, I don't know, but it seems like one of those issues that, hey, if we solve this, the technology exists, you know, whether it's just everyone get on the same page, everyone"
+    },
+    {
+      "start": 1548,
+      "text": "use the same platform, I think you can solve a lot of records down the road. Like you pointed out, it's like, hey, electronic records are now being able to be shared between different hospitals, providers all throughout the nation. And then I don't know, it just looks like a greener pasture over there. Hopefully, that's resolved. I think we can get to that point where, you know, we can get records shared together, we can we can get more data on what people are doing. This all ties into at the end of the day, social determinants of health, you haven't heard that term before, absolutely worth looking up. But it basically speaks to the social impact on people's health,"
+    },
+    {
+      "start": 1586,
+      "text": "and you'll find that people that are in rural areas don't fare as well, as people in cities do, and better developed areas do. And some of that has to do with food deserts, some of that has to do with access to care, there's a lot of different things that plug into it. But, you know, I think that if we can get to the point where you're sharing medical records, and the next step becomes, all right, what data sources do we need to be able to put together to really get an idea of what the demographic of a patient is, what, you know, other than just, hey, they scheduled an appointment with their PCP, but why not bring in data from Amazon and Google? And maybe you're"
+    },
+    {
+      "start": 1623,
+      "text": "looking at credit, like, Experian credit data, because that's going to tell you, does a patient own a car? Does a patient take the bus? What are they doing? And, you know, what is their credit history? And this, you know, you look at this and you go, Oh my God, that's a complete invasion of privacy. Why would you even think about that? But if you're trying to figure out the health of a patient and what causes them to be in the situation that they're in, that data is going to tell you that it's going to tell you where they go on a day to day basis. And then you can sit down with that patient and work with them. If they truly want to get better, if they want to"
+    },
+    {
+      "start": 1657,
+      "text": "get healthy, you can work with them on that you can get that story because sometimes patients are hesitant to talk to their doctor about what's actually going on with them out of being nervous, fear, anxiety, or whatnot. I agree on that. If the data exists, sharing that data will be beneficial to the patient, then if you opt into it, I think it'll be helpful. Honestly, for the other talking points I had, it was more or less just like the collaboration and the future of healthcare in your opinion. But I think honestly, that discussion more or less covers your thoughts."
+    },
+    {
+      "start": 1690,
+      "text": "It paints a good picture for the future. Any other thoughts on maybe the future, future problems, future solutions that you want to touch on by chance? I think that there's a lot out there for people that are getting into healthcare administration. There's used to be that you go in and if you're going to get an MBA or an MHA, you get into traditional revenue cycle management and you go down the finance course path or you go down trying to become a COO of a hospital system or regional hospital system or of a medical practice."
+    },
+    {
+      "start": 1723,
+      "text": "I think that now there's so much more. We don't even scratch the surface on AI and biotech and so many other areas, not just all of that's going to require data. If you can take that MHA, if you can take that healthcare knowledge, if you can get into the industry and then start navigating and blazing your own path, whether it be through entrepreneurship, whether it be through connecting yourself to primary care practices, value-based care, whatever it is you want to do, there's just"
+    },
+    {
+      "start": 1756,
+      "text": "so much out there and it's a daunting but it's a fun time to be in healthcare. There's just a lot of work for all of us to do. Wow, excellent summarized. Now, I want to thank you again for coming on the show. If people want to reach out, support or connect with you, how can they reach out? How can they connect? I think LinkedIn is probably always the best way to do that."
+    },
+    {
+      "start": 1780,
+      "text": "You can just look me up. My last name is spelled M-A-C-K-M-A-N, so Mac, like the truck man. And I'm not too hard to get ahold of, I don't think. All right, hey, thank you again. All right."
+    },
+    {
+      "start": 1800,
+      "text": "Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes and feel free to reach out directly on LinkedIn at @justinroubnerine, on Instagram at @JRLive7 or Twitter at @justin_777_."
+    }
+  ]
+}

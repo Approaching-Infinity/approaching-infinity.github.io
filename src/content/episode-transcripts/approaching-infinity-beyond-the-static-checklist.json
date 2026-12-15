@@ -1,0 +1,226 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/124344618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-17%2F430008206-44100-2-790f88930e2ac.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Hello, everyone. This is Tom Fox, back for another episode. And you are in for a treat today. Why? Because I'm in for a treat today as we have Justin Roopnarine. I hope I got that right. To join us today, Justin, first of all, welcome to the podcast. And thank you so much for taking the time to visit with us today."
+    },
+    {
+      "start": 16,
+      "text": "Thank you. This is a great experience. Thank you. So you really have an interesting background. You're a podcaster, which makes you double gold star in my eyes. And could you start off by telling our listeners your professional background? Of course. So my professional background spans both the private and public sector."
+    },
+    {
+      "start": 37,
+      "text": "Long story short, I started off as an engineer. I'd like to thank myself as an engineer by trade to someone who solves problems. Joined the Air Force as a 62 Echo or Developmental Engineer, basically an aerospace software engineer. Since then, my career has kind of spanned various engineering disciplines for financial engineering, software."
+    },
+    {
+      "start": 55,
+      "text": "I like solving problems and understanding complex systems. So in a nutshell, that's when my career has evolved around. And tell us about your podcast. Of course. So not to shill too much, but it's the Approaching at Bendy show. It aims to be a podcast at the intersection of all things, finance, innovation, technology, and just bringing on interesting guests to talk about the things in that realm."
+    },
+    {
+      "start": 78,
+      "text": "How we can add about the listeners, the insights, and just kind of refining our crafts. So this podcast, or you're recording rather, we'll go up on a podcast called innovation and compliance. And although the word compliance is in the title, it's really about innovation. And that's what intrigued me so much and why I wanted to have you come on a pod."
+    },
+    {
+      "start": 96,
+      "text": "But more importantly, I like to have people who are not directly in compliance. So you can give your ideas to the compliance profession and maybe we can learn something from it. Or as I say, have your people talk to my people. So with that, can you explain your thoughts on really why checklist compliance is completely insufficient or flipping it, why compliance needs to be beyond simply a checklist?"
+    },
+    {
+      "start": 120,
+      "text": "All right. So I guess we could take this from a few different perspectives as well. So let's take the current case, right? If compliance was a checklist, right? You just, you know, or SOP or standard operating procedure, I don't know, make sure nothing's out of bounds, make sure, you know, nobody's fraudulent, compliant, you know, just generic things like that."
+    },
+    {
+      "start": 138,
+      "text": "But those are at the end of the day broad and I'd like they don't, they don't cover complex systems, both in the military for mission assurance needs, both in the financial world or, you know, systems are always changing, evolving, etc. So if you were to just have a standard checklist, I would say it's a good, maybe a starting point. You're going to refine these over time, but it's never going to be the all-encompassing solution. Now your checklist, so to say, for like better words, is always going to be evolving. And as the needs of your fund, your mission, your work, will change. That compliance checklist is going to have to evolve as well. Does that answer your"
+    },
+    {
+      "start": 174,
+      "text": "question or do we want to dive into anyone particular? Let me see if I can translate that into compliance speak as your risks change. You need to identify those risks. You need to put in an evolving risk management strategy. You need to train your employees, customers, third parties, on that strategy, implement it, monitor and then improve as appropriate. Would that be anything close to what you said? Hit the hell on the head. So with an example, let's go with the financial world. I'm a big fan of when you're solving problems and you arrive at a solution or at least"
+    },
+    {
+      "start": 206,
+      "text": "when you're at least hypothesized and you feel able to write down the steps or at least thought process you had to come to that point. Same with compliance and risk. If we have a hard rule, hey, our portfolio, we aim our best efforts to have not a drawdown of X percentage, right? And this is exactly how we do it. Monitor these positions, make sure you're watching these metrics."
+    },
+    {
+      "start": 226,
+      "text": "If you see a ball spike of this, you're monitoring this and you put an algorithm, make a programmatic checks to do that. Now you're compliant with your internal fund policies and you've done it in a programmatic, documented way. And if something breaks, hey, you can see exactly where the process is broke and fix it. So I am a lawyer by professional background. And obviously look at things very differently than you do, having had an engineering bother and having some understanding of how you all look at problems as opposed to lawyers. And one of the things that I think you advocate is that compliance needs to be a process and that process needs to be documented."
+    },
+    {
+      "start": 262,
+      "text": "And many lawyers don't think like that. If you were going to sit down with a lawyer or a chief compliance officer, how would you help them understand the process component of what you've described, but also the documentation and why it needs to be documented for continuous improvement down the road. Right. So let's take the kind of example, right? If this wasn't documented, if we didn't have, I know we just made the point where we don't want to make a checklist, a generic checklist, we should be able to have a loose process as to what you're evaluating"
+    },
+    {
+      "start": 295,
+      "text": "against. What is compliant? What does compliant look like? If that was our goal, let's define it and then let's actually make those written procedures and processes, make them algorithmically. I realize not everything can be programmatically implemented, but it's a great starting point. If you're unable to say, okay, let's maybe take a portfolio, I guess you have a certain amount of exposure. You don't want to overexpose, you don't want to be underexposed. Those are numbers, those are constraints. Now there's various different ways to address overexposure or underexposure. What's the best way to pick that?"
+    },
+    {
+      "start": 330,
+      "text": "Right? Hey, this is what we did in the past. You can draw from historical data. You can draw from what previous traders or market conditions or dynamics allow for. But the idea is the same. Right? The problem you're trying to address is your exposure. The process is how exactly you do that. Now there is a right process. And of course, there's several different wrong ways to do that."
+    },
+    {
+      "start": 352,
+      "text": "If you were just kind of willy-nilly, okay, I think we'll, I don't know, cut here, add here, not looking at any standardized process. And you're kind of just shooting in the dark. All right? At the end of the day, how I guess we define compliance here is, of course, compliance with all the applicable rules and regulations, but also compliance with your internal formulas."
+    },
+    {
+      "start": 371,
+      "text": "That process you follow, albeit dynamic, can be implemented programmatically, can be adaptable, and those are limited or adjusted as needed. Does that make sense? Makes sense to me. My particular variety of compliance is anti-corruption compliance, bribery, corruption, things like that. And it also includes money laundering, so AML, and now it's expanded out to trade sanctions and export control. So basically issues a corporation needs to deal with. One of the things that has occurred certainly in 2026 that surprised me is"
+    },
+    {
+      "start": 406,
+      "text": "the anti-corruption, anti-money laundering world, and even export control. We've had companies that were on as highly a sanctioned list, bad guy list, high risk list as you could be on, now become open. So we had in February or earlier this year, Venezuela, which was heavily sanctioned up until the time Maduro was removed. Then we had the Democratic Republic of the Congo, which has been beset by those types of problems. But a new regime has actually made it more possible or more"
+    },
+    {
+      "start": 440,
+      "text": "attractive to do business because of a rule of law. And this week we now have Iran, which I didn't think we'd ever get a non-sanctioned Iran, at least in my lifetime. But the point is I've never seen things, I've seen things change where things become more risky and you have to put more risk management strategies in place. But here, if they're not less risky, they're at least open that you could consider doing business in those. How do you think through a situation where something was simply too risky, whether it was an engineering problem, whether it's a financial problem or other problem, but because of geopolitical changes or really any changes, weather changes, geopolitical,"
+    },
+    {
+      "start": 479,
+      "text": "any other change, it becomes at least possible to have a conversation if you can put the right risk management strategy in place. Now, I'll preface this, not legal advice for any means, but I want to seek something like that. Seek legal counsel. That's my talkout. As you're talking about on one side of the coin, from the, \"Hey, is there an opportunity there?\""
+    },
+    {
+      "start": 503,
+      "text": "If trade or relations with Venezuela and Iran or other formerly adversarial nations ends up smoothing over to a certain extent, and you're the first player on the market, maybe there's a golden opportunity there that a lot of other guys are just too afraid to talk. But that's the key word, afraid to touch. Why? Navigating that landscape is going to be tricky."
+    },
+    {
+      "start": 527,
+      "text": "So I hate to just go back to the generic risk reward bias, but here in this situation, it's like I said, I'm not a lawyer. I don't have, I would seek legal counsel there because I don't understand the risk. Sure, there might be huge rewards, but if you're not understanding the risk, if you are interacting with a sanction entity or you're non-compliant in some way, which I think dancing around those, I mean, just the more and more I think about it, would you ever go about it on your own shirt? Maybe you can see, all right, maybe this, I believe it's like what Shell or VP"
+    },
+    {
+      "start": 561,
+      "text": "or Exod are now operating in Venezuela, would you want to do some direct participation there? Okay, maybe there's opportunity, right? Maybe there's a true untapped potential, but how would you navigate that landscape? Can you just trust that maybe Shell or Exod are navigating it appropriately by you investing your fine? I wouldn't make that assumption. So as, you know, as much as one would want to go after the opportunity, you never want to pursue unknown risks. And one of those big risks is compliance. And if something I don't understand, I'm not going to go after. So one of the things I have always tried to advocate is that FARs or Federal"
+    },
+    {
+      "start": 595,
+      "text": "Acquisition Regulation actually could be the key to creating a competitive advantage. And if you can navigate FARs or even just play within the rules, it actually may give you a leg up on some of your competitors. So I wanted to turn to FARs and ask you what your thoughts around that topic are. Of course. So the FAR, like the Federal Acquisition Regulations are, you know, bottom line of mind, they're the rulebook for how U.S. agencies basically buy their goods and"
+    },
+    {
+      "start": 628,
+      "text": "services. Now you're right. Hey, if you, if I like say in layman terms, interpret the FAR. I command you business with adversarial nation or, you know, formerly adversarial nation X or company X. And there's this FAR clause that says so. Sure. You know, but it's truly that interpretation, right? The FAR is a massive document and it is so to say our North Star for all things USG or US government procurement, so to say. Now, you know, I hate to keep using the same"
+    },
+    {
+      "start": 661,
+      "text": "cop out answer on you, but it is a massive complex document for a reason that should not be treated lightly and needs legal interpretation, right? Now to your question, right? Could it be modified in a way such that it points to guidelines for interacting with essential entities companies? Is it that North Star? I would argue yes. But for the problem it solves, does it solve the problem for lawyers? Or does it solve the problem for like, so to say, me and Lehman Terps? Do I now clearly understand, hey, can I do business with sanctioned company X or formerly sanctioned company X? I would probably still seek legal counsel on"
+    },
+    {
+      "start": 696,
+      "text": "that. Yeah, I hate to give you any of these cop-out answers. So I lived in Houston for a long time and it wouldn't surprise you that I worked in the energy space there. This is a large part of the legal work was for energy companies in a variety of roles. But there's a large part of compliance that isn't what we call regulated industries. So banking, financial services, financial advisors, investment advisors, financial services, all are heavily regulated. So they get the moniker regulated industries. But I wanted to maybe ask you what lessons from government contracting"
+    },
+    {
+      "start": 730,
+      "text": "apply to regulated industries in Europe? What types of regulations apply to those types of contracts? I mean, for what lessons from government contracting could you say apply? Yeah, I mean, all government contracting is determined by the applicable FAR clauses."
+    },
+    {
+      "start": 747,
+      "text": "Right? I mean, that's most of the entire FAR, whether it's how much to have you can determine the profit, what the type of contract is, who could bid on it, you know, clean and clear, right? If you're bidding a solution on some cases, there might be a clause where, hey, no non-US citizens on this contract. And if you violate that, I mean, your bid, your proposal, your contract is in jeopardy. So it's still a North Star and it's still, you know, of utmost importance, whether you're, so to say, an entity trying to take advantage of a financial firm, a bank or whatnot. If you're just your first time, so to say, bidding on one of these government"
+    },
+    {
+      "start": 782,
+      "text": "contracts, understanding of the FAR and the DFARs and all the other respective regulations are key because one small mistake can be, well, honestly, it'd be quite the headache. So let me turn to something called algorithmic auditor. And could you explain what that is and how you would, or I guess, how would you explain that to a client or potential client?"
+    },
+    {
+      "start": 803,
+      "text": "It kind of goes back to that earlier process, right? If you were able to programmatically set guidelines, the limits, you know, do not exceed, do not go below, you know, I mean, I hate to, you know, say the use of AI, but AI at least helps you get a certain interpretation and understanding in certain ways. So algorithmic auditing, you know, remove the algorithm, what is an audit end of the day? Do your numbers check out? Is your logic check out? Are you compliant with Regulation X or Internal Fund Rules or, you know, in the case of, so to say, mission assurance, are you compliant? Like, can you assure US access to space? Can you,"
+    },
+    {
+      "start": 838,
+      "text": "are you abiding by your mission? Those can be audible to a certain extent. Algorithically can help the speed up the process, make a programmatic true/false conditions to kind of bring the programmatic element into it. Combining those two things is powerful. I would argue a lot of automating is already algorithmic. Going further in that space, especially with the advent of AI, or not advent, but heyday of LLMs and respectful technologies like that, there's a lot more room to increase the efficiency of these algorithmic audits, so to say, make them"
+    },
+    {
+      "start": 873,
+      "text": "better, more efficient, help for the client, customer, and honestly, the entities that are putting out these regulations. What do you think? So, I guess I want to see how can we either wet or pair this concept with human oversight, and in AI it's called the human in the loop, but my sense is a good technology does not replace judgment, it just strengthens it or gives you the ability to look at a wider set of numbers to find anomalies if you can set a high and a low that you want to set as your parameters. Somewhat, right? I mean, let's take both points of the argument."
+    },
+    {
+      "start": 905,
+      "text": "Is there a world where you can just algorithmically audit an entire so to say, hey, are you compliant with this contract? Go clause by clause by clause. If it is a bunch of numeric values and you've numeric data, sure, maybe you can get a 90, 95% solution because you're just comparing numbers. When things get arbitrary, right? That's when the, I guess it actually becomes difficult. I'm not a good answer there, right? Could you algorithmically audit, you know, to what degree of confidence, you know, hey, are you, you know, if it's a dynamic"
+    },
+    {
+      "start": 938,
+      "text": "system, so to say, not just numbers, but you know, what's the right term here, you know, not numerical data, but open to interpretation, I guess, that's where things get a little bit fuzzy. And that's where you would need your legal counsel, all that to say algorithmic auditing, right, most likely have its place, it's most likely going to be a much evolving field, you know, in simple audits for us just numerical data, or just easy comparisons or whatnot. Of course, you're able to speed up your speed of audits and quickly, you know, you're not wasting your auditors time. So they don't have to, you know, go through numerous amounts of paper,"
+    },
+    {
+      "start": 972,
+      "text": "they can kind of speed up, they're still gonna have to do it. But it helps with their process efficiency for more complex things. It could help understanding, all right, here are these more open to interpretation clauses, right? How can we make dates? How can we make checks when you're doing through this audit that when an auditor is reviewing the materials, what do I look for?"
+    },
+    {
+      "start": 994,
+      "text": "Right? Before I was just, I have to look through every single dog, kind of make a, you know, to the best of my knowledge determination. But now, algorithmically, if you're able to put conditions in place, you can kind of see, all right, maybe you're breaching this threshold by this percentage, maybe you should look here, it would assist you. So to your point, yeah, you're always going to need the person, but it's not making the job faster, making it more efficient and actually making the audit, that's your audit. >>I'd like to turn to, and she, I don't think I've had the chance to explore with anyone, so I was really intrigued to visit with you, which is military leadership inside the C-suite. I want to preface it with the following. In the '60s and '70s when I"
+    },
+    {
+      "start": 1031,
+      "text": "was growing up, my father, who served in World War II in Korea, was in his 40s and 50s. And he and many of his colleagues were becoming of an age where they, you know, moved from middle management up to the C-suite and then continued that rise. And then obviously we had Vietnam and other periods leading up to the first Gulf War and then the second Gulf War and then the wars in Iraq and Afghanistan. And starting after 9/11, we had sort of a new generation go into the military in"
+    },
+    {
+      "start": 1065,
+      "text": "numbers greater than they had done previously, at least maybe for the past 20 or 30 years. And now many of those people are in their 40s and some of the people who went in early into Iraq are in their mid 40s now and they'll be moving into their 50s but they're in leadership positions in their organizations now. So I'm seeing a kind of a new cycle of people trained in military style leadership, command and control, moving in to positions of leadership in business now. And so I wanted to use that as an introduction to ask you as a military officer, I'm not sure if you're"
+    },
+    {
+      "start": 1100,
+      "text": "retired or not. So I won't make that assumption. But as a military officer, what are some of the principles that you think really from the military can make a business run more efficiently and better and at the end of the day, more profitably? Understood. Yeah. So I mean, there's numerous lessons, right? And then to answer your question, you have a Air Force officer separated for right now, but key lessons that I learned in the military that apply to business later on, I mean, overarching kind of from this discussion, the military kind of teaches you that ambiguity"
+    },
+    {
+      "start": 1137,
+      "text": "is honestly normal in some cases, right? You're not always going to have to find exit criteria, to find goals, but the job, you know, your role is to create enough structure to act regardously. Now you sold them to the best of your knowledge, do your job in ambiguous environments with ambiguous goals. Now, how that translated to a business environment, you're enough to still take risks. You know, I realize this discussion is about compliance, you know, understanding, you know, how to head your bed, so to say, but you're never going to have all the answers."
+    },
+    {
+      "start": 1168,
+      "text": "You're never going to have the complete process that determines, hey, this is a completely compliant process, so it's going to be evolving. We have to be able to learn, adapt, act in ambiguous environments to kind of get after your goal while being compliant. And it's easier said than done."
+    },
+    {
+      "start": 1185,
+      "text": "And admittedly, we're all still probably going to learn, you know, learning that it's going to be a lifelong learning journey. You know, I mean, speed and discipline aren't opposites, right? But good systems make our disciplined actions better in these ambiguous environments."
+    },
+    {
+      "start": 1202,
+      "text": "We focus on information, and I certainly understand information flowing down. I said, my father, well, he was a Naval officer, so we had very much commanded command household, and information was given from the top, and it worked its way down."
+    },
+    {
+      "start": 1218,
+      "text": "It didn't go really the other way, though. So I've always wondered, how does a military officer, a retired military officer, who moves into business, how have you learned to get the information up from the lower ranks so that you can make those decisions? It all goes back to the process, admittedly. You know, if the military is a very structured environment, even though all the talk about ambiguity, right? You have clearly defined ranks, roles, responsibilities, chain of command, how information flows, where information can and can't go. The corporate environment is a bit similar, but I would argue, at least in my personal experience,"
+    },
+    {
+      "start": 1256,
+      "text": "it's not as rigid as time, or as rigid as you would think. Sometimes those people, processes aren't there. Now, you as in the C-suite or maybe just any managerial leadership role all the way from the top to the bottom. You need certain information to do your job. I would argue, of course, it's top down driven, but the people, procedures, policies that allow that flow of information efficiently in the format you want, that allow you to make actual insights need to be done. So making those processes, whether it's, I mean, you know, the generic, hey, we have daily"
+    },
+    {
+      "start": 1292,
+      "text": "standups, we have weekly meetings, we have, you know, so to say objectives from the top, hey, these are our core goals. That's important. And framing that and making sure kind of everyone is aware of the goal working towards all the way from the top down to the bottom is important. Now, recently, you know, we've kind of implemented different kind of knowledge bases, so everyone is allowed to have input in these all feed a core database. Now, not to plug too many tools, but we started using something called obsidian, which essentially allows all users from the top, all the way to the bottom to input their daily reports, weekly reports, what they did,"
+    },
+    {
+      "start": 1326,
+      "text": "why they're doing this, questions they have, all into a consolidated, so to say, database, such that any LLM, any person can see what the other is doing, not to be micromanageal, but to truly understand what are the blockers and to be LLM assisted by that has been a game changer. Let me turn to the concept of financial literacy as a compliance strategy. And why do you believe that organizations can become stronger when financial information is not simply available but understandable across the various corporate"
+    },
+    {
+      "start": 1358,
+      "text": "departments? At its whole, right, it's financial literacy, right, defined as, you know, anything from just your personal finance to organization. It's an overall just good thing to have. And it's not just an organizational ethics issue, it's something that really should be imbued into everybody. I mean, essentially our risk management are like non-financial people."
+    },
+    {
+      "start": 1379,
+      "text": "So let's do the counter example, right? In a portfolio or a fund, right? If everyone's not sharing the same financial literacy or, you know, so to say understanding of, you know, why are we doing this? Right? Why are we making these decisions at the top or why are these decisions at the bottom? You know, not how are they translating to what we do? There still needs to be that flow down and flow up. So, you know, I don't want to dive too deep into, you know, the minutia, but essentially, I mean, people comply better when they understand the why,"
+    },
+    {
+      "start": 1415,
+      "text": "right? Financial literacy in this context of a fund means, hey, do you understand what we're doing? Why the compliance, the rules, the processes, procedures, if you get the end goal, then you just have a team of people worried towards that. And it's a lot better run organization, in my opinion. Justin, what excites you the most about the future of compliance, finance, and technology?"
+    },
+    {
+      "start": 1434,
+      "text": "Compliance, finance, and technology. I mean, it might go back and just maybe I'm biased from this discussion, but it might go back to that algorithmic auditing point. Because I was trying to, I had a little more time to think about it too. I mean, you know, those topics are all melted, right? Finance, compliance, innovation, you know, but in a sense, right, when you're bringing the compliance aspect into finance. I mean, you know, I'm relatively new with this, but traditionally the cop out answer, which I still use here is seek legal counsel, seek legal"
+    },
+    {
+      "start": 1466,
+      "text": "advising, you still should. But, you know, especially with this algorithmic auditing and understanding, you know, you're able to make a lot more informed decisions. You know, if you're able to set, you have clear guidelines when we step back, you know, we talked about the FAR, but of course, there's FIDR and SEC rules and regulations that are clearly outlined public for everyone to see. It's a lot, but you can set to a certain extent goals, metrics, limits, etcetera, based on those rules and apply them to your fund, investment firm, business, etcetera,"
+    },
+    {
+      "start": 1502,
+      "text": "such that are you exceeding this? Are you not? Are you going to plan with this, you know, to the best of your knowledge, you can do an own internal audit and kind of getting that up to speed, you know, hey, maybe you can write your either like private placement or random a little bit better based on the new updated rules or at least have an idea of what's going on. And that field might expand greatly. All right. Compliance, especially in financial systems with algorithmic auditing or just overall understanding might be huge. I don't know the timeline when, but"
+    },
+    {
+      "start": 1534,
+      "text": "we shall see. Well, Justin, unfortunately, we are near the end of our time for this episode. But before we leave, I wanted to ask you if our listeners wanted to connect with you, find out anything more about your company or your podcast, what would be the best place or places for them to go? I understand. Thank you. So, you know, for anyone who wants to reach out, I'm also available on LinkedIn at Justin Roopnarine. If you want to learn more about the podcasts, you know, we're on all the socials at Approaching Infinity or at Approaching Infinity podcast."
+    },
+    {
+      "start": 1561,
+      "text": "And then lastly, if you're interested in learning more about the fund itself, not a solicitation, but limitlesslp.com. Thank you. Justin, I wanted to thank you again for taking the time to visit with me and I hope we can continue this conversation. >> Agreed. Thank you very much."
+    }
+  ]
+}

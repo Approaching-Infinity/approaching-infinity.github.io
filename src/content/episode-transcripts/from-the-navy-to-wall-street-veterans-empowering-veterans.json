@@ -1,0 +1,446 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/73935057/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F73935057%2Ffdd6029c05e7ebe4c8b64f91f0367bc9.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now, here's your host, Justin Roopnarine."
+    },
+    {
+      "start": 21,
+      "text": "Welcome back to the Approaching Infinity podcast, where we focus on all things finance, innovation, and technology. Today, I'd like to introduce Mr. Brian Rathjen. He's the president of Roberts and Ryan's Investments, which is the first service, disabled, and veteran-owned broker dealer."
+    },
+    {
+      "start": 40,
+      "text": "He's a graduate of the United States Naval Academy and former engineering officer. And finally, he is passionate about supporting veteran causes and initiatives."
+    },
+    {
+      "start": 60,
+      "text": "And it shows, because he's a member of the Naval Academy's President's Circle, a board member with the Boulder Crest Retreat for Veteran Wellness. Thank you so much for having me on your podcast. I'm a big fan of Approaching Infinity for a while. It was a pleasure to meet you recently at Citigroup."
+    },
+    {
+      "start": 78,
+      "text": "I had a veteran on Wall Street, and we had a chance to meet there, and I'm glad we reconnected. And I'm honored to be here. Thank you so much. Oh, yes. I'm glad you touched on that. Yeah, we met briefly over there, but it was great to hear the story. It's very beneficial for the audience to also learn kind of how you transitioned, how you made a name for yourself, and kind of the efforts of Robert and Ryan's and your passions going forward."
+    },
+    {
+      "start": 104,
+      "text": "So on that note, why don't we start there? You know, you were a former engineering officer serving in the military. What made you make that transition originally, you know, first from the military into financial services? Yeah, so I grew up on Long Island and close proximity to New York City."
+    },
+    {
+      "start": 124,
+      "text": "And a lot of my folks that I interfaced with and the folks in my community were on Wall Street. And I've always had an affinity for that. When I was a young man, I used to go down to the floor of the New York Stock Exchange when that place was very robust and a great place to work."
+    },
+    {
+      "start": 143,
+      "text": "I was always interested in the financial markets. And so when I went to the Naval Academy, I studied economics and I always had the dream of eventually going down to Wall Street. So when I went into the Naval Academy, I graduated. I went into the surface warfare community and I spent three years on a ship out of Pearl Harbor."
+    },
+    {
+      "start": 171,
+      "text": "And I think that's the reality of the military. I think it's not for everybody. But one of the things that I loved about serving our great country in the military was really the human interaction, the ability to meet with all types of people from different racial, different religion, different socio-economic backgrounds."
+    },
+    {
+      "start": 196,
+      "text": "I've had one common thing, and I think anyone who serves in the military has got a common thread, which is a call to service. I don't want to make it oversimplified, but I do think that the world is made up of givers and takers. The military has just got a tremendous group of people that I think predominantly are givers."
+    },
+    {
+      "start": 218,
+      "text": "They may have joined or got commissioned into the military for different reasons. Maybe it was to, you know, they all wanted to serve their country. Maybe they wanted to get an education through an ROTC program and have the military pay for that. Maybe they were escaping a bad family situation or maybe they just wanted to serve, but at their core, they're givers and they want to serve others."
+    },
+    {
+      "start": 244,
+      "text": "And that's what I loved about the military. It was an unbelievable experience. I wholeheartedly agree. The military isn't for everybody, but it truly is an organization of givers. Everybody there has a unique story for context. I'm a former Air Force officer, but everyone there who I work with came to work every day, was passionate about what we did."
+    },
+    {
+      "start": 266,
+      "text": "And it was just good to get a group of people around the US who just came together to support a mission and be part of something bigger. I'm glad you share that experience as well. Why don't we focus on your role at Roberts and Ryan?"
+    },
+    {
+      "start": 283,
+      "text": "So first, what does it mean for Roberts and Ryan to be the first service, disabled, veteran, known broker dealer? What does that mean for our community? So we were the first in so much as Dan Roberts."
+    },
+    {
+      "start": 299,
+      "text": "Dan Roberts was a Vietnam vet. He was a combat Marine who was injured. And he came back and in 1987, he was a part of a group of about 10 folks that lobbied Congress and the federal government to give a special designation to service, disabled veterans."
+    },
+    {
+      "start": 321,
+      "text": "So historically, and this goes back really to the auto industry was the first one to give a subcontracting minority status, help women and minorities. And that's been going on for about 40 years."
+    },
+    {
+      "start": 339,
+      "text": "But in 1999, Bill Clinton signed some legislation that gave benefits or minority status to service, disabled veterans. And Dan Roberts was, he started the first broker dealer called Robertson Ryan in 1987."
+    },
+    {
+      "start": 356,
+      "text": "Dan ran the business really as a one man shop until we purchased it from him in 2018. So Robertson Ryan is the first service disabled veteran. Now there's about eight service disabled veteran firms out there."
+    },
+    {
+      "start": 373,
+      "text": "And there's certainly a few that are bigger and more robust at this point. They came on the scene probably about 10 years ago, but technically, you know, we were the first. So we're a full service broker dealer and we've got a designation that the majority of our ownership is owned by services, able veterans."
+    },
+    {
+      "start": 395,
+      "text": "But that's kind of our lead in. You know, what we do is we have three lines of business. We do debt capital market transactions for Fortune 1000 companies. So we've been in about 200 transactions since 2018."
+    },
+    {
+      "start": 412,
+      "text": "And that's where, for example, Ford Motor Company will be issuing bonds and they'll have a lead banker like Goldman Sachs or JP Morgan or Citigroup. And then they'll put a woman, a minority and a veteran in as co-managers. And then we also have equity capital markets where we work with private equity companies and private companies that are going public."
+    },
+    {
+      "start": 437,
+      "text": "And we also can be a co-manager on that, help underwrite and distribute the shares of the stock. And then we've got equity and fixed income trading where I've got a very robust team that could trade stocks for money managers who are doing financial transactions."
+    },
+    {
+      "start": 460,
+      "text": "That's kind of where we're about 35 folks. We're comprised of military veterans, Wall Street veterans who I call citizen patriots. And then a combination like myself who's a military veteran and a Wall Street veteran. But that's kind of what we do."
+    },
+    {
+      "start": 478,
+      "text": "Our sole purpose really, and the reason we started this in 2018, was to create a financial engine to give back to the veteran community. So over the last four years we've donated $1.8 million back to a variety of causes."
+    },
+    {
+      "start": 496,
+      "text": "Incredible. Thank you. A variety of causes that support the health and wellness of our military community. We buy mechanized wheelchairs through Robert Irvine Foundation. You know, these are $36,000 iBots that give increased mobility to our veterans who've lost a couple of limbs or confined to a wheelchair."
+    },
+    {
+      "start": 520,
+      "text": "And we also, through the Children of Fallen Patriots, we provide funding for children who have lost a parent overseas. So that's really our purpose. We've got a great group of men and women, and we're focused."
+    },
+    {
+      "start": 537,
+      "text": "We're very mission driven to increase our revenue. We want to provide great client service. First and foremost, we can do the work. So we want to provide a great client experience to our counter parties."
+    },
+    {
+      "start": 553,
+      "text": "Number two, not only can we provide you a great client service to get the transactions done in a professional way, but if it's important to you, you can check the box on diversity. And then lastly, but most important to us is you're going to be supporting the veteran community."
+    },
+    {
+      "start": 573,
+      "text": "Incredible. Thank you for walking through the history as well as the lines of business and then how Roberts and Ryan's kind of gives back to the community whole and especially the veterans community. I was going to lead up with, you know, kind of what does it mean to be president of Roberts Ryan's, so kind of what's the vision?"
+    },
+    {
+      "start": 590,
+      "text": "But I think you touched on it there, kind of expanding the lines of business, continuing to support the veteran community and giving back anything. Yeah, it starts in right now, right now, look, we're a very small firm, doing about $9 million of revenue."
+    },
+    {
+      "start": 607,
+      "text": "Our vision is to get this up to $50 million in the next few years and be able to donate $5 million a year back to the veteran community. And I'll give you one of our driving forces, you know, I just feel that, you know, we've been at war, thank God we wound everything down, but we had 20 years of war post 9/11."
+    },
+    {
+      "start": 632,
+      "text": "And there was about 3 million folks who deployed into combat zones over that time period. There's a conservative estimate that about a third of those folks now have come back and they have got some form of PTS, Post Traumatic Stress or Syndrome."
+    },
+    {
+      "start": 652,
+      "text": "And they need our help and the government really has not provided the resources to take care of them. So I think that our mission is to kind of fill that gap and provide the funding for that. And over the last four years, like I said, it's $1.8 million."
+    },
+    {
+      "start": 670,
+      "text": "That's really not enough. $5 million is really not enough, but it's a start. And I'm hoping that other corporations will kind of see our business model and we'll embolden them to also join this and you'll give back to the veteran community."
+    },
+    {
+      "start": 688,
+      "text": "I think it's a national security issue. If we don't take care of our current veterans, we're going to have a tough time attracting the next generation, right? The young generation looks. How are these guys treated? Like when you -- I'm a little bit older than you, probably a lot older than you, but the way that we treated our Vietnam vets in the early days, the military had a tough time recruiting people in the late '70s because the young people looked at like, wait a minute, these guys were not treated right."
+    },
+    {
+      "start": 717,
+      "text": "We have to treat these people right. First of all, they deserve it. It's the right thing to do. But if you don't believe in that, then look at it from a national security perspective. You know, the fact that a guy will come back, or a man or woman will come back, having lost two limbs, and they get issued a standard wheelchair is nonsense."
+    },
+    {
+      "start": 739,
+      "text": "So there's these $36,000 iBots that are mechanized that allow increased mobility. These are an amazing piece of equipment that should be issued by the government, but it's not. So we've been fortunate enough, we've funded five of them, and then one of our clients actually donated four."
+    },
+    {
+      "start": 760,
+      "text": "So we've donated nine of these, which is about one a quarter. I want to get to the point where we can donate one a day of these things. Yeah, that would truly be something to help out the community. And I think that's an incredible goal and vision too."
+    },
+    {
+      "start": 777,
+      "text": "And I believe more companies and organizations should add a mission of just giving back, you know, in their mission statements or vision to help out those who maybe aren't as fortunate or maybe just help out those who are kind of a little bit lost along the way."
+    },
+    {
+      "start": 794,
+      "text": "And that's incredible to hear that hopefully giving back 5 million in the future, although it's definitely going to help out, you know, a lot of other companies and corporations should also adopt this style as well. And I think in the future, I've tried to do my best."
+    },
+    {
+      "start": 812,
+      "text": "Why don't we follow on with kind of the influence of your military background, maybe your career as a whole on whether it's your leadership style or business decisions you've made. So in a sense, can you draw on some experience from the past that, hey, you know, I've had the experience and this has kind of shaped how I want to run Robert's and Ryan's or how I want to live in my personal life that you could offer to the audience."
+    },
+    {
+      "start": 837,
+      "text": "Yeah, I think that my leadership style is more like, you know, servant leader, putting yourself last. I think that works in, I think just in general. Let's just talk philosophically, you know, what's it all about?"
+    },
+    {
+      "start": 854,
+      "text": "You know, unfortunately, I've been to, you know, no less than six funerals in the last three months. Just, you know, I'm at that age where a lot of things happen. But, and I listened to the eulogies because you're always thinking about your own mortality at some point."
+    },
+    {
+      "start": 875,
+      "text": "And it's interesting. There's a common thread. Nobody, you never hear someone's title. You never hear the size of the bank account. You never hear anything about material possessions. It's always about family, friends, and people that they've impacted."
+    },
+    {
+      "start": 893,
+      "text": "And I just think that if more people got into putting themselves last, right? So in the Navy we used to say ship, shipmate, self. In other words, the ship comes first, then your shipmates, your teammates, and then always put yourself last."
+    },
+    {
+      "start": 912,
+      "text": "And when I took my leadership style with the folks at Robert's and Ryan, these are very mature type A players. They don't really need a lot of leadership, which is great, but kind of the common thread is please have last."
+    },
+    {
+      "start": 931,
+      "text": "Right? Worry about the other person first. Figure out what the client's needs are. Take care of them. Always give with no expectation of anything in return. And the universe is an amazing place and karma just works out."
+    },
+    {
+      "start": 947,
+      "text": "So my leadership style is to try to, you know, first of all, lead by example, put other people first. And it's worked out for me. That's just the way, you know, that's my philosophy. You know, that's my reality. I just think if you're always looking to help people, it'll work out."
+    },
+    {
+      "start": 967,
+      "text": "And then, you know, that's kind of what I learned. When I was in the service, my number one thing was I took care of my men. So I was a division officer, then I was an engineering officer. I had 88 folks underneath me. And my main focus was, and it's genuine, care about other people and care about their needs."
+    },
+    {
+      "start": 989,
+      "text": "And if you take care of the men and women in your charge, they'll take care of you. Oh, yes. I wholeheartedly agree. Thank you for outlining that. It's kind of interesting you say that to our squadron commander. He was really, he made us all take notes from a book called \"Leaders Eat Last.\""
+    },
+    {
+      "start": 1008,
+      "text": "And I think it had a very familiar mission. And our motto there in our squadron, the Air Force, was \"Mission first, but people always.\" And I remember that squadron commander, he was always the first one there and always the last one to leave."
+    },
+    {
+      "start": 1024,
+      "text": "And whenever you needed something or had any questions or concerns, he was always there. And I think that really did set a very good tone for the entire squadron, even the whole organization in general. More leaders like that, especially the private sector, as you pointed out. I think you are definitely one yourself, would be beneficial for our development in the future."
+    },
+    {
+      "start": 1045,
+      "text": "So finally, why don't we touch on the value of veterans in the financial services industry? I guess what I want to hit on here is some veterans, personal friends of mine, have had trouble transitioning from the service into the private sector."
+    },
+    {
+      "start": 1064,
+      "text": "Can you speak to the value of veterans coming into the finance industry? Are they up to par? What can we do to maybe assist them better transition? Yeah, 100%. So this is a topic I'm very passionate about."
+    },
+    {
+      "start": 1080,
+      "text": "At any given time right now, I'm working with two transitioning veterans. And that's just an ongoing basis. So the first thing I'll say to any veterans or military folks that are thinking about leaving the service."
+    },
+    {
+      "start": 1097,
+      "text": "I think veterans are unbelievable hires. And a lot of corporations are recognizing this. First and foremost, do not be afraid of the transition. Everything that you've learned in the military translates so well to the corporate worlds."
+    },
+    {
+      "start": 1119,
+      "text": "If you think about what makes up the military, the folks that make up the military, and what we learn in the military. How to analyze, adapt, overcome adversity. You have all the skills that will make you a premier teammate at a corporation or business."
+    },
+    {
+      "start": 1139,
+      "text": "We're mission driven, it's drilled into us. Again, shipmate self. The ability to be given a task and figure it out. I think veterans, first of all, it's a great time to be a military veteran because there are so many great programs out there that I just saw one Bank of America, Bill Golden, who is a Army veteran."
+    },
+    {
+      "start": 1167,
+      "text": "The guy who's a complete stud. He's with the Night Stalkers. He was commanding officer. He's a wonderful guy. He's running a program over at Bank of America for transitioning veterans. You come in, they take you in, and they train you in a variety of scales."
+    },
+    {
+      "start": 1186,
+      "text": "It's like an analyst program. But these programs are all over Wall Street in particular. But if you go to any website of any corporation of any industry you may be interested in, most of them have a veteran group led by a veteran."
+    },
+    {
+      "start": 1203,
+      "text": "And I would encourage any transitioning veteran to things. One, you know, just reach out and figure out what the programs are. But it's a great time as opposed to when I get out in 1994, it wasn't so much. It would be like you go to the office, you get your DD214, they said, thank you for your service. Good luck."
+    },
+    {
+      "start": 1223,
+      "text": "Now corporations, they figured out, I think in the beginning, corporations are like, wow, it's the right thing to do. We've got to take care of the veterans. Then they started hiring veterans and realized, wow, these people are really impactful to the bottom line."
+    },
+    {
+      "start": 1239,
+      "text": "We need more of them. And Blackstone, Steve Schwarzman is another unbelievable patriot. He had this initiative, I think it was 200,000 veterans we're going to hire in all our portfolio companies in a set period of time. They blew through the number, they blew through the timeline, and then he just re-upped because he's realizing veterans make great teammates."
+    },
+    {
+      "start": 1263,
+      "text": "Do not be concerned. What I always talk, and I was just talking to this captain who's getting out, he's an artillery officer, and I was talking to him this week, and I'm putting him in touch. I put him in touch with Bank of America and some other places. He had a little bit of trepidation. I said, \"Look, you're an artillery officer."
+    },
+    {
+      "start": 1282,
+      "text": "You've already done it. Everything you've seen in the military, you're not going to see anything more challenging than what you've already been through.\" So I say, \"Look, think about when you were 18 or 21 and you first went into the military, and you showed up at boot camp or your OOTC unit or whatever unit you went to first."
+    },
+    {
+      "start": 1302,
+      "text": "How daunting that was, right? Learning new vernacular, learning how to wear a uniform, learning how to the ranks and all of that. It's no different. You just have to learn a new language, right? So I think it's a great time to be transitioning."
+    },
+    {
+      "start": 1318,
+      "text": "Everybody's hiring veterans, and do not worry. You can figure it out. There's nothing complicated that you cannot analyze, adapt, and overcome. Wow. Excellently summarized. Yeah, I agree."
+    },
+    {
+      "start": 1336,
+      "text": "Can I answer that just? I'm sorry. Oh, yeah, of course. Let me just add to that. The one thing, you should definitely be on LinkedIn. LinkedIn is kind of social media for professionals. And if you go on LinkedIn and just reach out to, and there's veteran groups on there, and if you, it's a perfect time, you know, I would start six months before you're trying to get out maybe even further."
+    },
+    {
+      "start": 1364,
+      "text": "It's not too early to build out your network. And if you're in the military and you're transitioning, you send a simple message to any veteran and they could be the CEO of a company. And you say, you know, this is Tom Jones, I'm transitioning out of the army. I would love to do a 15 minute intro, zoom or call with you to pick your brain."
+    },
+    {
+      "start": 1387,
+      "text": "I'm just exploring options. I guarantee you your hit rate for responses will be north of 80%. Veterans, we have a great community that want to help other people. We've all been there. Just reach out because people will help you."
+    },
+    {
+      "start": 1405,
+      "text": "And certainly anyone wants, I mean, I'm happy to, you know, I would say to veterans, my network's your network. Link into me, dig through if I can make an introduction, but we will help you transition. Do not be fearful of transitioning out of the military because you will be embraced."
+    },
+    {
+      "start": 1424,
+      "text": "You will thrive. And it's just a great time right now. Oh, yeah, excellently summarized. I wholeheartedly agree. Again, it was for my own transition on the military was, uh, they told me like first year would be the hardest. And, uh, you know, a quick aside too on that note with LinkedIn, you know, there's a one you are in your final six months of the military, I believe, or six months to a year, you get a premium."
+    },
+    {
+      "start": 1453,
+      "text": "And I used that while transitioning to make several connections, like you said, and it truly helped that transition go as smooth as possible. So that first year out was definitely not as bad as some other transitioning and separated veterans made it sound. So I want to touch on that point again."
+    },
+    {
+      "start": 1470,
+      "text": "And once again, thank you for outlining. It's always good to be teammates or coworkers with a fellow veteran. And that's great to hear. Josh, what was your, what was when you transitioned the first year? Because it is a little daunting. When you're in the military, it's very structured."
+    },
+    {
+      "start": 1486,
+      "text": "You know where you're going to be. You get your paycheck on the first and the 15th. There's a clear roadmap. When you get out, not so much. What was your biggest, not to turn this interview into for you, but tell me, I'm curious, what was your biggest either frustration or what was the biggest challenge for you when you got out?"
+    },
+    {
+      "start": 1506,
+      "text": "So for me, it was a bit, well, I guess, I don't know if it's unique, but prior to going in the military, right? It was for engineering, right? I knew I wanted to solve tough problems and work on cool stuff. And the military, I got to deal with that. I was over, I was pretty much an engineer working at Vandenberg and working on the rocket."
+    },
+    {
+      "start": 1527,
+      "text": "So that was super cool, but I always knew something was missing. And later on, I realized there was this piece of finance, like the financial world and capital markets. And then making that transition, because I had no prior financial experience, no formal finance."
+    },
+    {
+      "start": 1544,
+      "text": "It was all engineering and military. That was kind of the sticking point for me. It's like, how do I get my foot in the door, so to say? And using that approach, ironically enough, like going on LinkedIn, sending out emails, using the resources that are provided to me through the TAPS, or forgot the acronym, the Transitioning Veteran Program, TAPS is the class."
+    },
+    {
+      "start": 1566,
+      "text": "That's how I was able to kind of bridge that gap. And that's what made the year a bit smoother, because there was a point where it was like, \"Oh, man, I'm not finding anything.\" But after sending out countless, \"Hey, I can add value this way. This is what I did. This is what I could do for you guys.\""
+    },
+    {
+      "start": 1582,
+      "text": "Eventually, it paid off, and that's what made the transition smoother. And I would, like you said, \"Don't be afraid to reach out.\" I took that to heart, and I may have reached out a bit too much, but it paid off. Yeah. Yeah, I think, don't be afraid to reach out."
+    },
+    {
+      "start": 1600,
+      "text": "And you can go to the high levels of a firm or whatever, just reach out, build your network. The network, for me, it's been everything. And the way you build the network is you try to add some value. But certainly in the beginning, just reach out and ask for a 10, 15 minute Zoom intro or a phone call, and just talk to as many people."
+    },
+    {
+      "start": 1622,
+      "text": "And people are going to respond to that. Again, it's probably more than 80%. You'll get a response for sure. I think the biggest thing you have to also be prepared for is, in the military, nothing's really driven by money. No one's motivated by money."
+    },
+    {
+      "start": 1638,
+      "text": "There's just one mission and, you know, everyone's kind of made it together. The business world, you have to get ready, I think, in certain circumstances for a little bit of disappointment, like everyone's motivations are slightly different."
+    },
+    {
+      "start": 1655,
+      "text": "And I think you'll be shocked about the level of mediocrity out there in certain corporations, and you may be disappointed with the level of performance of some of your peers, and you'll probably be shocked by it."
+    },
+    {
+      "start": 1671,
+      "text": "In the military, it's kind of, you know, I think it's a little bit of a higher standard with more of a mission and a purpose. Mm-hmm. But that's a broad stroke, because, you know, there are certain organizations that are fantastic."
+    },
+    {
+      "start": 1688,
+      "text": "You know, they're all about the mission, they're all about their teammates, and they put themselves last. But you've got to find the right culture. I think one of the reasons, and it's getting better, a number of years ago, when we didn't have TAPs, we didn't have SkillBridge, and we didn't have these programs, and the corporations really didn't understand veterans, a lot of folks that were transitioning, like, \"Well, I'm getting out on June 30th."
+    },
+    {
+      "start": 1713,
+      "text": "My last paycheck is July 1st. I need a paycheck July 15th,\" and they would rush into a job just for the paycheck, and then they would be disappointed. You know, they'd take the first opportunity that came to them, and, you know, at the time-- this is going back 10 years ago-- 90% of veterans would leave their first job after a year, which isn't good for the veteran, and it wasn't good for the corporation."
+    },
+    {
+      "start": 1737,
+      "text": "Things have gotten better, but my point of all that is, take your time, network, get started early, at least six months, and talk to people and just try to figure out where you're going to be, and also realize the first job that you grab is not necessarily going to be your last."
+    },
+    {
+      "start": 1755,
+      "text": "Don't get panicked that you have to make a decision that you're going to be stuck with for the next 30 years. You know? Oh, yeah, I agree. One final thing to touch on, too, regarding the-- you mentioned SkillBridge, just for our audience. It's a program for the veterans listening out there that when you are in, I believe, your last six months, you could work at a private company to kind of help ease you into that transition."
+    },
+    {
+      "start": 1781,
+      "text": "I personally started applying to these SkillBridge positions about a year prior to separation. So for any veterans listening, I would definitely look into that program. It's been instrumental in my smooth transition as well. This SkillBridge is a great program for all involved."
+    },
+    {
+      "start": 1799,
+      "text": "I think the military, Justin kind of figured out, hey, Justin's getting out in six months. He's kind of like half in, half out. So why don't we just encourage him to just go full time? It's kind of a fellowship. So, you know, they'll pay. You get all your, so say you're in the army, so in the last six months, they actually detach you."
+    },
+    {
+      "start": 1820,
+      "text": "And it's almost like going TAD to a corporation. So you can go to, you know, Fortune 1000, whatever corporation, and the army or the service will pay for your salary. So for the corporation, it's a free fellowship or internship."
+    },
+    {
+      "start": 1836,
+      "text": "And then you kind of date for that period. And, you know, nine times out of 10, if it's a fit, they'll hire you. But the skill bridge is a great program. Hiring our heroes, I had a young man come to us through hiring our heroes. And we actually hired him at Robertson Ryan."
+    },
+    {
+      "start": 1855,
+      "text": "He worked for us for two years, a tremendous asset to our firm. And then he went on to Berkeley Haas and, you know, he's since moved on and he's in logistics now. He's doing great. Junaid Lajami. But hiring our heroes, TAP, skill bridge, these are programs that are out there."
+    },
+    {
+      "start": 1874,
+      "text": "And I would definitely encourage all transitioning veterans to look into it. Oh, no. Thank you again. Hey, to pretty much summarize and wrap up things, I want to we do this thing with our guests. Any piece of advice or really any topic you want to touch on, regardless of topic you want to leave to the audience?"
+    },
+    {
+      "start": 1895,
+      "text": "Anything come to mind? Yeah, I think that, you know, we're in an interesting period in our country. And I think we have to get back to the basics, which is common ground. I think with social media and all these outside influences, you know, social media and technology can be good."
+    },
+    {
+      "start": 1916,
+      "text": "But I think it's also driving a wedge. You know, I'm 57 years old. I've never seen the country more divided. And part of the issue is there's no conversations going on. So if you're on the left or the right, there's no conversations. And it's either you're with us or against us."
+    },
+    {
+      "start": 1933,
+      "text": "And I think we need to get back to the basics and have real dialogue. You know, God gave us two ears and one mouth. And so that means we should be doing twice as much listening as talking. And I just think that we live on the greatest nation, you know, on the planet."
+    },
+    {
+      "start": 1950,
+      "text": "There's tremendous opportunity here, but we need to start listening to each other. And I think the way the algorithms are set up in social media is they just want to get your eyeballs. So if you're leaning left, they're going to push you further left. If you're leaning right, they're going to push you further right. But at its core, America is a great country."
+    },
+    {
+      "start": 1970,
+      "text": "It's a land of opportunity. We need to have more dialogue with both sides. Otherwise we're going to head down a very, very bad path. I'm an optimist by nature. You need to be as an entrepreneur. But at its core, yes, as our country had some faults and problems, yes, but let's talk about them."
+    },
+    {
+      "start": 1990,
+      "text": "Let's not just shout over each other. So that's one thing. The other thing is, look, life is good. Life is a blessing. You woke up today. That's a blessing. Use it for the benefit of others and you'll just give with no expectation of anything in return and it'll come back to you."
+    },
+    {
+      "start": 2008,
+      "text": "And that's it. I mean, I think we're in a great period of history. I think there's a ton of opportunity out there. And I appreciate being on the show, Justin. I'd love to come back anytime. If there's anyone that I could be helpful to out there, please reach out."
+    },
+    {
+      "start": 2028,
+      "text": "And that's it. But the bottom line is be positive. It's very easy to be negative. So it's really not whether your glass is half full or half empty, but it's an understanding that it could be refilled at any time. So that's what I would say."
+    },
+    {
+      "start": 2047,
+      "text": "On that note too, if any of our audience or someone wanted to reach out, whether it's a transitioning veteran or someone wanting to learn more about Robert Sarin. How should they reach you? So LinkedIn is a great way. I look at all the messages. You should be a message on LinkedIn."
+    },
+    {
+      "start": 2064,
+      "text": "If there's any corporations, money managers, private equity or private companies that would love to learn more about Robert Sarin, you just should reach out to me via LinkedIn. I'd love to schedule a call. I just love people. I think there's a lot of tremendous good folks."
+    },
+    {
+      "start": 2081,
+      "text": "I think at our core human beings, they all want the same thing. They want health for their family and friends, some financial security, and they want to leave some type of legacy. I think my job at Robert Sarin really is to just tell the story."
+    },
+    {
+      "start": 2098,
+      "text": "The platform is built. We've got a great team. We've got a great social mission. We just need to get out there and get the message out faster. But yeah, LinkedIn, just reach out to me via LinkedIn. And I'm happy to talk to anybody if I could be helpful."
+    },
+    {
+      "start": 2118,
+      "text": "Excellent. Mr. Rathjian, thank you again for joining us on the Approaching Infinity Podcast. This conversation has provided a wealth of experience, not just for me, but our audience as well. And I hope if we can just reach an influence, just even one transitioning veteran or anyone out there, I think we've definitely accomplished our mission here."
+    },
+    {
+      "start": 2139,
+      "text": "So once again, thank you for joining. Call me Brian. Mr. Raphchian left the ship in 1992. Call me Brian. Yes, please. Thank you so much for the time and keep up the great work. Approaching Infinity is a great podcast. I've learned a lot from listening to your other folks and hopefully I provided a little bit of value to somebody today."
+    },
+    {
+      "start": 2162,
+      "text": "Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes and feel free to reach out directly on LinkedIn @justinroubnerine on Instagram @JRLive7 or Twitter @justin_777_"
+    }
+  ]
+}

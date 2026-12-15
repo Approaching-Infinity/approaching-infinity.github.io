@@ -45,9 +45,13 @@ export function formatEpisodeTime(seconds: number) {
   return hours ? `${hours}:${String(minutes).padStart(2, '0')}:${remainder}` : `${minutes}:${remainder}`;
 }
 
-function excerpt(text: string, terms: string[]) {
+function excerpt(text: string, terms: string[], phrase: string) {
   const words = text.split(/\s+/);
-  const found = words.findIndex(word => terms.some(term => hasTerm(normalize(word), term)));
+  const normalized = words.map(normalize);
+  const sequence = phrase.split(' ');
+  const exact = normalized.findIndex((word, i) => word === sequence[0] &&
+    sequence.every((token, offset) => token === normalized[i + offset]));
+  const found = exact >= 0 ? exact : normalized.findIndex(word => terms.some(term => hasTerm(word, term)));
   const first = Math.max(0, found - 8);
   const last = Math.min(first + 28, words.length);
   return `${first ? '…' : ''}${words.slice(first, last).join(' ')}${last < words.length ? '…' : ''}`;
@@ -86,7 +90,7 @@ export function searchEpisodes(entries: ReturnType<typeof prepareEpisodeSearch>,
     return [{
       id: entry.id,
       score,
-      excerpt: best ? excerpt(best.text, terms) : '',
+      excerpt: best ? excerpt(best.text, terms, phrase) : '',
       start: best?.start,
     }];
   }).sort((a, b) => b.score - a.score);

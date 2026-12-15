@@ -1,0 +1,274 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/74089950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F74089950%2F727aec92d3594a153457144eec6272ab.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them."
+    },
+    {
+      "start": 16,
+      "text": "Now, here's your host, Justin Roopnarine. Welcome back to Approaching Infinity. The podcast will refocus on all things finance, innovation, and technology. I'm very pleased today to have a special guest, Ms. Patricia Lizarraga."
+    },
+    {
+      "start": 33,
+      "text": "She is the managing partner at Hypatia Capital, which is an asset management firm focused on female CEOs and investors. She is also the founder and advisor of the Hypatia Women's CEO Index, as well as its ETF. Finally, she is an MBA from Harvard Business School, as well as a bachelor's of arts from Yale."
+    },
+    {
+      "start": 53,
+      "text": "Patricia, welcome to the show. Anything I missed? No, but thank you for having us. We're really excited to be here today. Of course, thanks. So, I originally found out about Hypatia Capital just through my own internal research of just funds that were doing unique things. And you, you know, after reaching out a bit, Patricia graciously agreed to be on the show."
+    },
+    {
+      "start": 73,
+      "text": "And I'm glad we can have respect about a few things. So, on that note, to kind of start off, we kind of want to get, or the audience like to get a sense of the journey, the hero's journey. So, can you speak to kind of how things started out for you? Yeah, well, I've been in finance. I was very lucky when I was in college."
+    },
+    {
+      "start": 90,
+      "text": "I had, as a professor, I had David Swenson, who became the godfather of asset management. And he had just gotten to Yale as the chief investment officer and actually taught a survey class to undergraduates."
+    },
+    {
+      "start": 106,
+      "text": "And he was so fascinating and interesting and funny. And I would sit with my roommates in the front row of his lecture every single class. And he really inspired us to all enter the world of finance. I hadn't really thought of it before my junior year in college."
+    },
+    {
+      "start": 125,
+      "text": "And so I did start out in Wall Street right after college and also after Harvard Business School and stayed in Wall Street because I love the M&A and private equity world. It's so dynamic, exciting, intellectually challenging people business."
+    },
+    {
+      "start": 143,
+      "text": "It just hits a lot of amazing professional development opportunities. But as I became more senior, as well documented by many, many research studies and experiences, it just became very male. And I was starting to notice that and feel constrained by it. And then I had a couple of female clients."
+    },
+    {
+      "start": 170,
+      "text": "One of them, I remember so well, Gilbert Vau, she had been the chief operating officer of Jimmy Goldsmith and was buying companies in Argentina. And she was so smart. And so her business acumen was just incredible. And I said, wow, I would love to have more female clients. I would love more exposure to female CEOs."
+    },
+    {
+      "start": 189,
+      "text": "And that set me on a journey of trying to figure out how could I build a company or build a professional experience that was more balanced in terms of having both women and male clients. So that's how I ended up founding Hypatia Capital. And that, through the years, developed into really wanting to invest more and more in a portfolio that was balanced from a gender perspective at the top."
+    },
+    {
+      "start": 215,
+      "text": "And that's really actually impossible to do in either the public or private markets right now. And in the public markets, really the only way you can do it is through the Hypatia WCO, which we launched in January of this year, the ETF."
+    },
+    {
+      "start": 233,
+      "text": "So I wanted to do it. So if you want it, sometimes you have to build it. Oh, no, that's excellent. I like that. If you want it, you have to build it. So that's great. So starting up on Wall Street, finding out working your way, predominantly male industry, and then you kind of figure out a way working with female clients, found this niche and then basically ran with it because it's something you were passionate about. And I see it has scaled into Hypatia Capital, the ETF, etc."
+    },
+    {
+      "start": 263,
+      "text": "What do you think were the other challenges, you know, if there were any that you kind of faced along this journey, you know, whether it be starting out? The challenges are whenever you're trying to do something new, it carries risk. And the financial services industry is really all about mitigating risk."
+    },
+    {
+      "start": 283,
+      "text": "Risk mitigation is a huge component of the financial services industry. So to start anything new in an independent basis is very difficult because it's very hard to get people on board with your project due to the risk involved. And so for us, still the biggest challenge is to get investors to commit large pools of capital to investing in women."
+    },
+    {
+      "start": 313,
+      "text": "For example, just recently we were speaking to a small insurance company and at first they seemed very excited about it and we wanted to put a large seed or an anchor, anchor commitment to the WCO ETF and ultimately we're still talking to them because they wanted to hear more about what's the impact of what you're doing."
+    },
+    {
+      "start": 339,
+      "text": "So women investors and investment opportunities about investing in women are often asked to really check a lot more boxes than a normal opportunity is asked to check because investors don't always see that investing in women and leadership itself is impactful."
+    },
+    {
+      "start": 365,
+      "text": "But it is because I would ask you and I'm not going to ask you to answer it, but I would like you to name five women CEOs of publicly traded companies that are worth at least $100 billion."
+    },
+    {
+      "start": 381,
+      "text": "And my guess is you might not have them at top of mind. Lisa's who's coming up Walgreens is Karen. I think the counterpart that's the US Karen when she is, but no, you're correct."
+    },
+    {
+      "start": 401,
+      "text": "And what about you know what about Safra cats at Oracle. Oh, yeah. We have Carol to me at UPS, and we can go on and on we have 130 women who run publicly traded companies in the United States over 500 million market cap, and most people can't name five."
+    },
+    {
+      "start": 421,
+      "text": "And so the impact of investing in the WCO ETF is to make people aware that they're actually women leading public companies in every single industry. And that's something that we think is impactful to girls. So that's that's a big challenge."
+    },
+    {
+      "start": 439,
+      "text": "No, that is after kind of outlining like outlining it like that presenting that example, it really does change, I guess, help change perspective, it really is an issue that should be focused upon more. As far as scaling it to yeah that that would be a massive challenge and if I'm drunk from my own experiences to you know, when I first started off we were trying to raise ETF supporting veteran conferences and it was that similar kind of issues like how do we kind of raise awareness for these issues"
+    },
+    {
+      "start": 471,
+      "text": "and it's a problem that I don't know if it's been fully solved as you could probably see but regardless though I've seen that you know that the stories of the Indus and the ETF it has had impact upon the market. It's truly inspirational for up and coming women entrepreneurs CEOs just anyone who wants to even join the field. So it's inspirational to have it exist, but it's not inspirational to have it have so few assets under management."
+    },
+    {
+      "start": 504,
+      "text": "And that's where inspiration ETF struggle because unless it's a virtue, it's a cycle where the institutions won't put small ETFs on their platforms, because they say it's risky."
+    },
+    {
+      "start": 522,
+      "text": "Right. Again, we're talking about risk mitigation. What's the risk mitigation of a new ETF. They say liquidity. Well, the ETFs are as liquid as their underlying securities. So our underlying securities are $500 million market cap companies are not that a liquid. Furthermore, our lead market maker Citadel, I think is a leader in the space. Right. So we think that that risk is mitigated, but not to the Merrill Lynch's of the world, apparently. Second of"
+    },
+    {
+      "start": 556,
+      "text": "all, they talk about, um, you know, the bid ask spread. Yes. It is going to be wider if there's less demand and trading, but the bid ask spread again is not that wide because these are publicly traded securities with over $500 million market cap."
+    },
+    {
+      "start": 582,
+      "text": "So if you don't mind me getting your perspective on that outside of getting like institutional players because you've made the case, you know, there is liquidity. These are reputable companies. It's well managed. How else could, uh, I guess awareness be raised and how else can we drive more investments into these? So say you're, you're normal, uh, John Doe ghost financial advisor and say, Hey, I want to invest in women led causes, women led, uh, ETFs. How could I do that? Would this show up to them or are you purely looking at institutions from a investment perspective?"
+    },
+    {
+      "start": 614,
+      "text": "Absolutely not. We're looking at people and individuals would be the ones who would go to their advisor at Merrill Lynch and say, I'd like to invest in, it would probably be Jane Doe that went to her advisor at Merrill Lynch and said, can I buy, I'd like to buy some, uh, an ETF. I've heard there's an ETF that invests in all women's CEOs. And unfortunately at Merrill Lynch, they would have to say, I'm sorry, we will not sell that security."
+    },
+    {
+      "start": 640,
+      "text": "It's too risky. And I have it in writing from Merrill Lynch. Most other platforms will accept what's called an unsolicited trade. Right? So if you have more family, JP Morgan, Goldman Sachs, they'll say, okay, I can buy it for you, but they can't recommend it for you to you. But I think, I think I would, you know, I would love to be able to convince more high net worth women to invest in the WCO ETF, because the question is, do we believe in equality?"
+    },
+    {
+      "start": 676,
+      "text": "And if we believe in equality, why is our portfolio 90% male CEOs 95 in some cases, then it's in our power to easily change that to a much more balanced number."
+    },
+    {
+      "start": 695,
+      "text": "And that is the message that we would love to get out. But again, we're a small company, we reach maybe 20,000 people on LinkedIn. See, I see the predicament here. I noticed on the efforts of kind of scaling and raising awareness, the WCO Indus or ETF was nominated by ETFs that will work for the up and coming ETF."
+    },
+    {
+      "start": 722,
+      "text": "Could you explain that a little bit and maybe touch on, hey, would going down this avenue of maybe being noticed by other larger firms help raise awareness or there are some other paths that up and coming ETFs could focus on to maybe raise awareness or garner additional capital?"
+    },
+    {
+      "start": 738,
+      "text": "Sure. So ETF.com has been incredibly supportive as has the industry as has Bloomberg, Vetify, you name it, Fox News, CNBC, everybody's interviewed us. Everybody's given us the space to get the word out there. And that's something that we're deeply appreciative and obviously ETF.com thought as a new thematic, it was really different than what has been proposed as gender lens alternatives."
+    },
+    {
+      "start": 766,
+      "text": "And so they did put us up for the prize. And yes, we use that to this date. It's still 2023. And we're telling everybody we were off right from the gate where we've been given this accolade by the industry because what we're doing has never been tried before."
+    },
+    {
+      "start": 783,
+      "text": "And we definitely have continued to tell people that that is something that we were honored with at the beginning of this year. But one's investments are a thought process."
+    },
+    {
+      "start": 799,
+      "text": "And so people have to hear about us, then they have to get to know us and they have to follow us and ultimately maybe make an investment. And so that's a process. And we understand that, that it's a process. And we're working through educating the market on what we're doing and why we're doing it and what we think the impact is."
+    },
+    {
+      "start": 820,
+      "text": "We just need to get more exposure. I see. Now, thank you for walking us through the current challenges and proposed solutions. And hopefully, I'm sure you're doing great work there. And in the future, more and more firms will start to take notice. And I'm sure, hopefully by the time, what is that?"
+    },
+    {
+      "start": 840,
+      "text": "No, honestly, it should be as soon as possible because these are the one of the causes I kind of stand by as well that equality, whether it be through veterans, whether it be through women's minorities, it should be something that resonates with the market and throughout the greater, I guess, our culture."
+    },
+    {
+      "start": 856,
+      "text": "But I don't want to go off on a tangent for myself. On another kind of, well, related note, some of the audience was curious about how you weight certain companies in the ETF. Could you kind of detail that process outside of there being women CEOs?"
+    },
+    {
+      "start": 875,
+      "text": "Maybe a little bit more technical details of how did you allocate to certain companies within the ETF? Sure. So what we're trying to do is isolate the female factor, right? If we say that women CEOs will outperform, and that is our investment thesis, and why will women outperform because it's harder for them to get to the top."
+    },
+    {
+      "start": 897,
+      "text": "Therefore the ones that do have to have something special. So when we set out to create an algorithm that would isolate the female factor, we started thinking about what factors we could exclude. And the way we could exclude, there were two main ones that we thought about."
+    },
+    {
+      "start": 914,
+      "text": "One was size, and one was industry, right? So if you look at size and you look at, I mean, you may have been following what's happening with triple Q, the NASDAQ 100, and the incredible growth of the text ox this year, or I guess making up space, what we need to do is not make it about size."
+    },
+    {
+      "start": 936,
+      "text": "So we would equally weight it. But in addition to that, we needed it to be industry neutral. So as you can imagine, if you read the news or the follow industry, there's more women CEOs in consumer discretionary, consumer staples, healthcare, pharma, bio than there are female CEOs in technology and industrials, financials."
+    },
+    {
+      "start": 969,
+      "text": "So in order to isolate the female factor, we needed to make it industry neutral. So the first thing is we made it equally weighted and then saw which index it correlated most closely to. So that ended up being the small cap index. So we picked a small cap index and we picked the Wilshire small cap index because Wilshire is our index calculator."
+    },
+    {
+      "start": 992,
+      "text": "So it is industry neutral to the Wilshire small cap index. And what that means is, for example, let's say Wilshire was 6% energy, but only 3% of our CEOs are energy."
+    },
+    {
+      "start": 1009,
+      "text": "We would have to overweight our energy stocks. And in the same way, if you look at consumer where we have more CEOs, let's say it's a 10% weight, but we have 20 CEOs, we would have to underweight those stocks in order that the aggregate investment in the industry was equal to the benchmark, which by definition is 96% men, right?"
+    },
+    {
+      "start": 1039,
+      "text": "So we were isolating the female factor by removing both size and industry as a factor. I understand. Just some questions on the note too."
+    },
+    {
+      "start": 1058,
+      "text": "Let's say, I'm assuming the ETF rebalances, if there is ever a change of CEO from a male to, or sorry, from a female to a male, would that security be removed or kind of how does the rebalancing work?"
+    },
+    {
+      "start": 1075,
+      "text": "Sure. So first of all, we're an active stock. We are an active trade in ETF. And why? Because we rebalance on a monthly basis. So if a company has a female CEO and there's a change during the month, at the end of the month, we will sell the stock."
+    },
+    {
+      "start": 1094,
+      "text": "Because again, we are trying to isolate the female factor. So we buy a stock when the woman becomes CEO and we sell the stock when the woman stops being CEO. And then we rebalance it for that isolating female factor that I mentioned. It needs to be industry neutral and it has to be equally balanced."
+    },
+    {
+      "start": 1114,
+      "text": "Okay. So very industry neutral and size. Those are the main focuses. So to recap, correct me if I'm going straight. The women factor will be made up of two components, mainly the size. So irregardless of size and irregardless of the industry."
+    },
+    {
+      "start": 1131,
+      "text": "So then that kind of leads me into my thought processes. Like, all right, taking out those, would you allocate more to better performing? Like so right now, for example, the let's go with AMD. Probably not."
+    },
+    {
+      "start": 1147,
+      "text": "I guess it's still trading quite well above your average small cap. So would you wait more towards them just because they're performing better? If you know you're still industry agnostic, you're still investing in every sector equally, but you're kind of just investing more into the better performers or is it performance how is performance taking?"
+    },
+    {
+      "start": 1169,
+      "text": "So how is performance? So there right now we started with those two factors and we're studying additional factors that could further isolate the female factor. And so when you look at factors, one of the factors that we're looking at is momentum, right?"
+    },
+    {
+      "start": 1186,
+      "text": "Because we're not solving, we're not eliminating momentum as a factor. And so we are considering adding that to our methodology potentially because it's a factor. Right? If you say a well performing stock or a stock with characteristics A, B or C, then you would be saying, you know, the quiet, whenever we look at these different potential isolating factors, we have to consider whether or not that's further isolating the female factor"
+    },
+    {
+      "start": 1222,
+      "text": "or not. Right? We are trying, that is what we're always trying to do. I understand. Perfect. All right. That's very well explained. Thank you for giving myself and the audience a deep dive into how exactly the ETF works, kind of the formulas behind it."
+    },
+    {
+      "start": 1238,
+      "text": "This mission, kind of, I guess the final part, I think you touched on this one earlier, the top four, but where do you see WCO or any of the other securities ETFs you manage going in the future? Just continuing to scale. What do you kind of see the future?"
+    },
+    {
+      "start": 1255,
+      "text": "Yes. So our focus is definitely on the WCO ETF. We want to get to this to scale and we are focused on our network, which is primarily the executive women network and we hope to convert more of that network as they get to know us."
+    },
+    {
+      "start": 1271,
+      "text": "These are, for the most part, very successful professionals and they're getting to know this product and more and more adopting it. But we also want to be inspirational to young women. There is a wealth gap. There's a gender wealth gap in the United States."
+    },
+    {
+      "start": 1287,
+      "text": "It's 30%. The AARP has studied this. Women retire with 70% of the assets that men do. And how can we inspire young women to start earlier?"
+    },
+    {
+      "start": 1303,
+      "text": "And so that's what we're embarking on later on this year. You may have seen that we have recently signed a partnership where we're an official ETF of USA Softball. USA Softball has over a million. Congratulations. Thank you. And so what we want to do there is our agreement, you know, what part of that agreement involves is educational motivational and educational and actionable programs for youth to be more invested in their retirement earlier on."
+    },
+    {
+      "start": 1334,
+      "text": "And our programs are designed and we want young men to be invested as well. But as you may be aware, you may read the research, young men are socialized different than young women when it comes to money. So what we're trying to do is create a program that's very appropriate for young women and things that they will, will latch onto."
+    },
+    {
+      "start": 1355,
+      "text": "So we'll be, we'll be launching that later this fall. Wow, that's incredible. And it will truly definitely be something to help the cause, the values you stand for and to truly leave a legacy or at least a model that others can follow and maybe join on to."
+    },
+    {
+      "start": 1373,
+      "text": "I think my final topic was you know, you wrote us a valuable advice kind of for our audience regardless of topic, but right there that was something incredible. And if you have any additional advice or topic you want to touch on, feel free to take the floor now, but otherwise we can end it on that."
+    },
+    {
+      "start": 1392,
+      "text": "That was incredible as well. We are so excited about the High Patient Invest Challenge. We think it's going to revolutionize the way young women think about their retirement, the way they start taking advantage of those tax-advantaged Roth IRAs early on, because the truth is your superpower when you're young is compounding."
+    },
+    {
+      "start": 1415,
+      "text": "And you use it or you lose it. And we know that girls are socialized for better or for worse, probably for worse, to all of the rules be perfect, you know, dot your I's, cross your T's, have beautiful handwriting, invest early."
+    },
+    {
+      "start": 1440,
+      "text": "Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes and feel free to reach out directly on LinkedIn @justinrubnerine on Instagram @JRLive7 or Twitter @justin_777_"
+    }
+  ]
+}

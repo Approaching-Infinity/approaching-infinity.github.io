@@ -9,7 +9,7 @@ const episodes = defineCollection({
     title: z.string(),
     episodeNumber: z.number(),
     guest: z.string().optional(),
-    // Curated from approved show notes; never inferred by the feed sync.
+    // Reviewed questions take precedence over feed-derived listening cues.
     listenerQuestion: z.string().trim().min(10).max(140).optional(),
     listenerSummary: z.string().trim().min(10).max(160).optional(),
     episodeVisuals: z.array(z.object({

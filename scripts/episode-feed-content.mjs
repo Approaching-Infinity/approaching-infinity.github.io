@@ -37,5 +37,5 @@ export function episodeNotes(html) {
   const subject = sentences.find(line => !/^(?:In (?:this|the) episode|Welcome to|Join us|This (?:week|episode))\b/i.test(line)) ?? sentences[0] ?? '';
   const limit = 155;
   const summary = subject.length > limit ? subject.slice(0, limit).replace(/\s+\S*$/, '').trimEnd() + '…' : subject;
-  return { html: notes.html.trim(), text: tidy(editorialText), summary };
+  return { html: notes.html.trim(), text: tidy(editorialText), summary, sentences };
 }

@@ -1,0 +1,350 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/69691361/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F69691361%2F761cfa4393d2542a4da662d4f323c8e8.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now here's your host Justin Roopnarine. Hey thank you again you guys for joining. I know it's been a while but yeah today I'm excited to bring on someone who I really truly consider a friend and someone who's helped me along"
+    },
+    {
+      "start": 34,
+      "text": "my journey and today we're focusing a little bit on the finance and innovation side so hopefully for all listeners tuning in you get a little nugget to take away so without further ado I want to introduce Giulio Sartori. He is a great friend of mine. He has traveled across the world working in numerous financial roles. He has founded several companies, is truly inspiration. At his current project, he is a founder and partner at Globify Bank. So I brought him on today to talk us through a little bit of that and just to hear a story. So without further ado,"
+    },
+    {
+      "start": 70,
+      "text": "Giulio, thank you for joining. Thank you, Justin, for hosting me and all of you listeners listening to us today, tonight here in Manhattan, 325 Fifth Avenue. So today is not about my journey and the Globify bank, but about your journey as a youngster and entrepreneurs willing to make a difference in the world. Probably our listeners are successful owners. I can imagine they are opening SMIs, having strong interest in the financial industry and as well entrepreneurship. So I welcome"
+    },
+    {
+      "start": 106,
+      "text": "you all to listen our podcast. Thank you Justin. Of course. Yes, Noah. Several listeners. Yeah, this podcast itself has been great. We've had meetups in New York occasionally and a lot of people come just from the finance industry itself and just other engineers that we've met. So I'm sure we'll have some great topics to talk about today. So I know you didn't want to focus too much on yourself, but just if you could just a quick little spiel. You know, a little bit of background. Anything besides that I didn't mention before"
+    },
+    {
+      "start": 138,
+      "text": "that you'd be interested in sharing. Of course. Of course. So let me introduce me briefly. So I always been challenged since I finished my high school. In Italy, I'm originally Italian. My family was in the industrial, so different background and financials. And my mindset since early beginning was open to new challenges and cultures and communities."
+    },
+    {
+      "start": 162,
+      "text": "Having my family, bringing me to Switzerland because of private banking. China and the US since when I was a young kid. So I learned multiple languages. I went through different situations and schools and people. In Spain, Germany and London, I met my wife from Kiev, which is a strong and unique personality. She helped me out in the most daunting challenging situations I've faced in my life. So since I kid, I was a great"
+    },
+    {
+      "start": 196,
+      "text": "entrepreneur, you know, trying to sell things, getting careers, what can work online. And especially in investment world, pick up my interest and the money game always appeal me. Yeah, that's that's truly incredible. Like me personally, it's like, you know, having that experience of traveling the world, you know, being raised in Italy, going to Switzerland, by the way, beautiful country I visited recently. It's great there. But no, that's incredible."
+    },
+    {
+      "start": 223,
+      "text": "Just to hear your perspective and how your travels and various ventures and jobs around the world have changed. It's a wealth of knowledge truly. And I do want to touch on, I'm sure your current venture itself. The Globify Bank. First of all banking to me. It's a you know, I understand a bank but I don't understand inter workings of it. How is it actually found?"
+    },
+    {
+      "start": 253,
+      "text": "It don't know. But if you can, you know, I'm sure a lot of our listeners are curious. You know, starting Globify Bank, right? How exactly does one start? Why did you? How did you starting a bank for us. Yeah. And then what could some of our listeners take away if they wanted to maybe pursue a similar journey or have just general questions about banking?"
+    },
+    {
+      "start": 278,
+      "text": "Absolutely. Thank you, Justin. So five years ago, 10 years ago, I never thought I would have made this journey, which is quite challenging, I have to say, especially today, during this troublesome international environment in the banking industry."
+    },
+    {
+      "start": 295,
+      "text": "Everything started during the COVID outbreak. I have been approached by a great friend of mine in Zurich in our office and he's a managing director of a great consulting firm. And he was chatting with me about the great challenges and opportunities of this great economic shift and what will be next. Okay, so we analyzed the market and different industries trying to understand what could work out and how we could benefit out of this situation. COVID."
+    },
+    {
+      "start": 325,
+      "text": "Okay. And by the end of the week, we definitely decided we want to disrupt the country, renowned for Swiss banks, with a new bank. So it was a, as you can imagine. In Switzerland, as a young boy, I got to know the in and out of the business. I got connected with all the asset protection managers, banking lawyers, private bankers, and as well abroad in London, India and China. So it was a fun experience all over the world because I"
+    },
+    {
+      "start": 358,
+      "text": "get to know at dinner, you know, how these people think, what they're looking for, how they strategize into a client diversification asset protection portfolio. We discuss about unique investment strategies and how to safely grow the portfolio. So essentially Swiss banking and now I speak as a user because I want to connect with all of you user guys not bankers at all."
+    },
+    {
+      "start": 387,
+      "text": "So this journey, this topic is just about you today. So Swiss banking it's all about asset protection, diversification and privacy. In Switzerland unfortunately we realized there is a quite huge technology gap. So the COVID at that time tested people resilience, psychology, but also political, economical trade systems were challenged. Institutions employing better practices, AI, digital technologies,"
+    },
+    {
+      "start": 421,
+      "text": "and the ones who are truly customer obsessed were able to leap into the future. And there more profits, less employees turnover, more customer satisfaction and less churns, happier customers connected with the employees of a company. Okay so Switzerland because of its history tuning to let's say 200 years ago in the past shows how a fixed mindset is a pros when it comes to safe policies but also cons because it goes"
+    },
+    {
+      "start": 460,
+      "text": "against innovation. Which is like stuck in certain ways more or less. Totally correct. So in the past, basically Switzerland was mostly concerned about hiding the assets of wealth individuals since we are in the outbreak of the Nazi regime. So this turned into tax evasion unfortunately for multiple countries including the US. And this is what we call the bad banking legacy. And that's why some investors ask us why we don't consider to acquire an existing"
+    },
+    {
+      "start": 498,
+      "text": "bank. And the answer is because we acquire the ledgers, we acquire the history. And unfortunately in Swiss banking, sometimes it's a bit done. And we aim to start off of the shelves. Okay, so as a new brand entity. Today, Switzerland, fortunately, is transitioning into a new situation where there is more transparency, responsibility, and accountability. As the industry is demanding for these qualities and since the fact of the situation has pretty much changed okay so there is full disclosure between the"
+    },
+    {
+      "start": 534,
+      "text": "FEMA, the Financial Regulatory and the ECC okay so it's our task and duty to be fully compliant okay when it comes to Swiss banking it's always about what I call the major triangle to be successful. So one is technology. Switzerland and Swiss banks have been unfortunately a sort of lagers in the industry. We've obsolete outdated multi-layer monolithic IT systems. And since the inception of"
+    },
+    {
+      "start": 569,
+      "text": "history of OBS, the Swiss and major Swiss banks, innovation has been a constant problem. Okay. In the system, we are very costly to maintain in Iran. Okay. Okay. And the second tip of the triangle is very regulatory. So it's important to remember that we are not a software house company. We are full certified bank, okay, with a crypto license as well. The third point is always the budget."
+    },
+    {
+      "start": 599,
+      "text": "So even as a bank, we have investors relations, and we always have to keep in mind where do we target the highest customer's pain points for you as a user. So by investing less money in marketing budgets and attracting more audiences."
+    },
+    {
+      "start": 622,
+      "text": "Yeah, no, that's a great summary. I want to touch on a few points too, because incredible. But going back to, you know, I know you wanted to leave some inputs and advice for the you know, up and coming professionals or maybe some people. So going back a bit earlier to when you started, you mentioned you met with several professionals, managing directors and whatnot."
+    },
+    {
+      "start": 645,
+      "text": "Do you have any, I guess words of wisdom or you know, something that just stuck with you that you maybe want to impart to the audience or some young listeners as well? Sure. If anything comes to mind. So as a young individual, they will always sort of say, look upon you. So they will challenge your ideas. You will be constantly challenging, improving what you're saying, what you're trying to achieve and accomplish. And until you don't make it,"
+    },
+    {
+      "start": 677,
+      "text": "you're just a visionary. So it's up to you to disprove the system, disprove the status quo of the industry and you need to be very bold. You need to be very consistent, persistent. And at the end, your mission and values and your end achievement. So this company has to be your life mission because sometimes it might take months, years to get to the point where you consider yourself successful. You know, I wholeheartedly agree with that statement."
+    },
+    {
+      "start": 708,
+      "text": "A lot of people have ideas, but it really takes a special person to truly find their passion and then make that their life's goal. And hey, I will not stop till I accomplish this and really just have the persistence, like you said, to just finish this today. - No, sometimes it's very cool. - Sometimes it's very cool."
+    },
+    {
+      "start": 726,
+      "text": "So you have to be a small fish, you know? - Oh, man, we know. But no, one day. Actually, on that point too, why don't we talk about some of the challenges. If you had to maybe pick out certain challenges or obstacles you'd overcome, I'm sure some of the audience members would like to know what particular things did you face on this journey? Anything interesting of note? And then how did you overcome it?"
+    },
+    {
+      "start": 754,
+      "text": "Absolutely. So I'm a great fan and reader of biographies. And I enjoy reading about different startups from the Silicon Valley to German ones. I like to engage in the histories of the Rochas, the Oppenheimer, the big good families, you know, that today are leading the planet."
+    },
+    {
+      "start": 778,
+      "text": "And one of the most, one of the most, I would say, challenging stories I like always to tell is the one of RMB. So every great startup is and the most successful one are starting up during difficult times, okay. So it's never ideal but during crisis there is always opportunity, abundance of cheaper labor and things change faster, okay. So war is one classic example, faster innovation, more investments, for example during COVID period in AI which eventually is"
+    },
+    {
+      "start": 812,
+      "text": "unfortunately rocketeering and defense space. So DOD department contracts. The bus goes up slowly on the hill when there is economic rule but they fly fast down from the window when there is economic recession. So take RMB again."
+    },
+    {
+      "start": 829,
+      "text": "There was a peak in demand in San Francisco, rentals and people were impacted financially by the crisis in 2008 and they were looking for a quick easy and affordable accommodation. And these guys came up with the idea, let's use technology to make it easier, faster, you know. And our Swiss bank is exactly following the same mission."
+    },
+    {
+      "start": 854,
+      "text": "So making it more easier and accessible for hosting international individuals in our bank account with less demanding onboarding financial bar, you know. So not anymore a million, a million plus, but 200K for Americans and 15 to 20K USD for emerging markets."
+    },
+    {
+      "start": 880,
+      "text": "Yeah, that's really good to hear. I mean, breaking it down to, you know, when I think of Swiss francs, like you said before, I think of trust and privacy, but you know, the fact that you're aiming to kind of break, well, not, I guess modernize it, so to say, with, you know, the crypto license and the various other avenues you're going down. So that's pretty Incredible as well. Let me tell you this about challenges, Justin. So, building a bank means to build technology systems, integrations, finding literally the smartest"
+    },
+    {
+      "start": 913,
+      "text": "people coming from finance, so portfolio managers, former bankers, you need to buy their soul, okay, because these people cost a lot. I mean, their time cost a lot. They are already successful. So basically, you're convincing them to transition into a new venture, which eventually is a startup. And just before opening doors to customers, it might take years, as we mentioned. Just a licensed integration process takes nine months to be fully integrated, ready to go to market. It takes one year from the time you have the full funds in place."
+    },
+    {
+      "start": 949,
+      "text": "And the most important thing, as you know, is timing in any business. Okay. So today we think timing has really changed. Five to ten years ago, new banks were fully funded, okay, hitting large financing funds. So FinTech funds were eager to drop hard money, you know, no matter what in new banks. So we have a lot of examples from UK, Monsoon Revolut in China, WeChat, a new bank from Latin America in Italy,"
+    },
+    {
+      "start": 982,
+      "text": "Fineco Bank digitalizing the private banking. There are a lot of FinTech players in the Swiss market, which unfortunately are not profitable because by being a FinTech player, you are very much restricted by the financial regulator of what you can really do. So you can just play around the payment system ecosystem, which unfortunately doesn't really bring you much profits because it has to be cheaper and faster. Our model is very smart because combined"
+    },
+    {
+      "start": 1017,
+      "text": "the fact of saving and giving you a chance or having your assets more diversified, more protected and of course you will pay for that and you will be happy to pay for that you know. We have also some cases like Revolut from UK that prosper during the right Timing in which new banks were expanding fast, but they might have problems of AML and QAC So as you might know as a bank you need always to be responsible, okay?"
+    },
+    {
+      "start": 1052,
+      "text": "So Credit Suisse is another bad banking example where customers essentially lost faith not in the Swiss system but in the in the reputability of the bank itself, you know? So the concept of banking exchange as well. In Russia, you have Tinkov and AlphaBank. In Ukraine, Mon and Private Bank showing us as a smart players that a bank is just a brokerage platform. So you can buy your vacation that fits your pockets, you can buy"
+    },
+    {
+      "start": 1084,
+      "text": "your train ticket, and eventually the bank can pass all your financial journey and your fun life. Let's start to saying this way. And our ultimate mission eventually is Viswan. So create a model that encompasses well social media banking. It's a very quite new interesting concept, where we connect better people and better businesses, making sure we can exchange valuable information. So our target customers is people like you working hard building a business willing to diversify"
+    },
+    {
+      "start": 1121,
+      "text": "from 5% to 10% in their Swiss bank account and making sure that if there is any political, geopolitical, turmoil, financial crisis, pandemic, high debt on GDP, inflationary environment, you just can benefit as if you did an anti-security investment."
+    },
+    {
+      "start": 1143,
+      "text": "Yeah, no, that's excellent to hear. I just want to touch on an earlier point now that I think about it at a meetup. Someone asked me kind of how do I get certain members on my team? And you know, like you mentioned earlier, you have to, you know, get them wholeheartedly involved. You have to buy, you know, so to say their soul into it. So if you don't mind sharing, like how did you get, I guess, a partner of yours, someone to join a near endeavor? Like what would, or what would someone have to do to get them to join their team? You know, industry agnostic,"
+    },
+    {
+      "start": 1176,
+      "text": "you know, if I want someone to join my fund or I want someone to join my startup, you know, is it equity? Is it debt? Is it, you know, how did you do it? If, if that happens. Sure. Yeah. So moving against all the years, my greatest luck was to find the right HR, stat hunting. It's the managing director of, obviously, one of the greatest stat hunting companies is Robert Walters. It's a listed company. And there is an international pool of talent. So my first concern and"
+    },
+    {
+      "start": 1212,
+      "text": "priority was to target people that are very dynamic thinking out of the box, very resourceful with an inner driven mission. And, and this guy really helped me a lot. So he built he was the first to believe in my mission, because I realized I needed really the best talent and I bought him in with equity. So I gave him a tiny share of equity in this bank. Okay. And he's constantly helping us out in finding"
+    },
+    {
+      "start": 1244,
+      "text": "the right individuals, you know. So that was a major milestone because it's all about people in a startup, you know. And investors will be always challenging that part. So we have a member from Goldman Sachs, another one from Euronext. So major financial companies, you know, and not always necessarily linked with banking."
+    },
+    {
+      "start": 1272,
+      "text": "Yeah, well, now that I'm sure there'll be various for the audience and myself too. You know, kind of also touching on, you know, how you said you kind of the bank kind of came out of the pandemic and you really find a lot of people from there. I know current market conditions, especially with, you know, Credit Suisse, and just, at least in the US, things are a little bit turmoil, you know, there's quite a bit of turmoil. Where would you say, you know, how is your bank handling this right now? Or how are you handling the current times? And where do you kind of see the bank's path in the future? Or painting"
+    },
+    {
+      "start": 1308,
+      "text": "that out? So how would you address current market conditions and maybe future market conditions in this time? Absolutely. So every time there is an international geopolitical shift. So Switzerland is always the best destination on the top list of priorities of wealth managers, asset planners, asset protection managers, banking lawyers. And unfortunately, until today, Swiss banking"
+    },
+    {
+      "start": 1340,
+      "text": "has always been a privilege of the Ultra High Net Dwarf individuals, okay, and the High Net Dwarfy ones. So those people from let's say 5 to 10 million plus in net worth, okay, which have an excess of cash from 1 to 3 million and they say, okay, this Swiss bank account is my destination. Okay. So what we have been assisting recently, it's a strong turmoil."
+    },
+    {
+      "start": 1373,
+      "text": "So if you read probably the books of Ray Dalios and other major hedge fund managers, you can see that history is always repeating again and again and again. So I can assure you, and this is not a prediction, but I can guarantee to you that in the next five, 10, 20, 30 years. We will assist for sure to another pandemic, to another trade or military war and inflationary crisis, civil and political unrest. We see now with Turcai what is happening."
+    },
+    {
+      "start": 1406,
+      "text": "They block exchanges for five days because of a new presidential elections. We see what is happening in China. 200 million middle class Chinese are fleeing with families, with children living their schools, their homes, their cultures. They are living to California, US, Europe, Switzerland, Singapore. So this year, because of the escape of wealth from China, in Singapore, we expect from 200 to 300 new family offices opening doors in Singapore."
+    },
+    {
+      "start": 1444,
+      "text": "So the amount of wealth is in the range of hundreds of billions. Nobody can really quantify it. And Swiss banking is on the top list of these, you know, because when people are looking for safety, they go into Swiss banking, you know, because Switzerland is a country that is militarily neutral, so virtually never had the war. During the Hitler period there was a plan to invade Switzerland from Benaziz, but we couldn't successfully put it on even on paper, you know,"
+    },
+    {
+      "start": 1482,
+      "text": "because it's a major plan surrounded by mountains and they just have few entry points. So this is to say that if you're worried about the future and probably, I wouldn't tell you to be worried about the future, but to take preventive measures, OK?"
+    },
+    {
+      "start": 1500,
+      "text": "But doesn't put all your ex in one basket and successfully allow you to create generational wealth for yourself, for your partner, for your children, OK? The Swiss bank account is also a great measure against civil lawsuits. It's a great shield separating private assets from the business corporate assets."
+    },
+    {
+      "start": 1532,
+      "text": "Oh, yeah, that's incredible. I didn't know some of those things myself even before the show, before I met you, I started researching a lot of it. It was incredible, some of the stuff that... Not only, I want to tell you this, Justin. So in the US alone, you see everybody is telling, \"Oh, Swiss US banks are very safe because every account is FDIC short.\" So today I was speaking with a manager in Wells Fargo and we had a nice laugh because they told him, you know, 18 trillion of wealth of American consumer is in US boards, but only 200 billion"
+    },
+    {
+      "start": 1572,
+      "text": "is FDIC insured. And what is this fund? It's a treasury fund financed by taxpayers. So 2008, AIG and all the big scandals with Lehman didn't teach much, you know, because it's going to happen exactly the same. As Ray Dalio is saying, now we are on the peak of the wealth of the society. We are already at stage five with the post-pandemic and it might be even a war, you know? So China now is taking aggressive eyes on Taiwan. We have"
+    },
+    {
+      "start": 1609,
+      "text": "North Korea and South Korea always on this tension line. Okay, we have US already on a trade war against China and we have a BRICS alliance. I would call it currency geopolitical alliance."
+    },
+    {
+      "start": 1627,
+      "text": "So China, India, Russia, Saudi, Middle East, we are buying Russian oil, we're planning to do it with different currencies than the USD. So essentially the stability of the US dollar is just two things."
+    },
+    {
+      "start": 1643,
+      "text": "One is political control and militarily control on foreign nations. Also when it comes to commodity exchange, OK, the oil. So this is a fun fact. I'm an American patriot, so I love U.S."
+    },
+    {
+      "start": 1662,
+      "text": "But I can tell you this. So all the oil pipes financed in Dubai and Abu Dhabi were financed essentially by Americans on a deal, on a trade deal. That U.S. government was sharing 50 percent of the revenues from these pipes, you know. So and when Osama bin Laden said no for the first time, we would like to break this agreement to continue on our own legs."
+    },
+    {
+      "start": 1693,
+      "text": "Then they call him a terrorist, you know. So that's a quite fun fact. And 63 percent of foreign U.S. reserve today is stored in foreign government votes. So if you undermine the principle, we're in foreign basket of currency, there are other currencies prevailing in the waiting while the US foreign currency decreases. Some people are talking about extension of the US dollar. I don't believe on that. I'm"
+    },
+    {
+      "start": 1729,
+      "text": "pretty much guarantee that the u.s dollar will be hardly inflation okay oh yeah no good yeah from being here we're feeling that inflation is um ever even though if our uh the core pc is going down slightly but i could tell everyday life you know things are just houses homes everything it's taken a bite and like you said with the geopolitical yeah you know even with the russia you can't russia you can't crisis uh you know the growing emergence of uh india and the uh you know china the uh challenging the emerging power of china challenging the established part of the u.s war"
+    },
+    {
+      "start": 1764,
+      "text": "this next phase of what what might come it's that and always interesting times just in um Justin, once you speak about inflation, you always have to watch at the CPI. So the price index."
+    },
+    {
+      "start": 1780,
+      "text": "So what do you put inside this basket? Do you put the food? Do you put the commodities, the gasoline? You will be pretty much surprised how national statistics are against your common logic."
+    },
+    {
+      "start": 1796,
+      "text": "It's incredible to see. Real fast, I want to touch on going back to Globify a little bit. I know it's meant for retail institutions. There's a few product lines in the work, but I guess if you had to summarize it, why should, in addition to what you said, maybe a one-liner, why should retail use Globify as their preferred bank solution? Why should institutions maybe? Would you like to go along that one?"
+    },
+    {
+      "start": 1832,
+      "text": "Absolutely. Myself and my team, we early on validated the pain points by speaking with asset protection managers. So the problem number one of their customer based clients was the high financing onboarding bar. So as we mentioned before 1.5 million plus only within ECC compliant banks because of the exchange relations between Switzerland and US. So until the 3 million bar I can tell you the Swiss"
+    },
+    {
+      "start": 1867,
+      "text": "Bank will be your worst enemy because of a fees. So if you really want to diversify your portfolio, you need to go on the 5 million plus because for every stock, every ETF, funds that you will buy, you will pay so much commission. The time required to get onboarded, as I probably mentioned to you when I was young, I was flying to Switzerland and we were having these lunches and dinners with private bankers. But today is no use. The world went mobile, you know. So you should get on board it from your sofa, you know, within a week. Not a"
+    },
+    {
+      "start": 1904,
+      "text": "month, not three months. Not being referred to have a privilege to get on board it. So yourself, from overnight you say, I want to open my Swiss bank account, you know, let's doing fast and quick functionality and technology. So we really bring one step forward, Swiss retail banking with checking accounts and flexibility of usage. Functionality is given for granted in the US, but unfortunately is not when it comes to Swiss banking. So my consulting"
+    },
+    {
+      "start": 1939,
+      "text": "always uses a metaphor of the old dialed phone compared to the new iPhone. So the new iPhone is scalable and in its usage and application you can update and install new system. As the same our bank has a new full blockchain cloud core banking system which allows a faster and easier and cheaper integration on new FinTech modules. Okay, so integration is key. So in one space basically you have your NFTs, cryptos, crypto assets and we also build a fun experience"
+    },
+    {
+      "start": 1978,
+      "text": "of lining up different products where you can later on buy your insurances, your vacations and you can as well exchange your id profile with a snapshot of your financial with one click. So this is very important when you want to do business with a new potential partner."
+    },
+    {
+      "start": 1995,
+      "text": "Okay. And you as a young individual, you don't have the resources to do so much due diligence about your connections, okay? And you're mostly focused on building your company, not on due diligence, okay? So you're not a multinational company. Our clients as well, half of the planet. I can tell you speaking with Brazil, Georgia, Armenia, Saudi, UAE,"
+    },
+    {
+      "start": 2027,
+      "text": "a lot of countries, they all understand that it's better to diversify not just the bank, but also the country. Okay. And there is no safer country than Switzerland. No one country is ever insulated by wars, trade, inflationary situations, and just check a history again. Check your and ask your parents, ask your relatives about their own experience, about your own country. You will be surprised about how many things you can learn. I learned"
+    },
+    {
+      "start": 2061,
+      "text": "as well a lot from Italy, Italian banks, the past of 200 years, you know, all the things that happen since let's say Mussolini and all these detectorship situations, you know. So we allow young customers to build and grow your wealth, but for the first time, you customer, you will hear the concept of preservation, okay."
+    },
+    {
+      "start": 2089,
+      "text": "And to allow your children to start not from zero point again, but to have a solid rock-solid base, okay. So we are assisting to the largest wealth redistribution and we are conscious about this, okay. So we are aiming to build an institution that in 150 years will leave a mark, a success mark of prestige, okay. And we hope that our customers will enjoy having multiple exchanges"
+    },
+    {
+      "start": 2123,
+      "text": "benefiting from Forex's. You can open your multi currency saving account with up to 23 currencies. We enable the business of remittances. So there are a lot of benefits on the pipeline."
+    },
+    {
+      "start": 2141,
+      "text": "Okay, wow. Yeah, that's incredibly modern Swiss bank. That's great to hear. It's exciting. We are part of Mercury Bank, I don't know, for startups, but at the same time, we don't go into concentration risk, okay, as it happened with SBB Silicon Valley Bank. So we want to really engage in mortgages and heavy loans, okay. That is our core business is just to money preservation, okay. And then of course, you can build your own portfolio as you wish"
+    },
+    {
+      "start": 2176,
+      "text": "with the apps, cryptos and yep. Excellent. Yeah. No, I can't wait to try it out. And then I'm sure a lot of the listeners are interested in these various product lines and interested as well as in the safety and security that will be offered. We're running up on time. But if you have any final thoughts or advice, maybe you want to give any of the other listeners or guys who are just starting out their journey, maybe they're a bit stuck."
+    },
+    {
+      "start": 2206,
+      "text": "in their entrepreneurial path. Any final closing thoughts? Things you want to leave the audience with. Absolutely. So I would always tell you remember the key fundamental analysis metrics when you consider any type of investment. So I know that you're very focused as a youngster, millennials, such generations into Kritos, but always keep in mind the following."
+    },
+    {
+      "start": 2233,
+      "text": "crypto I still believe is not a currency. Okay. It lacks few of the features that is required to be a currency. So, extremability, keeping that value and being fully loathed by the state central governments. Okay. And today it is not, unfortunately."
+    },
+    {
+      "start": 2253,
+      "text": "Keep also in mind as crypto investors, the most important thing is not just the volatility of crypto itself which is risky but also the custody. So what happened with FTX and other major, fortunately, crypto exchanges was that they went out of market because of risky business models."
+    },
+    {
+      "start": 2276,
+      "text": "So we think FTX was a sort of Ponzi scheme, the sort of model for like promising high interest rates on every deposit and behind was in my opinion a complicit bank Silvergate which also by the way closed down today and it should have been a parade of red flags. So situations like this in Switzerland will not happen and we truly believe that by being a fully certified bank"
+    },
+    {
+      "start": 2308,
+      "text": "Custody is brought to another level of safety. Okay. So because of stricter and high high equity buffers of Swiss banks compared to Americans and more conservatism, okay, we are able to make sure that our customers going into crypto won't ever experience a similar situation. And that's why matter of fact billion of cryptocurrencies are flown into Swiss boats on a weekly basis so you can read plenty of articles about how Switzerland now is the best place that fully welcome the digital"
+    },
+    {
+      "start": 2347,
+      "text": "asset and cryptos and as the opposite of a spectrum you see that in China and other governments is not In China, it's not allowed the crypto investing. And in the US, the storage of these assets is as well not so welcome as in Switzerland."
+    },
+    {
+      "start": 2368,
+      "text": "So if I have to give you a final thought, keep in mind that today's situation is the snapshot of your life as it is today will change a lot in the next 20 years."
+    },
+    {
+      "start": 2386,
+      "text": "So always be responsible with your finances, with the leverage, with the credit. Keep in mind that the 401(k) might not be available for you. So your retirement account My my disappear. What is happening in the US in the past, I would say 50 years is that population has been aging. Economy output on GDP has been slowed down significantly. And unfortunately,"
+    },
+    {
+      "start": 2420,
+      "text": "these large pension funds like Alpsters, Californian teachers and all these big institutions have always to increase the risk, to increase the returns because you have to give more output right to this aging population. And so they went a lot into bad investments. Let me tell you this, from Risk Adventure Capital to Synthetic Products, in Wall Street they tell the more complex the product the better it is because the customers won't get it. So let's just get it."
+    },
+    {
+      "start": 2455,
+      "text": "I remember those meetings too. Let's just get it out from here. Oh man. No, I hope, I agree. And it's all about generational wealth. Guys, it's good that you want to build, that you want to grow the money, but you have to preserve it. Okay. That's the key. To be really successful in the long term. Rule number one, Warren Buffett, don't lose the money. Rule number two, all of the rule number one."
+    },
+    {
+      "start": 2483,
+      "text": "I was left because I knew where that one was going. I love that one. No, regardless, thank you for imparting that to the audience. It's a useful lesson for myself and for the entrepreneurs up and coming. And I'm sure, you know, years down the road when we're rewatching this and the audience comes back, we'll note these."
+    },
+    {
+      "start": 2505,
+      "text": "Giulio, I want to thank you again for joining me on this podcast again. And I look forward to working together in the future with Globify Bank and hopefully having you on another show to talk about more engaging topics. Absolutely."
+    },
+    {
+      "start": 2521,
+      "text": "Thank you again. Looking forward. Thank you, Justin. Of course. Bye. thank you for listening to another episode of Approaching Infinity make sure to follow us to be notified of new episodes and feel free to reach out directly on linkedin at Justin Roopnarine on instagram at jrlive7 or twitter at justin_777_"
+    }
+  ]
+}

@@ -1,9 +1,11 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { getEpisodesNewestFirst } from '../../lib/episodes';
+import { getEpisodeTranscript } from '../../lib/episode-transcripts';
 import EpisodeRow from '../../components/EpisodeRow.astro';
 
 const episodes = await getEpisodesNewestFirst();
+const count = episodes.filter(ep => getEpisodeTranscript(ep)).length;
 ---
 <Layout
   title="Episodes — Approaching Infinity"
@@ -23,7 +25,7 @@ const episodes = await getEpisodesNewestFirst();
         <button class="episode-search-submit" type="submit">Search</button>
         <button class="episode-search-clear" type="button" data-search-clear hidden>Clear</button>
       </div>
-      <p id="episode-search-help">Includes show notes and available transcripts.</p>
+      <p id="episode-search-help">Search titles, guests, show notes and {count} transcripts. Select a timestamped result to read the passage.</p>
     </form>
     <p class="episode-search-status" role="status" data-search-status></p>
     <div class="ep-list" data-search-results>

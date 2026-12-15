@@ -1,0 +1,370 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/129668040/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F437036783-44100-2-deb9df8fc3bb88.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome back to Approaching Infinity, the show focused on all things finance, innovation, and technology. Today, I'm joined by Dr. Arun Seraphin. He runs the Emerging Technologies Institute at NDIA, the National Defense Industrial Association. His team studies the new technology that will shape how we defend the country. Arun holds a PhD in electronic materials from MIT. He spent about 17 years on the staff of the Senate Arms Committee where he led for Senator Jack Reed on acquisition policy, science and technology, and small business"
+    },
+    {
+      "start": 34,
+      "text": "programs. He has also served at the White House on the Office of Science and Technology Policy and at DARPA. And he was a commissioner on the Congressional Commission that reviewed how the Pentagon budgets. Today, he also teaches at Brown University. What makes Dr. Serafin particularly interesting is that he helped write the rules that decide how defense dollars reach new technology, which is exactly where founders and the investors backing them either breakthrough or get stuck. Dr. Serafin, welcome to the show. Anything I missed?"
+    },
+    {
+      "start": 65,
+      "text": "No, that was great. Thanks for having me, Justin. Likewise. I think we're really going to enjoy this one because you've seen the defense budget from various seats, the committee room, the White House, and Pentagon's research arm. Today, we're going to get into how startups get through the Pentagon's front doors and across the so-called Valley of Death. What happens when private capital meets national security and the speed of money, how the government's own budget can move faster or carefully. Before we dive into all that, I'd like to get your hero's journey. Where'd you start? And what"
+    },
+    {
+      "start": 99,
+      "text": "was the path that led you here? Floor is yours. Yeah, I actually started as a technical person. I got deep enough into it that I got a PhD in nanotechnology sometime in the distant past, but then found my way out of the lab and into Washington, D.C. and working in think tanks and quickly onto Capitol Hill, thinking more about the interface between science and technology and business and science and technology and policy and politics and most importantly, science and technology and national security."
+    },
+    {
+      "start": 130,
+      "text": "And I've been able to work at that interface for multiple decades now. And though the world has changed a lot in terms of the technologies we think about and the people investing in those technologies and the speed at which those technologies moves, the world hasn't changed in other ways in that, yeah, we're still talking about how do we get money into the right hands at the right time? How do we build the infrastructure to support technology transition and manufacturing? How do we create the workforce of the future? How do I cut red tape? And so in those ways, you know, some things don't change. And in other ways,"
+    },
+    {
+      "start": 166,
+      "text": "it's a new and different job every day. Excellent. Excellent. Well said. Now that your career has spanned quite a few different sectors and I feel like the accumulation of all that experience really led you to this and this is incredible work you're doing. You know, with that being said, I do kind of want to frame it for our audience a little bit who might not be as familiar with acquisitions or whatnot. So say you are, you know, not traditional offense, you know, contractor, motivator, early stage, etc. You know, getting a meeting at, let's say, for example, Pentagon"
+    },
+    {
+      "start": 198,
+      "text": "to demo is like getting a tryout, you know, getting a program record or kind of over in the doors like getting making the team for the whole season. Yeah, a lot of early stage can get that tryout. But if you actually make the team are going to actually kind of continue with that forward. That gap, so to say, is what I like to call the value death, correct me if I'm a different definition. But, you know, let's start with the front door. All right, over the last decade, the Pentagon has opened up more ways for startups in the never small business research grants, the Defense Innovation Unit, AFworks, similar"
+    },
+    {
+      "start": 231,
+      "text": "ones. But, you know, from what I can see, most commercial companies still stall between a successful pilot and a real funded program. From where you sit, doctor, how does a startup or commercial innovator actually get in? And what does it take to actually scale their product? Yeah, I agree with you, Justin, that over the last decade, maybe 15-ish years, the department has opened up a lot more front doors and mechanisms by which universities, small businesses, private capital backed folks,"
+    },
+    {
+      "start": 267,
+      "text": "even successful large commercial firms can find their way into what we'll call the defense industrial base. And those front doors range between whether you're working at a very low TRL, university research style activity to whether you've got this fully commercial produced product and everything in between. And that's great. And I give the department and the Hill full credit for at least trying to open up these different front doors. What I guess I would say is we've opened up front doors to a lobby and we still haven't unlocked the"
+    },
+    {
+      "start": 300,
+      "text": "door at the back of the lobby to the real room you're trying to get into. And that's what we're all struggling with. And so I guess as I talk to the new entrants, whether they're coming from a VC backed firm or a university professor trying to do a spinoff or that commercial firm that's trying to break in with all of their commercial success. You talk to them about how, yeah, you guys are really smart. You've done a lot of good work, whether it's technical or building commercial markets. Hey, this is different. And it's different in ways"
+    },
+    {
+      "start": 334,
+      "text": "like you guys need to really understand that the people who are your customers are spending, for example, taxpayer money. And so their ability to move it the way you're used to isn't there, right? There's a different level of transparency that's required when you're spending taxpayer money. And so, hey, think about that as you're thinking about this customer based this whole sector. I think another thing is even thinking about who that customer is is different sometimes. We run into these startups, these firms who say, \"You know,"
+    },
+    {
+      "start": 368,
+      "text": "I flew out to Hawaii and I met the guy from Paycom and he loved my jumping robot.\" And I was like, \"Yeah, that's great, but that's the equivalent of like driving your new forklift to the back of Lowe's and saying, 'The guy who drives the forklifts behind Lowe's loves my forklift. Why doesn't Lowe's buy my forklift?' Because that guy doesn't buy forklifts, right?"
+    },
+    {
+      "start": 391,
+      "text": "He just drives them.\" So it's funny to me that these guys say, \"Well, the Marines in Hawaii loved my thing. Why aren't they buying it?\" Well, yeah, you know why? Because the guy who does the buying sits in DC at the Navy Yard, right? You got to go there, right?"
+    },
+    {
+      "start": 407,
+      "text": "So understanding who the actual customer is as opposed to the user, that's the thing you got to learn. And I think the other thing is that, hey, this is not an empty landscape that you're just kind of going in and trying to sell a new technology as good as it is."
+    },
+    {
+      "start": 424,
+      "text": "There's a whole lot of players who've been there a long time who've done what? Created the greatest military that the world has ever seen. So it's not like they've done a terrible job, right? So you're displacing people who've created the most complex systems the world has ever seen and managed to make keep them sustained in the field and conduct some pretty complex military operations for decades now. And so it's not going to be the easiest thing to displace these legacy systems. And so I wonder if sometimes the folks who enter the"
+    },
+    {
+      "start": 456,
+      "text": "lobby, because it was kind of easy to walk through that SBIR or AFWorx or DIU door, really understand how difficult it is to get through that next door. Mm-hmm, extremely well said. So exactly just to caveat on some of those points, you know, for that early stage founder, exactly as he says, sometimes if you're marketing, so to say the end user, that's definitely valuable, right? You're getting, I don't know, end user feedback to actually get, you know, your foot in the door, so to say, you got to go to where the money actually originates, where the program office is. And I think that's"
+    },
+    {
+      "start": 492,
+      "text": "a, you know, one of the key missteps a lot of these early stage companies or firms make. You know, in your opinion, just to follow on on that, what other mistakes do you see early stage or mid stage commercial founders make when they first engage depending on her, you know, big acquisition department or program office?"
+    },
+    {
+      "start": 510,
+      "text": "Yeah, I think they don't always understand the rigor of the testing and reliability that the department of war is going to need to require between the two of us. You're the one who's served, right? You're the one who's had to actually use this stuff and you don't want it to fail, right?"
+    },
+    {
+      "start": 531,
+      "text": "This is not the equivalent of a software package that can be updated three or four times a week or day even, right? This is something that we're going to give to people. We're actually going to hope they never have to use it, but they might have to use it, but we don't know where, we don't know when, we don't know if they're going to be shot at when they're using it."
+    },
+    {
+      "start": 551,
+      "text": "We don't even know the training that guy's going to have when he uses it. This is a very different user base. Therefore, we have to layer on a huge amount of, as much as we can, developmental testing, operational testing, development of training protocols."
+    },
+    {
+      "start": 568,
+      "text": "And I don't often see the companies thinking about that as they go in, because they're almost not much different than the university professors who are just fixated on the cool technology. These guys are sometimes a lot more sophisticated in terms of the business side of it and the market development side of it."
+    },
+    {
+      "start": 586,
+      "text": "Neither of them seems to be very sophisticated in what the department would call illities, right? Trainability, manufacturability, repairability, right? Those kinds of things. And I hope there's more training that goes into teaching that future industrial base whose innovations are fantastic, right?"
+    },
+    {
+      "start": 605,
+      "text": "There's no debating that, that they have to think about maybe these more boring things to make the real sales. It's definitely different on the business development, I guess, sort of side from both ends of the table. I mean, the final, I guess, thought on this one."
+    },
+    {
+      "start": 622,
+      "text": "Would you say these, let's call them front doors, are working compared with, you know, traditional contracting? Like, you know, your AF workspace works, you know, whatever, early stage ones. Yeah, maybe, are they meant to be a true filter, you know, such that, hey, maybe 80% will actually move on, or sorry, you know, a small portion will actually move on to the next stage?"
+    },
+    {
+      "start": 644,
+      "text": "Or, you know, do you want to, do you think it's better to revise the front doors, so to say, get more companies the opportunity to kind of try fail, come back? Long story short, front doors are working. The front doors that we've, yeah, the front doors we've designed, again, range by the TRL level of the technology that's walking in the door, right?"
+    },
+    {
+      "start": 664,
+      "text": "And so some of them, DARPA, SBIR, the DOD labs, are necessarily going to take on more technical risk. And so they're going to have a set of failures that are more technically oriented. And that's fine, right? That's okay. And they're going to have a different failure mechanism."
+    },
+    {
+      "start": 680,
+      "text": "Then we created other front doors, more like the DIU kind of thing or the direct to phase to SBIR, like a place like AffWorks or Softworks or some places like that. Where, okay, we're going to sit at a higher maturity level closer to the goal, right?"
+    },
+    {
+      "start": 696,
+      "text": "So we're tipping in rebounds and stuff like that, right? And so, okay, now I'm not going to allow for so much technical failure because I'm already working at a pretty mature technology level. And so now it's much more of a kind of a final refinement and transition issue, right?"
+    },
+    {
+      "start": 716,
+      "text": "I guess I would say the data, having looked at this for 20 years, shows that, ah, these new front doors are not working out much better. They're letting in a different set of people, but it's weird to me that even though they don't have to address so many technical issues, their transition rate isn't what you would have thought it would have been, right?"
+    },
+    {
+      "start": 739,
+      "text": "And so on the other hand, as much as people could laugh, the most successful transition program the department and the federal government run is the SBIR program. That's the one that has the most transitions to what we would call phase three over its history."
+    },
+    {
+      "start": 756,
+      "text": "And it's, I would argue, because of weird advantages of the SBIR program. I had the privilege of serving on the National Academy's recent review of the department's SBIR effort. It was a very data intensive look. But then you could pull from that."
+    },
+    {
+      "start": 772,
+      "text": "All these transition successes are coming because of certain management and policy behaviors. And I think some of those learnings could be moved over to some of these other front doors. My joke on the Hill was, just because you have an X in your name doesn't mean you're going to succeed."
+    },
+    {
+      "start": 791,
+      "text": "And I think a lot of people fell into that trap. And if I could just change SBIR to say SBIX, would then people think it's cooler and use it more? I don't know, right? But I guess the, my thought is, no, we shouldn't be happy."
+    },
+    {
+      "start": 807,
+      "text": "The data's not showing yet that the transition rates that we would have expected, especially if we're going to move up the TRL chain and start there, that we can do better. Understood. Yeah, thanks for the transparency on that. It's touching right, you know, for that TRL technical readiness level."
+    },
+    {
+      "start": 825,
+      "text": "Yeah, moving up the chain. You know, I guess different technologies had different timelines. But it actually kind of leads us more or less into the second topic. We have actually now that a lot of recent days, maybe in the past as well, a lot of private capital is now actually meeting national security such that if we follow the money, right, defense research, you know, appears, well, it used to be funded by almost entirely by government budgets and the big prime contractor, so to say."
+    },
+    {
+      "start": 855,
+      "text": "But over, I don't know, maybe the past five-ish, ten years, billions, adventure capital and private equity seem to have poured into defense tech, excuse me, autonomy, hypersonics, you know, chips and artificial intelligence."
+    },
+    {
+      "start": 871,
+      "text": "That brings the commercial return expectations into, you know, national security timelines, so to say. So, in your opinion, what's the opportunity here? You know, what are the structural risks that maybe this new trend of private capital, national security that you might be worried about?"
+    },
+    {
+      "start": 889,
+      "text": "This money coming in from the outside is fantastic. And the people bringing the money are bringing this different kind of expertise and energy that we've never seen before in the defense sector. Their ability to pick out promising technologies, their ability to do real market research, real awareness, is so much better than gathering up well-intentioned, technically smart, maybe ex-military government program managers and asking them to pick out the next technologies"
+    },
+    {
+      "start": 924,
+      "text": "of the future. So if I take people with real business expertise and savvy and help them make some of these choices, I'm putting myself in a better place. I think that's all fantastic. I think the opportunity for them is looking at the size of the Defense Department's, or Department of War's procurement opportunities, right?"
+    },
+    {
+      "start": 947,
+      "text": "Sustainment opportunities, even for some of them R&D opportunities, that's a large market. And that's just then not going to be limited to us, right? Depending on what you're working in, you can move over to Department of Homeland Security. You can move over to other mission agencies."
+    },
+    {
+      "start": 964,
+      "text": "You can move over to state and local law enforcement, for example, right? Critical infrastructure protection. There is a huge market there. Now let's talk about allies and partners, right? There's a huge market there as well. So there is this big opportunity, but you have to get through that second door that we talked about together, right?"
+    },
+    {
+      "start": 986,
+      "text": "And I think that's where the community needs to sort of think a little bit about being a little bit more patient capital because maybe the return isn't going to come as quickly as you would have expected on a commercial investment. On the other hand, that patient capital might result in you being that contractor or that investor that has that contractor who becomes that defense supplier that you guys honestly are trying to displace, right?"
+    },
+    {
+      "start": 1018,
+      "text": "Getting to the office and saying, \"Hey, we need to get rid of those legacy systems.\" You ask them back, \"What do you want?\" \"Well, we want annual returns over the next decade.\" \"So you want to become one of the legacy systems,\" is what you're basically saying, right? Yeah, because once you're in, you're in, right?"
+    },
+    {
+      "start": 1036,
+      "text": "That's good for all these investors. I love the energy. I love their ability to pick talent and pick out great opportunities. They just need to know this may not going to happen as fast as you thought it might. That makes an incredible sense to you."
+    },
+    {
+      "start": 1054,
+      "text": "It's interesting, right? Everyone wants to be the innovator until you become the incumbent prime or entrenched prime. But, you know, I guess a point on those, I guess, timelines, so to say, right? Just taking an example, and you mentioned, you touched on it, where there's opportunities outside of the Department of War, you know, it's other agencies or small firms or at the state or local level."
+    },
+    {
+      "start": 1078,
+      "text": "But you hit on it, venture capital or other similar firms typically usually want their returns as quickly as possible, three, five, seven years. Defense programs often, I guess at the highest level, might take a decade, a few, not just maybe a decade."
+    },
+    {
+      "start": 1097,
+      "text": "How do those timelines coexist, right? You mentioned venture capital wants their returns with big defense programs, of course they have to be more careful. They have to meet a mission need whereas venture capital just might meet to make the next quarter. Can those timelines coexist without stranding good early stage startups or companies?"
+    },
+    {
+      "start": 1114,
+      "text": "Yeah, I mean, I think it's working with that community to think about what is a successful your terminology exit, right? My terminology transition, right? And if that means, look, I'm not maybe not be able to sell the next platform and capture that market for 15 years, but I don't even want to do that, right?"
+    },
+    {
+      "start": 1139,
+      "text": "What I want to do is integrate some cool things into some other system so that the style of exit maybe means selling to a prime, right? And that's much more rapid and you're out and you're done, move on to the next cool, I can turn your jet invisible kind of technology, whatever it is, right?"
+    },
+    {
+      "start": 1160,
+      "text": "But if you don't want to grind through all of the systems work, don't, right? Just stop at the point where you sell it to the integrator. But remember, there's always going to be someone who sells to the department. And if you want to be that last person who sells to the department, you're taking on a timeframe that maybe you don't want, right?"
+    },
+    {
+      "start": 1180,
+      "text": "I think the other thing you could think about is if you're looking for quicker returns, deal with much more mature technologies, right? Deal with things that can go straight into procurement that maybe aren't as complex and don't require the technology testing, right?"
+    },
+    {
+      "start": 1196,
+      "text": "And training for a workforce that we don't know exist. Some of those systems we're buying today, the people are going to fly them aren't even born yet, right? Like that's a fact, right? And so how do we do that? Well, you got to start thinking about, can I sell systems that are, I can make my return and I don't care if the department buys it for five more years or three more years, right?"
+    },
+    {
+      "start": 1226,
+      "text": "Well then I got to design it very differently and it's got to be quickly, easily procurable and usable. That's not a mindset change just on the part of the investor in the company. It's a mindset change on the part of the customer, the user as well, right?"
+    },
+    {
+      "start": 1242,
+      "text": "And so I think you could get to the point where you align the incentives on both sides, but that's going to require a conversation which we haven't gotten to that part of the flirtation between the Pentagon and Silicon Valley yet. Interesting."
+    },
+    {
+      "start": 1259,
+      "text": "And really good points there. It's definitely food for thought to think about, you know, easy is whatever is fastest for procurement. Interesting mindset shift. I do want to actually touch on as we move on to the final portion, you know, in our opinion, whether that irregardless, right, private money, a lot of it is flowing into defense tech and the defense sector."
+    },
+    {
+      "start": 1281,
+      "text": "You know, whether that private money, I guess, so to say pays off depends on how fast the government or its agencies can move the money, which brings us to the topic of the speed of money, right? That pedagogy usually, I mean, correct me if I'm wrong, still plans to budget about two years ahead under a process that dates back to, I think, the 1960s."
+    },
+    {
+      "start": 1301,
+      "text": "You know, for software and AI, that can mean paying for yesterday's technology today. So you sat on the commission that studied this. In plain terms, you know, what is the core problem behind the speed of money? Is it too fast? Is it too slow? Does it vary? Full or is it?"
+    },
+    {
+      "start": 1318,
+      "text": "Yeah. The speed of money varies considerably depending on the kind of money that you're spending in the Pentagon. And what the commission looked at was, one, the big problem here is the spending of public money and the appropriate transparency on that spend."
+    },
+    {
+      "start": 1339,
+      "text": "And that transparency is owed to a lot of people, right? The oversight community on Capitol Hill. The taxpayer themselves, right? There's another element of transparency in that, you know, I can create the fastest moving flexible fund in the world to buy everyone's greatest jumping robots or whatever it is I want to buy."
+    },
+    {
+      "start": 1361,
+      "text": "You're fooling yourself if you think the garage mechanic who's got jumping robots will find that money. I'm going to bet you it's going to be found by a bunch of retired generals and congressional staffers who are hired as consultants by people with money. Because the flexibility necessarily reduces speed, transparency, openness, the putting out of public solicitations, the review processes, all in the name of speed."
+    },
+    {
+      "start": 1390,
+      "text": "We struggled with this idea of we need both. We need transparency for everyone, including the innovators who can't find their way in. And then we need speed to move money along. One of the things we said is, hey, one of the first things you got to do is actually make use of some of the technologies we're talking about and create the systems that increase trust between the oversight community and the people trying to spend the money faster."
+    },
+    {
+      "start": 1417,
+      "text": "Whether that's the services and the offices of the secretary, the services and the Hill, the services in the public, right? With just simple IT changes could share data in a way that lets everyone say, okay, I know you're moving money faster, but I actually know what you're doing with it."
+    },
+    {
+      "start": 1435,
+      "text": "And I'm okay. Go. Do it, right? That was one big change. The other is the department is sitting on a ton of authority in terms of moving money more flexibly. And it just doesn't train people to use it. And it just doesn't let people take a little risk with the money."
+    },
+    {
+      "start": 1454,
+      "text": "I don't want you to buy multi-trillion dollar programs with flexible money. Got it. Fair. And doing the D.I.U. style, turning a prototype into a low rate production. Yeah, go faster. And I think I will say the hill over the last few cycles has given the department a lot more what we would call kind of no color or less colored money."
+    },
+    {
+      "start": 1477,
+      "text": "And they can do things like move things from R&D into prototyping and into procurement. And I think there's pockets of that all over. For example, you mentioned software. A nice pilot that's running and in fits and starts honestly is the technical term is Budget Activity 8, which is a long description of why it's called that."
+    },
+    {
+      "start": 1497,
+      "text": "But it basically says, \"I don't know the difference between software, R&D, procurement, and maintenance, so just use your money for software development.\" And I was one of the people who helped establish that in the past and have looked at it. And it's, \"I love all my children. That child's doing okay.\""
+    },
+    {
+      "start": 1516,
+      "text": "It's doing fine, right? I think the other thing I would say is one of the things we did hit on is one of the things that slows down the system is that you're being flattering when you're saying two-year cycle. It's more like a five-year cycle to budget for something. The most damning aspect of that is it appears that the department will fund research and development but not believe any of it is actually going to work because it never budgets for the success of any of its own research and development programs."
+    },
+    {
+      "start": 1546,
+      "text": "And that's kind of amazing, right? That, hey, I'm going to feed you this prototyping money, DIU, right? But if you succeed, it's a shock and then we're going to have to start from scratch and budget for it. Well, if you're going to actually give a lab or DIU or DARPA money to do some prototyping, why don't you admit to yourself some of them are going to actually work and put a little money on the other end to accept the successes that occur."
+    },
+    {
+      "start": 1576,
+      "text": "And it's funny to me that the department and the Hill haven't wrapped their heads around the idea that, \"Wait, we're placing these bets. We have so little confidence that any of them are actually going to come to fruition.\" And that's something that the commission pushed on. I will endorse the commission's recommendations and findings, a lot of good ideas, and I hope that the administration and the Congress keep looking at those ideas and start slow, of course, but make use of them to try to help do what we're all trying to do, move money into the hands of the right person at the right time."
+    },
+    {
+      "start": 1610,
+      "text": "Excellent. Well said. And that's a really interesting point here. We don't, you know, I haven't seen, \"Hey, what if this procurement works? What if we're done?\" You know, but that's side digress. I think, you know, one point I want to touch on going back to what you mentioned a little bit earlier with transparency, I will hardly agree, right?"
+    },
+    {
+      "start": 1629,
+      "text": "I think it's probably one of the best ways to track the color of money, see where everything is going, understand what's working. Hopefully, you can understand when you're procuring your acquisition is successful, and you can track that all of that out down. Now with all these various levers, right? Private capital, you know, different funding sources, so to say, different programs that might have different classification levels or whatnot, things can get messy, right?"
+    },
+    {
+      "start": 1654,
+      "text": "I'm assuming there's a balance of transparency where, hey, you're protecting your private capital if, you know, Company X or Investor X sees Investor Y funding a much better year and that's all public. You know, would Company X try to go after Company Y or vice versa, right?"
+    },
+    {
+      "start": 1670,
+      "text": "Maybe you can track the funding over time and adversary sees that transparency. It's kind of able to deduce, hey, this is going here, this is going here, you know, one plus two equals three, and then they could easily see where that solution is going. So is there a balance in transparency to protect, so to say, private capital, all sorts of protecting the government's interest?"
+    },
+    {
+      "start": 1690,
+      "text": "What are you or the commission would recommend there? We didn't really get too deep into that. How much is there a security risk if you provide that level of transparency? And I guess I would say my opinion is we're so far away from that."
+    },
+    {
+      "start": 1710,
+      "text": "We're still in the world where these documents are indecipherable. To everyone, even the most sophisticated user who's hired a lobbyist in Washington, right? Has trouble deciphering the budget materials or the appropriations bills and determining where the department wants to go."
+    },
+    {
+      "start": 1731,
+      "text": "Right? So if you're projecting into a future where an analyst in another country could take publicly available materials and stacks of PowerPoint slides and turn that into our national security plan. Okay, but someone's got to prove that to me that it can even be done even once."
+    },
+    {
+      "start": 1751,
+      "text": "I would say the opposite. I know how to slow down their intelligence collection effort. I'll feed them all the PowerPoint slides I used to get briefed on by the Navy and DARPA and DIU and they'll waste their time thinking that we're going to have all this stuff, right? Yeah, I think it's more the opposite. So I do think the place where it does become real is in the negotiation between the government customer and the actual vendor."
+    },
+    {
+      "start": 1777,
+      "text": "And you wouldn't want, if you were a customer on the commercial side, you wouldn't want the vendor to know what your budget is. You never want that. And so, okay, we do not want to tie the hands of our government negotiators by exposing to the potential vendors exactly how much money they have."
+    },
+    {
+      "start": 1796,
+      "text": "Fine, I agree with that. I still don't think our documents do that much, right? But you do, you want to create this table where a smart customer can talk to good vendors, make good choices, and spend on behalf of war fighters and taxpayers, and you don't want your budget documents or any too much transparency to tie that."
+    },
+    {
+      "start": 1822,
+      "text": "I still say we're not anywhere near that. You're still in. Thanks again for the transparency. It really helps put a lot of things into perspective here. Dr. Sarafin, as we wrap up the show, any final words of wisdom, lessons learned, or advice for founders and national security leaders, regardless of topic that you'd like to share?"
+    },
+    {
+      "start": 1843,
+      "text": "Yeah, I think the thing that will work best moving into the future is to just keep up this dialogue and exchanges between this new community of investors who isn't so new, honestly, anymore."
+    },
+    {
+      "start": 1859,
+      "text": "And people like you, right, who've played the roles on both sides. The industry side, you wore the uniform, you're thinking about policy as well. And people like me, you never wore a uniform but worked on the hill, right, now work in industry. And that dialogue where we can all understand each other's incentives and goals and barriers, right, we're all here to serve two people, taxpayers and warfighters."
+    },
+    {
+      "start": 1884,
+      "text": "And so I think that dialogue and those exchanges are going to help us understand each other and then make good choices and eliminate some of the dumb barriers more quickly over time. I think if we quickly label the primes or the enemy, the labs or the enemy, the guys in hoodies with their cool AI companies, they're the enemy, right, like, no, I mean, we're all here together."
+    },
+    {
+      "start": 1908,
+      "text": "It's going to take this whole future industrial base to develop that technology to the future, especially because the other guys are going really fast, technology itself is going really fast. And so what we're good at is all of the above, right, having the labs, having the innovators, having the big companies, having the best war fighters in the world."
+    },
+    {
+      "start": 1929,
+      "text": "If we don't use all of that, we're not going to win these races. So I'm happily in a place now at ETI where I can create some of those places where those communities can talk together, talk about real problems and real solutions and say, you know, if you do it that way, it's just not going to work for me."
+    },
+    {
+      "start": 1946,
+      "text": "If you do it your way, it's actually not going to even work for you. So those kinds of conversations we can have in a way at our conferences, at our workshops, at our webinars and try to shape thought on the hill in the Pentagon and in industry and the investment community itself."
+    },
+    {
+      "start": 1965,
+      "text": "And so, you know, I would invite people not just to my things, but to things going on all over town that are turning over these problems and bring your thoughts, your perspective, your experience and help us find the solutions. Excellent. And well said. Dr. Serafin, if our audience, for our audience, you know, where could people find your work, your publications and learn more about the emerging technologies institute?"
+    },
+    {
+      "start": 1988,
+      "text": "Yeah, I'd love for people to go to ndiaeeti.org, which is our website. And I'd love to go have people listen to my podcast, the Emerging Tech Horizons podcast. I'd love to have you on there at some point, Justin, where we do talk about these issues as well."
+    },
+    {
+      "start": 2007,
+      "text": "And then look forward to in 2027, our one large conference is our Emerging Technologies Conference in DC, DC area, probably in August, September timeframe, we're pinning down the dates we bring together then the operational community, the Co-coms, the acquisition community and the technical community alongside industry and investors to talk about the emerging technologies that are shaping the future."
+    },
+    {
+      "start": 2033,
+      "text": "One way looking at the cool technologies and the barriers, the other way talking about some of these policy issues that are keeping us from getting where we all want to go. Excellent and hopefully, we'll definitely attend, we'll definitely listen and Dr. Serfon, thank you for pulling back the, I guess curtain on how a defense money really moves."
+    },
+    {
+      "start": 2052,
+      "text": "We truly appreciate it. To our listeners, to everyone listening, thank you for spending your time with us. If this one was useful, share it with the one person who needs to hear it. We never quite get there, but we'll keep getting closer. Until next time, keep Approaching Infinity. Thank you."
+    }
+  ]
+}

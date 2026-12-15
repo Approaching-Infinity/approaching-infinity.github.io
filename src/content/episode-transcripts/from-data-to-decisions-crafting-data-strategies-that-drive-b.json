@@ -1,0 +1,298 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/95874874/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-16%2F391611570-44100-2-c9211959d678.m4a",
+  "source": "feed-captions",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology and innovation. We present you with interesting and unique stories, news and interviews to help you understand your limits and how to exceed them. Now here's your host Justin Roopnarine. Welcome back to Approaching Infinity. The show refocus on all things finance, innovation and technology."
+    },
+    {
+      "start": 30,
+      "text": "Today I am pleased to introduce Miss Maria Villar. She's the Co founder and managing partner at Business Data Leadership, which is a firm committed to promoting effective data management, governance and analytics. She has over 25 years of experience as a Chief data officer from serving as Sapp's first Chief data Officer to pioneer IB, Ms. first enterprise Data Center of excellence."
+    },
+    {
+      "start": 54,
+      "text": "Finally, she serves as an advisor to numerous VC funds, industry boards, and startups. And to top it all off, she's a University of Miami grad. Miss Velar, thank you for joining us again. Anything I missed? No, you got it. I would just call it SAP instead of SAP. Yeah, that is that kind of the official name of the company. Yeah, I've heard it called the SAP. No, when we were originally looking for guests, right. And noting that this is more or less Season 2 of our show, we want to guess who more or less"
+    },
+    {
+      "start": 88,
+      "text": "aligned or more senior in data positions to more or let's go over various topics and creating a data strategy going over what that means. What are some best practices and kind of the vision of setting that forward. And you were the essentially the top pick for that. The fact that you were AUM grad more or less sold as on it as well. So we brought you on to more or less share your insights on a variety of topics."
+    },
+    {
+      "start": 111,
+      "text": "But first one is essentially just for our audiences. Knowledge is what is a data strategy, How do you craft one? And then essentially how do you align it to grow the business but as well manage data? Yeah, thank you Justin and thank you for inviting me and and for the reach out."
+    },
+    {
+      "start": 127,
+      "text": "It did come through LinkedIn, which is always interesting how how well that that network does work to find the right connections. And yeah, I spent 25 years of my, of my professional career in this topic of data when it wasn't really a thing, when it wasn't really even a topic that people and executives really cared about."
+    },
+    {
+      "start": 148,
+      "text": "It was all kind of buried under IT. But now with AI, now with certainly with analytics and business transformation, the topic of data is much more important than it's ever been. And it's, it's, it's great to see it for myself, having spent 25 years trying to explain why this is important to now get to a point where I think most, most companies understand how important it is."
+    },
+    {
+      "start": 174,
+      "text": "They just don't know how to manage it effectively. And hence we come back to your topic, to this topic of a data strategy. So to me, a data strategy is a perspective, it's a point of view, it's a document that gives direction on what is the data that most matters to the company, what are the kind of risk and opportunities around that data and how do you manage it effectively."
+    },
+    {
+      "start": 201,
+      "text": "And you made a really good point, which is the way that you start a data strategy is you look at your, the business outcomes for a company. So I've got this master class on YouTube, which is, I did about five years ago and it's still relevant today. And it's a free asset that's available to everyone. You don't have to be a, you graduate just anyone. You can go to Google and, and just search for business outcome data strategy in my name."
+    },
+    {
+      "start": 230,
+      "text": "And you'll see these 12 videos that really outline how to create a data strategy. But the most important part, and this I've learned through my three times of being a chief data officer, that it starts with the business and the business objectives. And you could be in government, in which case if the business objectives are more mission based, but nonetheless, right. If you look at where does your organization want to go? What does it say publicly about its direction in terms of either its annual report or what it"
+    },
+    {
+      "start": 263,
+      "text": "tells its stakeholders or what it tells outside investors or what it tells, you know, the, the country, right? What are the main objectives that they are trying to achieve within that organization? And then you look at that and decipher from that, well, if that's the most important areas, then what's the data that is most important to those objectives? And, and it's a process."
+    },
+    {
+      "start": 288,
+      "text": "It's a process of really understanding how do you go about affecting change in that transformation. And transformation is the keyword. You said it, most companies look at data when they want to transform their business, right. They're doing a digital transformation there. And that could be a sales process transformation that they're going digital or a marketing or a supply chain or, or you know or something else in their company or M&A that's very data centric."
+    },
+    {
+      "start": 319,
+      "text": "And then they'll go say, wow, I'm going to, I can't do that transformation if the data underneath it, the foundation from which all of this has to go and be converted isn't grounded in high quality good data. And so really aligning those business outcomes, those mission outcomes to the data that matters most is the start of a data strategy."
+    },
+    {
+      "start": 345,
+      "text": "And that's the most important start of the data strategy. So you do a scoping exercise, right, to define the that data that's most important. And then you start to really define what about that data has to change. Is it the quality level? Is it that you need more data of a certain category because you need to run analytics or AI?"
+    },
+    {
+      "start": 368,
+      "text": "So you kind of analyze the dimensions of data that have to change and then the processes around data that have to change and then the technology. So all of those things encompass the data strategy. And that's, I think we're all coming to really understand that as as business professionals."
+    },
+    {
+      "start": 386,
+      "text": "But often times, and I would say the first, the last probably 10 years or so, everyone thought a data strategy was just a bunch of databases and it was all technology. But more and more, I think we're all having the realization that you can't just throw technology, build some databases and build some reports. And that's the job that that's not the job, right? The job is getting the results that you need in the in the business with that data and getting people to understand how to use data effectively."
+    },
+    {
+      "start": 418,
+      "text": "And all of that encompasses much more than technology. And all of that is what should be in a data strategy. Excellent. Well said. And just to summarize too, so essentially the first step is a discovery process. What are your objectives or what is the company's objectives? What data do you have on hand, the quality level? What do you hope accomplish so to say? Exactly."
+    },
+    {
+      "start": 442,
+      "text": "Exactly. Let's say there's a case where they're they have objectives or clearly defined objectives, but their data quality isn't up to par. What would you suggest in that case? Like just go acquire new data or how would you more or less advise? Or does it truly depend on the company and what they're getting after?"
+    },
+    {
+      "start": 461,
+      "text": "Well, ultimately it does depend on the company and the maturity level and what they're willing to invest. But if you, if you know that you have a data quality problem, I think the most and, and you, the first step is making sure that you scope the data because oftentimes companies say, yeah, I have a data data quality problem."
+    },
+    {
+      "start": 478,
+      "text": "They go, and then they'll go off and try to solve every data quality problem they have, right? Oh yeah, my customer data is bad. Let me go fix all my customer data When certainly that's a noble cause on who can argue that you don't want good customer data? But This is why going back to the outcomes that you want to accomplish matters, because those outcomes will tell you what about that customer data has to change. Because if you try to handle every piece, every customer field that there possibly exists for a customer, you could be trying to clean 200 fields when"
+    },
+    {
+      "start": 513,
+      "text": "you really only needed 10 or 15. Because the outcome that you needed, whether it was a marketing outcome, campaign outcome is so you needed the good emails and maybe you needed, you know, the good title for a come for a particular person. You see, it depends on the outcome. And the outcomes is so important in the prioritization scheme because there will never be enough people and resources to clean all the data and to do everything that needs to be done."
+    },
+    {
+      "start": 541,
+      "text": "So that's the scoping going back to scoping, scoping, scoping. So once you know that you have a data quality problem and you've scoped it down and you, you know, getting new data, look, you only want to get new data if it's something a real immediate need and you don't have the time to clean that data up."
+    },
+    {
+      "start": 560,
+      "text": "But the problem is, but so get it and to do what needs to be done, whether that's running a campaign, whether that's doing, you know, special analytics or so if it's a one time data acquisition, go for it and get the results and the credibility you need as an organization. But oftentimes the problem that you're really solving for is that the processes for managing your data in your company are not right."
+    },
+    {
+      "start": 586,
+      "text": "And so you get all this data in at one time and in six months your data quality for that data is bad because you know the data has decayed, the data has changed. If you don't also include that data management process transformation to constantly be managing your data to the right quality level, you're going to end up in the same place."
+    },
+    {
+      "start": 609,
+      "text": "So that's why a data strategy includes a lot of also process transformation, data process transformation, you know, new roles and responsibilities for people to manage that data effectively and then the IT that goes with it. So yeah, you got to start by getting that base clean, as clean as possible, but you can't keep it clean if you also don't do the transformation and have the right, you know, architecture and and and roles and responsibilities to keep it clean. Understood."
+    },
+    {
+      "start": 639,
+      "text": "And would you say oftentimes that's easier said than done? Or is the customer able to more or less all right once they get their discovery meeting works out of the way, they set their objectives, they figure out the more or less the data they need. Do you think usually customers are able to more or less turn it around, get the data and essentially gain insights, analytics from it? Or is it truly just a a continuous process where Oh my. Gosh, yeah, it's a, it's a continuous process. It's an organization, right?"
+    },
+    {
+      "start": 667,
+      "text": "I mean, I, I've built a career around getting an organization ready for maintaining that data. You can do a lot of things one time, Justin, for sure, right? And, and yes, if you need that special analytics, right, especially if you were during Covad, a lot of things happened really quickly, right, because you had to get all that done quickly to get the results that you needed. I think a lot of a lot of COVID pot organizations that they, the more ready you were from a data perspective, the faster you could respond to all these"
+    },
+    {
+      "start": 699,
+      "text": "changing requirements until your supply chain being at risk and to your employees aware all your employees and their health and well-being and all that. So, you know, I have built a career and I coach and advise C level executives like CFOs and Coos and CEO's on the importance of, you know, commit to this because this is an asset that you want to manage like you manage people like you manage finances, like you manage your, you know, supply chain. It is an asset that requires resources, it requires processes, it requires"
+    },
+    {
+      "start": 733,
+      "text": "technology. And you got to put it up there in terms of levels of investment and it is the hardest part. Going back to your question, what is the hardest part of all this? It is the people part because the technology, hey, there's a lot of technology out there that will that, that will get you what you need, but really getting the results and that result could be the business outcomes that you're driving for."
+    },
+    {
+      "start": 759,
+      "text": "People have to change their behaviors around data. They have to make a decision. I think many executives that are in data, they'll issue out, they'll have these great dashboards and they do all these great reports and do all these great AI things and they give it to the business teams and the business teams don't know what to do with it or they don't trust it enough to make make the decision."
+    },
+    {
+      "start": 780,
+      "text": "So the last mile of data transformation is taking the data and doing something different in the business that creates the outcome that you're looking for in the business, right? Whether it's improving sales, whether it's improving your supply chain or whatever."
+    },
+    {
+      "start": 796,
+      "text": "Data people can give you all the reports and data in the world, but the business has to then take that data and make a decision. And they won't make a decision on that if they they don't believe the data is credible, the report is credible, the organization is credible, and or you know, they won't want to just trust their gut, not believe the data. That whole aspect of transformation is the hardest part that any data executive will have. Excellently well said."
+    },
+    {
+      "start": 827,
+      "text": "I agree on that point. The technology, at least what I've seen is there. It's getting the people to adopt that continuous mindset of like, hey, are you making your debt? Are you cataloging? What objects are we trying to meet and how can this data be used to more or less show metrics or helps achieve those objectives?"
+    },
+    {
+      "start": 843,
+      "text": "It starts with the people. I partly agree with that. Point is, and that's. Also kind of why I'm excited about AI, right? Because I think AI from a data management perspective, right? AI, if we can start applying more and more artificial intelligence and automation and digitization to all of the sort of tasks that you have to do around data. I think you know the data quality is going to get better the credibility is going to get better and business owners are going to feel more comfortable"
+    },
+    {
+      "start": 875,
+      "text": "with the data that that they get. And so I'm, I'm excited about AI in specifically the use of it in data management and then. On the note too, like utilizing AI, so we discussed data strategy, right? I do want to pivot on to more or less inform our audience. What is data governance? How does it relate to the strategy data cataloging? Can you come more or less untangle this web? First, you know all the different data, so to say categories."
+    },
+    {
+      "start": 901,
+      "text": "What is data governance and then how would AI essentially help in this? So data governance often times is kind of a, you know, a bad word in the mind of organizations. They think of it as well, It's the data police, right? So look, I, I think data data governance is 1 segment 1 aspect 1 chapter of your data strategy."
+    },
+    {
+      "start": 923,
+      "text": "And that chapter of that data strategy is around what are the policies and the standards around that managing that data. I prefer to use the word data management rather than data governance because just think about it, right?"
+    },
+    {
+      "start": 941,
+      "text": "A lot of what we're trying to do is to change behaviors and have organizations, especially, you know, employees and business people and managers think of data as an important asset in their company. Well, you don't go around your company and say, well, I'm going to govern my people or I'm going to govern my, you know, projects."
+    },
+    {
+      "start": 960,
+      "text": "You say you manage them. And so management is the word I like to use around this topic. And, and so data governance is to really break down how you're going to manage data and what are the standards that you're going to use, like whether it's a data quality standard, whether it's a standard for how you create data. So there are process standards, whether it's, you know, a standard for who has access."
+    },
+    {
+      "start": 987,
+      "text": "So all of those kind of parameters around who and how and what to manage is governance. It's also your data policies. And then of course, it'll be the technology that helps you to do that. But that to me is, is what governance is."
+    },
+    {
+      "start": 1005,
+      "text": "And again, it's not, you know, it's not everything that's in a data strategy. So it wouldn't cover like, for example, all the training that you have to do, right? That's not governance. That's training and culture and culture training and literacy trainings. That's what I mean. There is a place and a role for data governance, and it's really important, but it also has to be done in a smart way, Justin. So, and what I mean by smart governance is that it has to be flexible."
+    },
+    {
+      "start": 1035,
+      "text": "It has to be tied to the problem you're trying to solve. So yeah, you could govern every aspect of data and you make it so onerous that nobody wants to use it and nobody can do it. This goes back to if you know what the outcome is that you're trying to achieve with that data, then make sure the guardrails are appropriate to to what you're trying to get done."
+    },
+    {
+      "start": 1059,
+      "text": "So be smart about the standards, be smart about the guard rails to make sure that they're flexible, make sure that they can be executed and done, especially with automation. If you can automate governance, that makes everybody's job easier and and then, you know, be willing to change."
+    },
+    {
+      "start": 1079,
+      "text": "I think we need to go from the old fashioned governance was very rigid, a very rule based, a very almost, you know, governmental in a way. But the new governance, especially as we think about AI governance or governance around even analytics, there's also going to be more flexibility there. There will be some hardcore governance that you can't get out of because you need that for let's say financial data or other kinds of data and privacy, right? So there be some hardcore stuff,"
+    },
+    {
+      "start": 1111,
+      "text": "but there be other opportunities where you want to manage analytic data or AI data a little bit differently. Let me give you one example of that. One example is, is having an AI, having AI principles, not just AI strong rules. So a lot of companies start by saying, the first thing I want to do is I want to give every employee our AI principles so that they can start as they develop AI or use AI. They understand what's important"
+    },
+    {
+      "start": 1143,
+      "text": "for us as a company. For example, you know, our, you know, we will be, we will have safe diverse AI. We will have a human in the middle in AI. You see, those are all principles, right? I mean, you would not think of that as governance, but that is a form of governance. It's a way in which you're establishing guardrails for the company."
+    },
+    {
+      "start": 1165,
+      "text": "So you know, there are guard that that's what I mean by governance is going to be changing and it's getting smarter. Another example of how it's changing is, for example, in, you know, we want to move privacy and security almost at down to the to the edge level to the phone, but you won't just, you know, your phone should have more really security and privacy, not just in the cloud."
+    },
+    {
+      "start": 1189,
+      "text": "That's a different kind of governance. And so how do you do that effectively when you have a small footprint like a phone? So you see how it's, you know, the, it's, it really is so important, but it's got to be done in the right business perspective with the right flexibility and scope and, you know, the right way of communicating the importance so that everybody complies because, you know, a lot of times, you know, people want to kind of go around the rules. What, when, where you want the organization to, to realize that these, these guardrails are"
+    },
+    {
+      "start": 1221,
+      "text": "there for a reason and we want to make sure that everyone can comply to that. And you, you know, it's all possible, right? I've seen it done being done effectively, but you've got to do it thoughtfully. And again, this becomes an important part of your data strategy to think through not just the governance rules and standards, but how can we do that in a flexible, automated, intelligent way that, you know, that then encourages compliance."
+    },
+    {
+      "start": 1252,
+      "text": "I think, I think to just add on to that, as far as the vision, so to say for like overarching data management, would you agree with once you have the data strategy mapped out, you see how it ties you determine the data quality, how it is related to those objectives, determining for meeting those and then utilizing AI or their software practices to automate as much as the governance compliant as possible, while at the same time ensure our training or the training enables the people, so"
+    },
+    {
+      "start": 1284,
+      "text": "to say to be thoughtful, intelligent and data literate. And you would you say that's more or less a good broad vision for the majority of companies seeking out the data strategy? Absolutely. You got it right. And I think the other one is, you know, is investing in the resources that go with it. And you know, do you need a head of data? Do you need a head of data and analytics and AI? There's some interesting roles now where it's all combined. You have one who's a head of AI, data foundations and data analytics."
+    },
+    {
+      "start": 1315,
+      "text": "Some other organizations have split this role up into two or three. I think in all cases, if you really are serious about this topic and the reason and you realize that you cannot achieve the business transformation that you want to achieve without managing that data first, then you, you have to commit intellectually and then resource wise to having a person that's going to lead that work."
+    },
+    {
+      "start": 1344,
+      "text": "But that person alone can't do all the work, right? They don't have a magic wand and going to make all this go away. And, and, and it's not going to be easy. They're going to have to enlist the organization. So it's a commitment of, of people, of processes of some dollars and technology, but do it."
+    },
+    {
+      "start": 1365,
+      "text": "And This is why you want to go back to this business outcome. You do it because you need to do it, and you need to do it to drive your outcomes. You don't just do it for data's sake, for sure. And you don't do it on every single piece of data that you have. You do it on the data that matters most."
+    },
+    {
+      "start": 1382,
+      "text": "Excellent. Understood. I do want to pivot for a moment too and kind of go over more or less how you got into this passion for data and data strategies. More or less going over the hero's journey where you started off from kind of lessons learned along the way that more or less shaped your passion for data management and strategy and key lessons learned along the way for upcoming up and coming CD OS or just companies interested in creating a data strategy. So how did I get involved in this? I actually kind of, I got volunteered into it. I would say my first job"
+    },
+    {
+      "start": 1418,
+      "text": "straight out of college was at IBM and I spent many years at IBM on the technology side and then I into in IT and I had a very, very good boss who we had been going through a major business transformation inside the company in sales and the business transformation was taking very, very long."
+    },
+    {
+      "start": 1440,
+      "text": "It was ACRM customer relationship management transfer and the, and the, the project was delayed because the underlying data was very bad. And it's so there was a lot of data cleanse cleansing that wasn't done. Our customer data was just inconsistent, outdated, bad quality, all of those things and it was causing more and more delay. So I had a very insightful boss at the time who said, Maria, you know, I've kind of was known for being able to turn projects around."
+    },
+    {
+      "start": 1472,
+      "text": "They said, well, can you go here and fix this data problem for CRM? And I said, OK, never really had done specific data programs, right? Had kind of all part of a major transformation, said sure. And so we did. We got the project back on track. And then from there, the same very smart executive said, you know, what you're doing here makes a lot of sense for other kinds of data."
+    },
+    {
+      "start": 1498,
+      "text": "Why don't you just start, why don't you take product data and then finance data? And it's little by little. We created this first center of competency for data had 1000 people in. I mean, it was a very large organization had it had technology, it had business, it had architecture and had operations."
+    },
+    {
+      "start": 1516,
+      "text": "I mean, it was very, very big. Of course, everything in IBM is was big back then. But so that's when we got started and I went back to school. That's when I got, went back to University of Miami and I, so I had an undergrad and computer science, but I went back to school and got my MBA and my MIS at University of Miami graduate program. And then I love the marriage of the technology with the business and driving business outcomes, right? So I know how to can, I can read an annual report and I can not only understand it from a"
+    },
+    {
+      "start": 1549,
+      "text": "financial perspective and what that all means, but I can hear, I can listen with data ears and I can hear when companies say they want to do XY and Z, that XY and Z is very data intensive."
+    },
+    {
+      "start": 1565,
+      "text": "And that has come from this kind of combination. Where my career is really headed is this combination of data with business and why I'm such a big believer that that is the way to success in these programs and, and why did the master class, why I've done, you know, a lot of other kind of work on this topic. To me, AI is just another tool in the toolbox of data and data management and another reason to manage data because AI is all based on data, right?"
+    },
+    {
+      "start": 1599,
+      "text": "Whether you're creating the new AI data models or the large language models or whatever it is, if your underpinning is not right from a data mod, from a data perspective, you won't get the results you need. So to me, AI is exciting because it's elevated the importance of managing data, and it's also so you know where the money is going, so you have to follow the money. In corporations, everyone seems to be really excited about this, this new technology and doing the necessary investments, but they're, they're waiting for"
+    },
+    {
+      "start": 1633,
+      "text": "results. I mean, a lot of companies, what they're doing is they're all piloting AI and they're all in kind of that mode. But they want to see outcomes. And again, you're not going to go achieve outcomes until you've got all the pieces there. Right."
+    },
+    {
+      "start": 1649,
+      "text": "No, that's, that's an incredible talent though that you mentioned where you could gleam like a company's financial statements or earnings pull and kind of determine from that what are their objectives and what data they need to go after to more or less hit those objectives. That's credible. Yeah, yeah. It comes with your practice, right. But it's, that's what I'm saying. You kind of have to listen with data ears and it's all possible, right?"
+    },
+    {
+      "start": 1673,
+      "text": "It's definitely possible for those, for those of us that have been in this profession for a while to develop those data ears. But but it needs a little practice for sure. Awesome. No, thank you for sharing all those insights. I do want to leave off on, you know, we like to do this thing with our audience. If you had to give some words of advice or words of wisdom to our audience, regardless of topic, yeah. Do you have any insights or lessons learned you'd like to share?"
+    },
+    {
+      "start": 1698,
+      "text": "Well, I look, I, I, I want to go back to the AI topic because I do think this is going, this is a controversial topic. I mean, there are some who say AI will be the death of, you know, the death of all workers or, you know, AI will solve every single problem. And I think at the end, it's, it's another tool in the toolbox."
+    },
+    {
+      "start": 1717,
+      "text": "It is important to understand how to use AI because it's going to be in every single business process and every single company in some way, shape or form. So I, it's really important to know how to use AI in the right way and, and it could be a tool for you, whether it's ChatGPT or some of the other great AI tools, but also understand it's real limitation and, and there are limitations, technology, false positives, all sorts of things. I am, I am on team human, right?"
+    },
+    {
+      "start": 1748,
+      "text": "So I'm, I don't believe AI is going to take over the world. I think that there's quite a bit of difference between artificial intelligence and human intelligence. And what makes us human is all of those other skills around how we learn around communication and social and, and, and just watching other people behave and others, those those things are not going to be easily taken over."
+    },
+    {
+      "start": 1774,
+      "text": "And that's what makes it special. So as much as you want to use all this technology, you also have to follow your gut and your gut will tell you. And following your gut, your gut and your brain are connected and you will use that tool as well. So yeah, it's a great time to be in this topic, but also everyone should really understand the pluses and the minuses. Really well set up context to I also am on TV human sodas. Good."
+    },
+    {
+      "start": 1801,
+      "text": "Miss Bullard, thank you again for joining us on the show. If our audience members wanted to reach out to you or what should they do? Where should they go? Yeah, LinkedIn. I am on LinkedIn, so just invite me to connect. I'm happy to connect. Well, to our listeners, thank you again for joining us on another episode of Approaching Infinity."
+    },
+    {
+      "start": 1820,
+      "text": "Hope you all have a good rest of the evening. Take Care now. Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes, and feel free to reach out directly on LinkedIn at Justin Roopnarine."
+    },
+    {
+      "start": 1836,
+      "text": "Read on Instagram at Jr. Live 7 or Twitter at Justin. Under score. 777 under score."
+    }
+  ]
+}

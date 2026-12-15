@@ -1,0 +1,266 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/124492705/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-31%2F430900234-44100-2-5518d98eee074.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Good morning, good afternoon, good evening. I'm pretty excited to have Justin Roopnarine. I'm so sorry if I didn't say that right, but you'll reintroduce yourself from Limitless Capital. And I'm really looking forward to talking to you about, you know, AI and some of the investment strategies you do."
+    },
+    {
+      "start": 18,
+      "text": "And really have a really cool background coming from the Air Force and SpaceX and all that. But yeah, Justin, why don't you go ahead and introduce yourself and we'll kick it off. Thank you, Dean. It's great to be here. Now you got that perfectly, Justin Roopnarine. But yeah, as for myself, I mean, I'm a partner at Limitless Capital. We're essentially a fund that focuses in the global equity space. Our team is basically just a bunch of engineers that work and occasionally solve interesting problems around risk management, alpha generation,"
+    },
+    {
+      "start": 50,
+      "text": "and just pretty fun team to be around. So that's a quick story about us. And as far as my more or less day-to-day responsibilities right now, I mean, they kind of have three vertical scalar operations for finding our investment thesis and then facilitate the capital introductions."
+    },
+    {
+      "start": 67,
+      "text": "That's primarily what I'm working on right now. Yeah, excellent. So I'm kind of interested to learn about this. So Limitless Capital describes its strategy as efficient, hedged, and uncorrelated. Like what does that mean in like plain English? Gotcha. So just to preface, hey, this is non-investment or financial legal tax advice of any sort. It's building my own opinions here and kind of reflecting what we do. But yeah, I mean, our slogan, right? Uncorrelated, hedged, efficient."
+    },
+    {
+      "start": 97,
+      "text": "Right? You know, they sound like buzzwords. But let's dissect them, right? And to kind of dissect them, see, I'm getting over old. I want to step back, right? Are you familiar with what like a fund more or less does before I hop into the three? Yeah. So yeah, and it's for our listeners too. So, but I think everyone kind of understands what a fund is. Yeah. Let's take a quick, hey, essentially a group of investors, LPs, partners, that pool money together in a vehicle, that vehicle goes out, makes investments. Hopefully those investments return capital back to the pool, they appreciate, and those capital appreciation get returned back to the investor, right? It's"
+    },
+    {
+      "start": 131,
+      "text": "kind of not first topic, right? Efficient. I would argue that the fund vehicle itself is the most efficient way to grow long-term capital. It is the vehicle which has kind of built a lot of nations, businesses, etc. around the world. That very intellectual innovation, it's like combining money with a bunch of other partners, LPs, investing, bringing it back, is the efficiency. And how do we do that? The vehicle itself is efficient. At Limitless Capital, we primarily utilize what's called derivative options, global equities, right? A mouthful."
+    },
+    {
+      "start": 168,
+      "text": "Long story short, an option is, it's a way to have varying exposure. Basically, you don't always have to say black or white. Now, let me ask you in the audience, if you ever invest in a stock, there's probably three ways it can go, up, down, or sideways."
+    },
+    {
+      "start": 186,
+      "text": "All right, assuming you're just buying two to three aren't really the best for you. At least I'd like to say, but the options are unique, such that you're able to really customize and tailor your exposure. So you're able to make positions or exposures that could profit in all three just from one position, and that's unique. So efficient in that manner. Let's move on to hedge. Admittedly, Limitless Capital is a hedge fund. I know that in some contexts might have a negative connotation, but at the end of the day, going back to what I said, a hedge fund is just a vehicle. A hedge fund primarily invests in equities, markets, technically, depending on your"
+    },
+    {
+      "start": 223,
+      "text": "mandates, you can invest it quite a lot. It's the most versatile in our opinion. Now, traditionally when we hedge, going back to that exposure conversation, when you're just say long only, you're just have bought a stock, right? Are you really hedged? What if a stock crashes? You're investing in what? Beyond. Let's take another example. You bought a house. I think maybe a lot of people are more familiar with real estate. You buy a house, you maybe rent out some rooms for your buy-in apartment building. What if the market crashes? What do you do?"
+    },
+    {
+      "start": 251,
+      "text": "Hedging is extremely important. And it goes hand in hand with risk management. Now, all our positions more or less have a varying degree of a hedge associated with them. So we have some protection. Now, I don't want to get too deep into the thesis and whatnot, but that's the, I guess, the ethos behind the hedged portion. Now, uncorrelated. Now, it's probably the most interesting and dynamic to explain. So we're efficient because of the vehicle and kind of the securities we use. We're hedged because of the nature of how we structure our exposures."
+    },
+    {
+      "start": 279,
+      "text": "And we're uncorrelated to what we say is like the general markets. Maybe you've seen the news, markets are up, markets are down, real estate market is up, venture is up or whatnot. By varying our exposure and kind of doing a little bit more sophisticated strategy, you like to think we're able to make it so what's called our beta or essentially like correlation to the market isn't always wanted. It is always levered. It can be a little bit lower, higher depending on the strategy depending on our market thesis what we're doing at that point. So uncorrelated because of the particular instrument we're using it's a lot easier to get returns that don't"
+    },
+    {
+      "start": 314,
+      "text": "necessarily reflect what the market is doing. Now I know that was a mouthful and I felt like I talked a lot but hopefully you know those are the ethos of our funds of our fund and they make up what we do and the problems we solve. So your fund focuses on what relative value option based strategies across equity markets. What opportunity did you see in the option market that made this the right strategy to build around? Yeah, so exactly now on the head, right? Relative value strategy. Now relative value kind of long story short, there might be"
+    },
+    {
+      "start": 346,
+      "text": "misprices, right? Some things might be valued higher or lower than what one might expect or the market determines certain things might be valued higher or lower and we kind of take advantage of those price discrepancies long story short. Now to your point like why the options market? Why this third type of instrument? Let's come back to that example, right? You know, that the stock can move one of three ways now specifically with options, right? You're not just betting on something to go up. You're not just betting on something to either go down. You can make a variety of, for lack of better words, little bets for options buys or sells that mimic"
+    },
+    {
+      "start": 383,
+      "text": "a different exposure. So you can say, all right, I think this XYZ might go up in the next six months, but I'm not entirely sure. Maybe I'm a 50% sure. You can make it exactly that. You don't have to put in a bunch of money or you don't have to invest. I just hope it goes up. I don't know when my exit will be. You can make very specific directional and/or hedged bets or plays that reward you. And by doing that extra level of specification, you get rewarded from it. So that's why options, because they are the most versatile financial instrument that allows you"
+    },
+    {
+      "start": 415,
+      "text": "to take very unique reasons of exposure, while also being hedged and even speculated if you want. So a lot of investors think that options are speculative or high risk. How do you explain the difference between using options for discipline risk management versus gambling on market direction? Interesting point. Now, I'll preface this again. There's no right or wrong strategy, unless of course you've lost everything. Now, just to help me clarify, you're asking more or less why do you use the option rather than just to invest in something outright?"
+    },
+    {
+      "start": 448,
+      "text": "Yeah, I mean, it's just options associated with high risk. But you're using options for like discipline risk management. How do you talk to investors that would think, \"Okay, this is like gambling, this is higher risk.\" Understood, yeah. So you're right."
+    },
+    {
+      "start": 469,
+      "text": "The options, when I've spoken with a lot of just not, just people in general, right? There's an inherent riskiness or negative connotation with it. Right at the end of the day, it's just a tool. Just like how the fund is a tool, just like how a stock is a tool. Why people think and to the point maybe it is, is because of leverage you can get. A single options contract is so to say, it represents 100 shares. To buy 100 shares of, I don't know, stock XYZ, that might be quite a bit of money, but with an option, like I said,"
+    },
+    {
+      "start": 501,
+      "text": "going back to the exposure discussion, you're able to put up a lot less capital up front for a bigger notational position size. Now that's risky. What if you're on the wrong side of that debt? You just essentially leverage yourself on the right side of something you don't want. But it all goes back to that discipline exposure. You have to understand maybe from just an individual point of view, maybe not institutional, how much are you exposing yourself to? If you, so to say, sell premium, that you're basically making a bet, going to say, \"I'm going to get paid now,\" or say something doesn't go above a certain level, doesn't go"
+    },
+    {
+      "start": 534,
+      "text": "below, whatever. Sure. You're putting up a small little bet, collectance of premium, but do you understand your exposure? If that thing goes wrong, you shouldn't be placing bets if you don't know or not. Well, in that case, you're gambling betting, right? I would just summarize this all with options are a tool, much like any other financial instrument. They allow you to get a higher degree of leverage than a lot of other instruments would. At the end of the day, it's discipline risk management that allows one to understand, \"Hey, this is my exposure. This is my risk. I'm not going to take the same exposure I will with like so does a stock trade or whatnot."
+    },
+    {
+      "start": 571,
+      "text": "I'm going to hedge this appropriately such that I'm covered.\" It's more or less just an understanding of the way that the dynamics of the instrument work rather than it's inherently risky. It's like, \"Did you understand what you're exposing yourself? Did you understand the actual dynamics of the trade?\" Without getting too into the might issue. Yes, it works like if you're going to take risk by using options. But the position you take in, you know a correlating opposite position that would offset that if something goes bad and that's how you reduce risk or is that what you guys do?"
+    },
+    {
+      "start": 605,
+      "text": "It's a way, right? I guess I'm not. Financial, investment, legal or tax device. But that's a good, that is kind of the key of the, you know, not even ours, but like in general, right? If you are, let's go with an example. Maybe if you were betting that something, so to say, stock XYZ is going to go up, you're just very bullish on the stock, right? You just put, you know, a certain amount of money, your net worth into it, right? And you just wait."
+    },
+    {
+      "start": 629,
+      "text": "That's kind of the typical, you know, what your 401k does, what your IRA, etc. Your risk there is what if you're wrong, right? It doesn't go up. It goes down sideways. Yeah, maybe it goes up, but in 20 years from now, or maybe your time horizon, what you expected with the option."
+    },
+    {
+      "start": 649,
+      "text": "Like I said, not financial or legal or tax advice, but you can put an exposure such that, you know, I like stock or I like XYZ, right? I think it's going to go up. I'm just not exactly sure when, I don't know how. I don't want to put up all my capital and tie it all up into this one investment. I'm going to make a position such that, you know, maybe at this level, you know, XYZ drops 20%. I'm comfortable taking that. I'm comfortable taking the shares. I can place, so to say, an options trade like that. If it drops there, sure, I'm getting rewarded or putting"
+    },
+    {
+      "start": 681,
+      "text": "that bet on. I'm collecting a premium, which basically means you're getting money into your account. And you're also taking shares at a level you want. Now for the hedge, right? Man, what if all of a sudden I was completely wrong about XYZ? XYZ went from, so to say, 100. I was comfortable taking at 80. Man, this thing dropped to like $5. It's a penny stock now. You could put an offsetting trade. You use a second option trade right under your first, where it's like, hey, if it drops to 75, I want kind of my insurance. I have the right to sell. So you're basically making two kind of simultaneous bets over time, basically saying I'm comfortable"
+    },
+    {
+      "start": 715,
+      "text": "taking it at, so to say, 80. I'm getting premium from making that bet. I'm also placing another respective, so to say hedge trade or protection. And if this thing drops and becomes a penny stock, I'll protect it. Sure, I'm going to lose a little bit on that spread between 80 and 75, but that's a lot of a hell better than taking it behind 80 and, you know, or the stop's at zero."
+    },
+    {
+      "start": 738,
+      "text": "Now, as opposed to going back to that stock example, maybe before, I actually have been holding it, right? You're just holding it long, maybe it goes up, it drops to zero, that's your entire position. So it's just different exposures and different way of thinking about it. It's not inherently risky. I would argue it's kind of a more, you're just able to better tailor your exposure, your risk exposure, your position exposure, etc. Does that help? Yeah, that was pretty good. So you have an engineering and mathematical finance background. How has that shaped the way you think about markets, risk and portfolio construction? Interesting. Yeah. Yeah, my background primarily"
+    },
+    {
+      "start": 775,
+      "text": "the electrical engineering undergrad, financial engineering graduate, how has it shaped it? Well, essentially at the end of the day, I like to think of engineering as interesting. You want to solve problems, right? Come up with refined processes, etc. It's helped a lot. At the end of the day, portfolio management, risk management, etc. is a series of essentially, it's a decision making process. There's no absolute SOP where it's like if this goes up and this goes down, this whatever, there's no step arch, step one, do this, this, this, but it just helps you frame."
+    },
+    {
+      "start": 810,
+      "text": "It helps you make a series of, so to say, a framework around risk. Yeah, that makes total sense. Driven by, so to say, like quantitative levels, smart gate. You're essentially putting your decision making, risk making process on paper and you're testing. You could test out your exact risk process. That's what engineering teaches you. You have a hypothesis. You want to solve a problem. Our user hypothesis, go out, test, experiment, see what happens, get the empirical data. Same thing with the risk management framework and the approach portfolios."
+    },
+    {
+      "start": 843,
+      "text": "We think this is a good risk management tactic. Test on a paper trade, whatnot. It didn't go well. This is what happens. Whatever this happens, that's how it applies. You're solving, so to say, the problem of how do you best manage portfolio in terms of risk and reward. Yeah, that's interesting. Limitless emphasizes research, analytics, and continuous refinement of its options framework, which you just talked about your framework that it's not standard operating procedure, but it gives you the framework to make decisions. But what data matters most when evaluating liquidity, risk reward, and a trade, the ups and downs, the validity"
+    },
+    {
+      "start": 882,
+      "text": "vitality of the market? What data matters most? When you put it like that, it's interesting because so many things come to mind, but at the same time, just going from the overall, hey, what are your numbers you should look at every day?"
+    },
+    {
+      "start": 898,
+      "text": "Of course, keep hitting on your exposure. What in terms of so to say like delta or delta dollars, how much are you exposed? And options we call them in Greeks, just looking at those levels, interpreting what they mean for your portfolio. Of course, we got to get back to that just portfolio management one on one. All right, what is your NLD or net liquidation value?"
+    },
+    {
+      "start": 918,
+      "text": "What are your margins? Is your initial maintenance? Just a general thing of their depending on your portfolio type. Understanding your own portfolio's numbers. Is it healthy? Is it not? What's your exposure? And then going back to the market. Once you got your house in check or your fundamentals in order, what is your portfolio telling you? Sure. What are the securities you're invested? How are they trending over time? What does that mean to you?"
+    },
+    {
+      "start": 942,
+      "text": "I'm trying to steer this fine line of I don't want to... It's multi-dimensional. Yeah, exactly. Yeah, I mean, it's a lot. It's a lot to think about, but yeah, having a framework helps you pull all those dimensions in to kind of manage good outcomes, I guess. But it's pretty complex, it sounds like. So let me ask you another different question. So you served in the Air Force and Space Force launch operations. What did that environment teach you about decision making under this uncertainty that applies directly to managing capital?"
+    },
+    {
+      "start": 974,
+      "text": "Yeah, interesting. Yeah. So I was a developmental engineer or 62-echo in the Air Force Station over at Vandenberg, Space Force space. That was a really interesting time. Like I said, by so to say trade and education, I was always an engineer. I was like solving or thinking about complex problems in systems."
+    },
+    {
+      "start": 992,
+      "text": "The military taught me quite a bit of discipline. There's, you can imagine, the military is a vast array of just different people, systems, processes, all working to solve different problems for our case, the United States of America. My particular vein in my career was really interesting. The problems we were mainly working on were how do we assure US access space and various other software efforts and just really learning the different people, how they interact with one another, the systems we were creating to get after the mission and documenting that all"
+    },
+    {
+      "start": 1026,
+      "text": "down before the heyday of all the LLMs and whatnot. It was crucial. How did people truly work together? What was the most efficient? Can we write this down and actually describe what we're doing while we're doing it? How do we evaluate it both qualitatively and just, you know, do we think we're doing the right thing? So that was interesting to actually think about those systems, understand discipline in that manner and kind of see how they were applied over time."
+    },
+    {
+      "start": 1052,
+      "text": "So did you then kind of write down a decision framework? Is that what you kind of learned from the Air Force and Space Force that like to make decision making under uncertainty, let's kind of put down a decision framework and then you can apply that to managing the capital or I mean I don't want to put words in your mouth. As far as what happened in Limitless Capital was kind of like those are the building blocks. The key takeaways from the military were was kind of building these decision making frameworks, not just to work well at that time not towards so to say managing"
+    },
+    {
+      "start": 1084,
+      "text": "capital but just in general. How do you make this decision making framework that helps to make this process more efficient, better, get the results you want, actually recording every little thing down, are we getting efficient, are we getting faster?"
+    },
+    {
+      "start": 1101,
+      "text": "And the key is the requirements aren't always clear. You have to create these decision making frameworks under ambiguous environments and requirements. So when you don't actually know what target you're trying to hit, but you have a good idea of what direction you want to go, that's the key. How do you make this framework where it's variable enough, keep adjusting, you don't know what you want to get towards the server, you have an idea of the right direction under these ambiguous environments, operating procedures. How do you do that? That's what I think the key takeaway for my Air Force Square was, building that out and learning from it over"
+    },
+    {
+      "start": 1133,
+      "text": "time. Yeah, because I run a tech company for the last 37 years. And I have to do that with uncertainty when tech changes. We've been through a lot of tech iterations, but in the beginning, there's just a lot of uncertainty and ambiguity, but directionally, you have to keep moving because you can't stop. But then as you learn more information, you make different decisions."
+    },
+    {
+      "start": 1155,
+      "text": "And I just reflect on what you said there. That's a good learned skill to have. I learned it over many years running a tech company, but that was cool that you learned that skill in the Air Force and Space Force. Thank you. Yeah. So let me ask you another question. In launch operations, you can't ignore the small signals because they become major risk. But investing, what are your early warning signals that you watch before a trade or a strategy needs to be adjusted?"
+    },
+    {
+      "start": 1184,
+      "text": "Yeah. I mean, just speaking from my own personal point of view, not Leland Techs, it's just, luckily now, these trading systems, of course, you should have, so to say, a written investment thesis and risk management, I think everyone, regardless of level, should have that for their own portfolio. The basic questions, what is your time horizon? What kind of returns are you looking to make? How much risk, so to say, will take on, answer those and build your investment thesis and framework around that. I think everyone should have that. And depending on what you write out"
+    },
+    {
+      "start": 1217,
+      "text": "there, this is what your signal should be. So take it just from the top, right? Say you are, I don't know. Maybe your kids are in college now, you're kind of just looking to maybe retire soon. Do you want to be taking a bunch of risk at this time? I don't know. I mean, maybe you want capital preservation. So in that case, your important metric should be maybe your nest exit and say your retirement fund. All right, that should be my number one, preserving this capital. So then that kind of determines this is the kind of risk profile I want. This is the time horizon I'm dealing with. I want to retire in maybe 10, 15 years. I'm not going to put anything"
+    },
+    {
+      "start": 1252,
+      "text": "into a super early stage startup. I mean, maybe it will depend on your thesis, but that really determines what you're going to invest in and the risk will work profile. Another example, right? Say you are, you just started off, maybe you're pretty high in converter on the tech space, down at 20 to 30 or whatnot. You have time, you're pretty familiar with, so to say, tech companies, the news to not becoming technology, what might trend, what might not."
+    },
+    {
+      "start": 1280,
+      "text": "You have room to take more risk, so to say. You want to become, so to say, have a legacy in the future or maybe make your own company but you don't have all the capital yet. So maybe you could maybe go about those two ways, save up your nest egg, build out your company or depending on your profile, maybe make some investments to more early stage startups. Now, I feel like I'm talking around your question. Yeah, because like, not in a reputable because like, what are the early warning signals you watch for? Like when your seat goes wrong. So that's the key to talk about is more of a like risk tolerance and time frame when you need capital and but like, what are early warning"
+    },
+    {
+      "start": 1316,
+      "text": "signals you watch for before a trade or you adjust your strategy? Yeah, so I'll talk about in general because I don't want to get into the specifics of the fund itself and any perception of offering investment advice or whatnot, more fun strategies. But I mean, it kind of hits on the nail on the head there, right? Hanging your investment pieces, you're going to know your numbers."
+    },
+    {
+      "start": 1335,
+      "text": "And it's kind of similar based on the personal level, all the way up to institution. If your margins, if you have a margin threshold, and you see your positions, their value all of a sudden is decreasing, and you don't understand the reason why, that should be a big glaring red flag, right? Why your position is increasing or how close are you to your margins? If you see your NLV, going back to that portfolio example with someone who wants to retire, if you see your portfolio shrinking, why is that happening? Why is my net? These should be big glaring red flags."
+    },
+    {
+      "start": 1365,
+      "text": "Now look at your investments, look at your thesis, your risk framework. It should tell you where to look, why to look there, what's going wrong. And then you can easily address it. So it's usually, there's not some hidden, at least to my knowledge, not some hidden little metric or number that institutions look at. It's going to be those big glaring red flags that should be obvious. That's where you're looking first. Does that help or makes sense?"
+    },
+    {
+      "start": 1388,
+      "text": "Yeah, that definitely helps. And yeah, it comes back to the framework of decision making, that input where you first started talking about between time frame to cap, use of capital or risk tolerance. But yeah, no, that answers it. Now, limitless, useless transparency, integrity, collaboration, it's core values. But like, everyone just kind of cares about performance. That's what gets attention. But how do those values affect the operating system of your firm? So I mean, at the end of the day, we're relatively newer. And when you just read off"
+    },
+    {
+      "start": 1422,
+      "text": "those core values, admittedly, they sound a little bit, so to say, I'll be honest here, they sound a little bit generic. But they're the core, like, hey, this is what you should do. If you're placing money with a fund or any investment for that matter, it should be transparent, collaborative, or whatnot. How do we do that is how we want to more or less set it apart, right?"
+    },
+    {
+      "start": 1445,
+      "text": "Especially with the smaller team you currently have right now, how do we set ourselves apart and actually offer transparency to our potential LPs? We utilized AI to quite a significant extent to help facilitate that where it's like, if you were an LP, you've been invested in so to say, maybe a larger institution. Do you know where your capital is right now? Invest if... Is it in like home A or maybe startup company B or what happened with it? Sure, you're going to get performance and to your point, yeah, I mean, if you see a number that says, \"Are you got,"
+    },
+    {
+      "start": 1478,
+      "text": "I don't know, 3, 4, 5X?\" I mean, I'm sure you don't really care what your thing is, but not everyone wants 10X. Some people want capital preservation, but going back to the original point, what we can do now with transparency, especially with the advent of, not advent, but just greater integration with AIs and respecting technologies, including OutLems now, is truly offered a much more granular view for LPs. Where exactly is their capital going? Why is it going there? What is the risk with this investment? And very granular all the time, right? Hey, this is where your investment"
+    },
+    {
+      "start": 1511,
+      "text": "is, so to say, right now. And not just for limits, for any kind of fund or similar investment firm of that matter. This is where your capital is. This is where the risk is. This is how the risk develops day over day. And now it's a lot easier to get these reports, of course, reviewed by legal counsel and the respect of other partners and these back to LPs. It's like you understand, hey, this is how my investment is trending. This is my exposure right now. This is the time horizon so I can actually see. So you had an LP that wanted, I want a tenant to turn in two years."
+    },
+    {
+      "start": 1540,
+      "text": "They kind of see how that's trending. I mean, honestly, depending on how granular you want to get day by day, you really want to get down to that level. Does that help? Yeah, that helps a lot. So looking forward, how do you think AI and better market data and automation will change option trading and asset management? You talk a little bit about it, like you have like really good reporting and transparency of trending and risk. You already talked a little about that, but what else can you share? In general, how would more or less change the market,"
+    },
+    {
+      "start": 1572,
+      "text": "so say change strategies? From your perspective, how do you think AI, data, automation is going to change option trading and asset management? Interesting enough, with a lot of these option trading in particular and other derivatives, there's really a lot of good data out there, down to micro, down to quite significant precision. How it would change? The key is there's so much data. In fact, sometimes you could argue there might be too much. You get"
+    },
+    {
+      "start": 1606,
+      "text": "analysis paralysis. But AI, inherently the new LLMs that have just recently taken everything, they allow you to just better interpret data. It helps significantly improve your judgment. It doesn't replace accountability, but I'm able to quickly understand a lot of numerical data, a lot more quickly see where it's trending just from utilizing one of these LN tools. Now you can still do that even before LN is just running it through a script or whatnot, but it just helps bring that deeper layer of insights, better judgment, greater sophistication."
+    },
+    {
+      "start": 1645,
+      "text": "Now I know I kept it broad, but long story short, helping you make more sense out of your data, even more so than before. Yeah, great. And was there a question you wish I would have asked you? Yes, for some reason. Yeah, I'm getting that. So I was taking in apologies. But question here, you know, a lot of people, AI inherently, you see a lot of these businesses, right, where they say, you know, AI is a strategy and whatnot. AI inherently isn't a strategy itself, right?"
+    },
+    {
+      "start": 1672,
+      "text": "It's more or less leverage of your existing strategy. You got to have those like decision making frameworks, risk manager frameworks, etc, all in place. So I think that's a key there, you know how to address that. I mean, you know, for lack of a better words, having your head really knowing your strategy, and then also kind of a risk strike. We always talk about everything great that AI has done, especially in this space, but it's introduced new risks that we're still just trying to navigate through inherently, right? Of course, you have your kind of red flags, your data privacy risk, you know, modeling, are you modeling the right thing? Is"
+    },
+    {
+      "start": 1706,
+      "text": "it doing the math correctly? Over-reliance, right? You know, people always say, \"I can replace X, Y, and Z now with this LLM tool,\" but now are you over-reliant, so to say? I mean, did you just cut an entire department, replaced the \"A\" but now you're just over-reliant on the LLM itself?"
+    },
+    {
+      "start": 1724,
+      "text": "I mean, of course, the usual hallucination, reputational, would you ever use AI to talk with a client? A lot of people have it writing emails, you know, at the end of the day, if it's writing from your inbox, you know, you're the one communicating false statements or whatnot with a client. There's so many risks that AI has introduced, but I still think we're trying to fully flesh out what's the best practice of SOP and decision-making framework for other words."
+    },
+    {
+      "start": 1749,
+      "text": "I mean, if you have any answers, let me know. I don't know. I mean, that's kind of the question I want answered. What's the question? There are processes, but everything you said is right on. But yeah, every day they get better, but that's where you have like, yeah, human in the loop, based on risk of exposure, whether it's a relationship or legal, or you guys have to be financially compliant. And so, yeah, it's like how over time, once you build up trust in the workflow or the agent or the AI, you can let it go more autonomous, but some things you'll never"
+    },
+    {
+      "start": 1784,
+      "text": "let go autonomous. And so it's based on the use case. And, but there's, there is this huge assumption of over-hyped of the capabilities that it's really a co-worker, it's a good name, you know, Claude and others use Microsoft, but it's, you know, they've, they, well, I'm happy that now they've kind of reframed the narrative. It's working along teams instead of replacing teams. So I think that's like the narrative for now. That's the right narrative. And we'll all know, like for all of us that are working with it every day, like, you know, the hype, but everyone"
+    },
+    {
+      "start": 1817,
+      "text": "else reading the headlines, they just believe AI can just replace workforces. It's just not true. So, you know, I agree with everything what you said. Thank you. Yeah. Interesting times of navigating. Yeah. But it's amazing what you can do. And then like a lot of us that are building the tooling and the workflows and the harnesses to leverage LLM, like you're, you're trying to glue in all the data and context. And you're also trying to put guardrails because you know, it's a probabilistic thing and trying to create more determinists to your outcomes. And, but then as they get better, they have to start, you remove the guardrail. So it's like this ever evolving"
+    },
+    {
+      "start": 1850,
+      "text": "process, but no, but it's good for people to hear what you said. It's because of just kind of settling down this macro view of what unfortunately a lot of big tech companies were saying, and now are starting to change their, their narrative, which is good. Yeah. I completely agree. Yeah. Well, Justin, I appreciate you coming on. How can people get in touch with you?"
+    },
+    {
+      "start": 1870,
+      "text": "Yeah. So if you want to just reach out, ask any question, anything you heard today, LinkedIn is the best way, right? I mean, it's just honestly my full name, Justin Roopnarine, and looking forward to it. Yeah. Awesome. Well, thanks for sharing. Yeah. Hedge funds, option training, it's quite complex. And so thanks for kind of demystifying some of that. So thank you for coming on the show. Thank you, Dean. Look forward to another one. Yeah, great."
+    }
+  ]
+}

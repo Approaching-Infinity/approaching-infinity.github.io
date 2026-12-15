@@ -2,9 +2,8 @@
 /**
  * Sync episodes from the podcast RSS feed into src/content/episodes/.
  *
- * The feed controls episode identity and numbering. New pages include publisher
- * artwork, a sourced listener excerpt and safe show notes. Later runs fill
- * missing provider links as directories catch up and preserve editorial fields.
+ * The feed controls identity and numbering. Every pass retries missing assets
+ * and platform links without replacing reviewed portraits or questions.
  *
  * Numbering follows the convention already in the feed:
  *   - <itunes:episode> present  -> mainline episode, that number
@@ -15,15 +14,16 @@
  * Usage: node scripts/sync-episodes.mjs [--dry-run]
  */
 
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { readFile, readdir, writeFile, appendFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { XMLParser } from 'fast-xml-parser';
 import { episodeNotes } from './episode-feed-content.mjs';
+import { enrichEpisode } from './episode-assets.mjs';
+import { publicTitle, episodeDescription, episodeGuest, listeningCue } from './episode-editorial.mjs';
 import { loadEpisodeCatalog } from './episode-catalog.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const EPISODES_DIR = join(ROOT, 'src/content/episodes');
 const FEED_URL =
   process.env.PODCAST_FEED_URL ?? 'https://anchor.fm/s/aaecdd08/podcast/rss';
 const DRY_RUN = process.argv.includes('--dry-run');
@@ -66,12 +66,12 @@ function readFrontmatterField(text, field) {
   return m ? m[1].trim().replace(/^["']|["']$/g, '') : undefined;
 }
 
-async function existingKeys() {
-  const files = (await readdir(EPISODES_DIR)).filter((f) => f.endsWith('.md'));
+async function existingKeys(episodeDir) {
+  const files = (await readdir(episodeDir)).filter((f) => f.endsWith('.md'));
   const keys = new Map();
   const guids = new Map();
   for (const file of files) {
-    const text = await readFile(join(EPISODES_DIR, file), 'utf8');
+    const text = await readFile(join(episodeDir, file), 'utf8');
     const frontmatter = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/)?.[1] ?? '';
     const guid = readFrontmatterField(frontmatter, 'guid');
     const entry = { file, text };
@@ -104,6 +104,7 @@ function buildMarkdown(ep) {
   else lines.push('episodeVisuals: ' + JSON.stringify([{
     src: '/guests/approaching-infinity-logo.webp', alt: 'Approaching Infinity logo', kind: 'episode-artwork',
   }]));
+  if (ep.listenerQuestion) lines.push('listenerQuestion: ' + yamlString(ep.listenerQuestion));
   if (ep.listenerSummary) lines.push('listenerSummary: ' + yamlString(ep.listenerSummary));
   lines.push(...platformFields(ep.links));
   if (ep.bonus) lines.push('bonus: true');
@@ -113,11 +114,9 @@ function buildMarkdown(ep) {
   return lines.join('\n');
 }
 
-async function main() {
-  const res = await fetch(FEED_URL, { headers: { 'user-agent': 'approaching-infinity-site' }, signal: AbortSignal.timeout(15000) });
-  if (!res.ok) throw new Error(`Feed fetch failed: ${res.status} ${res.statusText}`);
-  const xml = await res.text();
-
+export async function syncFeed(xml, { root = ROOT, dryRun = DRY_RUN, catalog = loadEpisodeCatalog, assets } = {}) {
+  const episodeDir = join(root, 'src/content/episodes');
+  const pending = [];
   const parser = new XMLParser({
     ignoreAttributes: false,
     attributeNamePrefix: '@_',
@@ -128,10 +127,19 @@ async function main() {
   const items = Array.isArray(rawItems) ? rawItems : [rawItems];
   if (items.length === 0) throw new Error('Feed contained no <item> entries; refusing to continue.');
 
-  const { keys, guids, filenames } = await existingKeys();
+  const { keys, guids, filenames } = await existingKeys(episodeDir);
   const created = [];
   const enriched = [];
-  const findLinks = await loadEpisodeCatalog(items);
+  const findLinks = await catalog(items);
+
+  async function complete(entry, item, notes, previous) {
+    const slug = entry.file.slice(0, -3);
+    const result = await enrichEpisode({ root, item, notes, slug, text: entry.text, dryRun }, assets);
+    if (result.pending.length) pending.push(slug + ' — ' + result.pending.join(', '));
+    if (!dryRun && result.text !== previous) await writeFile(join(episodeDir, entry.file), result.text, 'utf8');
+    if (previous && (result.changed || result.text !== previous)) enriched.push(entry.file);
+    entry.text = result.text;
+  }
 
   for (const item of items) {
     const guid = String(item.guid?.['#text'] ?? item.guid ?? '').trim();
@@ -141,7 +149,9 @@ async function main() {
     const episodeNumber = bonus ? 0 : Number(rawEp);
     const pubDate = new Date(item.pubDate).toISOString().slice(0, 10);
 
-    const title = String(item.title ?? '').trim();
+    const season = Number(item['itunes:season']) || 1;
+    const title = publicTitle(String(item.title ?? '').trim(), episodeNumber, season);
+    const notes = episodeNotes(item['content:encoded'] || item.description || item['itunes:summary']);
     if (!title) continue;
 
     const links = findLinks(item);
@@ -152,17 +162,14 @@ async function main() {
       const existingFront = existing.text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/)?.[1];
       if (!existingFront || (readFrontmatterField(existingFront, 'guid') ?? guid) !== guid) continue;
       const fields = platformFields(links, existingFront);
-      if (!fields.length) continue;
-      const updated = existing.text.replace(/^(---\r?\n[\s\S]*?)(\r?\n---\r?\n)/,
+      const previous = existing.text;
+      if (fields.length) existing.text = existing.text.replace(/^(---\r?\n[\s\S]*?)(\r?\n---\r?\n)/,
         (_all, front, close) => front + '\n' + fields.join('\n') + close);
-      if (!DRY_RUN) await writeFile(join(EPISODES_DIR, existing.file), updated, 'utf8');
-      existing.text = updated;
-      enriched.push(existing.file);
+      await complete(existing, item, notes, previous);
       continue;
     }
 
-    const notes = episodeNotes(item['content:encoded'] || item.description || item['itunes:summary']);
-    const description = notes.text.slice(0, 400).trim() || title;
+    const description = episodeDescription(notes.text, title, episodeNumber, season);
     const artUrl = URL.parse(item['itunes:image']?.['@_href'] ?? '');
 
     let slug = slugify(title);
@@ -180,34 +187,42 @@ async function main() {
       duration: toDuration(item['itunes:duration']),
       audioUrl: item.enclosure?.['@_url'],
       artwork: artUrl?.protocol === 'https:' && !artUrl.username && !artUrl.password ? artUrl.href : undefined,
-      listenerSummary: notes.summary,
+      guest: bonus ? undefined : episodeGuest(item, title, notes),
+      ...listeningCue(notes, title),
       links,
       guid,
       body: '<div>' + notes.html.replace(/\s*\r?\n\s*/g, ' ') + '</div>',
     };
 
     const entry = { file: filename, text: buildMarkdown(ep) };
-    if (!DRY_RUN) await writeFile(join(EPISODES_DIR, filename), entry.text, 'utf8');
+    await complete(entry, item, notes);
     created.push({ filename, title, episodeNumber, bonus, pubDate });
     keys.set(key, entry);
     if (guid) guids.set(guid, entry);
   }
 
-  if (enriched.length) console.log((DRY_RUN ? 'Would enrich ' : 'Enriched ') + enriched.length + ' existing episode(s) with provider links.');
-  if (created.length === 0 && enriched.length === 0) {
-    console.log(`Up to date. ${items.length} items in feed, nothing new.`);
-    return;
+  if (pending.length) {
+    const report = ['## Episode sync needs attention', ...pending.map(p => '- ' + p), ''].join('\n');
+    console.warn(report);
+    if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, report);
+    if (!dryRun && process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, 'pending=true\n');
   }
-  if (!created.length) return;
-  console.log(`${DRY_RUN ? 'Would add' : 'Added'} ${created.length} episode file(s):`);
+  if (enriched.length) console.log((dryRun ? 'Would enrich ' : 'Enriched ') + enriched.length + ' existing episode(s).');
+  if (created.length === 0 && enriched.length === 0 && !pending.length) {
+    console.log(`Up to date. ${items.length} items in feed, nothing new.`);
+  }
+  if (!created.length) return { created, enriched, pending };
+  console.log(`${dryRun ? 'Would add' : 'Added'} ${created.length} episode file(s):`);
   for (const c of created) {
     const label = c.bonus ? 'Bonus' : `Episode ${c.episodeNumber}`;
     console.log(`  ${c.pubDate}  ${label.padEnd(10)}  ${c.filename}`);
     console.log(`              ${c.title}`);
   }
+  return { created, enriched, pending };
 }
 
-main().catch((err) => {
-  console.error(err.message);
-  process.exit(1);
-});
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const res = await fetch(FEED_URL, { headers: { 'user-agent': 'approaching-infinity-site' }, signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error('Feed fetch failed: ' + res.status);
+  await syncFeed(await res.text());
+}

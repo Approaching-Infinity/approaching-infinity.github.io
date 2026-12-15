@@ -1,0 +1,390 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/73446057/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F73446057%2F358c3fa673dc8cefd244688d8ff044c9.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now, here's your host, Justin Roopnarine."
+    },
+    {
+      "start": 21,
+      "text": "Welcome back to the Approaching Infinity podcast, where we focus on all things finance, technology, and innovation. I'm very pleased today to have a special guest, Mr. Jeremy Barnett. He's the CEO and founder of RAD AI, or Remove All Doubt Intelligence, which is a platform focused on data-informed influencer marketing and content authenticity."
+    },
+    {
+      "start": 43,
+      "text": "He's an avid volunteer with the Orphan Starfish Awareness Foundation, which helps thousands of orphans with education, drop training, and placement. Finally, he's a three-time founder with two successful exits. Jeremy, welcome to the show. Anything I missed?"
+    },
+    {
+      "start": 59,
+      "text": "That's about it, but I appreciate you having us on here and looking forward to unpacking the world of artificial intelligence with you. Thank you for joining us. Let's go back into a bit of your history. As far as your journey and eventually leading up to the founding of RAD AI, let's talk. What made you start it? What problem were you trying to address?"
+    },
+    {
+      "start": 87,
+      "text": "I started RAD AI initially as a, I exited my last company in late 2017. It was a modest exit. It wasn't anything to be ashamed of. Also it wasn't anything that I could take any extended time off."
+    },
+    {
+      "start": 104,
+      "text": "Also I just get a little itchy so my wife was basically go do something, get out of the house. She was getting sick of seeing my face as much as she got kind of used to not seeing me. The idea was pretty simple. It was just somewhere between one and a half to two million dollars a month that we were spending in media at my last company before I sold it. We had inherent problems with the way we communicated with creators and influencers and how we would engage with them."
+    },
+    {
+      "start": 134,
+      "text": "So we created all these internal systems and processes in order to effectively manage a wide group of creators that were allowing us to not just use their profiles for paid advertising, but we're creating a consistent sort of evergreen environment for influencer or creator or key opinion leader based content."
+    },
+    {
+      "start": 154,
+      "text": "So we were really early in that ecosystem at my last company and we decided to build a product around fixing some of those efficient inefficiencies as the core as the core basis for launching Rant AI."
+    },
+    {
+      "start": 170,
+      "text": "Right, excellent. So let's try walking through a bit more of the example of problems to say I am a influencer or if I have a product I want to market or maybe both. I want to market a product and I have a large social media following your platform would more or less be the end to end solution to help out with this issue here."
+    },
+    {
+      "start": 190,
+      "text": "Well, yeah, so what we started as versus what we are today is two totally different things I should say. So the way we think about content creation is at the core authenticity level."
+    },
+    {
+      "start": 206,
+      "text": "In other words, authentic content typically generates quantifiably better return on investment if you're a brand. So as we evolved the company in 2021, we acquired a company called Atomic Reach, which is a natural language generation artificial intelligence."
+    },
+    {
+      "start": 222,
+      "text": "They had invested a significant amount of time and resources into the technology, but had trouble bringing it up to market. The technology itself was a persona based technology. At the end of the day, the tech would tell you who your persona is and then you could rewrite a blog or you could rewrite an email sequence tailored to that persona."
+    },
+    {
+      "start": 244,
+      "text": "And the reward for doing that would be better performance. In other words, a better performing blog or a better performing email or something along those lines. The problem was associated with more so market timing. The technology was highly innovative but there's a couple of incumbents that had beat them to market."
+    },
+    {
+      "start": 265,
+      "text": "And also I also say the problem that was being solved wasn't an expensive problem if that makes any sense. So when we acquired the company we decided to adapt the technology towards what I thought was a more elegant problem but keep the core principles which was how do we create more authentic, better creator campaigns."
+    },
+    {
+      "start": 285,
+      "text": "There was lots of reasons why we decided to start with the creator economy but we felt like the incumbents that were leading the space didn't really have anything all that special or disruptive. We also felt like our technology would be a welcome breath of fresh air. Just knowing what we know about budgets and how campaigns typically are around."
+    },
+    {
+      "start": 303,
+      "text": "If you have something that is reasonably worth testing you're going to be able to get some budget in the creator economy just because there's a lot of bouncing around with clients. So we kind of started with like a really simple like hey we can do it better. We understand the influencer economy intimately and we have a generative AI technology which is our quote unquote intellectual property."
+    },
+    {
+      "start": 325,
+      "text": "So we're going to start with the creator economy and the creator economy is really the first phase of our business model meaning we've started in the creator economy. But the vision of the company is much bigger vision than being an influencer marketing company that uses artificial intelligence. But that's certainly where we started and where we have traction right now."
+    },
+    {
+      "start": 343,
+      "text": "But if you think about or you ask like, well, where are we going or what are we doing? We're building the gold standard solution for creative intelligence for anything that has to do across the whole ecosystem of marketing tech. So that's not just creators and influencer campaigns, but it's blogs, email sequencing, paid advertising, web pages, any different market function that you would want to do as a brand or a marketer."
+    },
+    {
+      "start": 365,
+      "text": "You can literally use our platform to guide what you should do, why you should do it and how you should do it. Wow, excellent. Thank you for laying out the vision and the why behind it. That's excellent. You also just went into the big challenges you faced, whether it was through the acquisition, refining the process."
+    },
+    {
+      "start": 383,
+      "text": "You saw how the other companies who were in this field just weren't as efficient, and therefore you scaled, or the process of still scaling, right, AI into being the best and leader in this space. So before I think you can touch on the future a bit, I want to dial back a little bit if you can, and let's dive into a bit of the AI, like what, how exactly you doing the influencer marketing, how you making, judging the content authenticity if you maybe go a little bit into the tech, the AI itself."
+    },
+    {
+      "start": 417,
+      "text": "Sure, yeah. So we're, we do, our approach is totally different. So first of all, we've invested into data partners through a very robust API infrastructure that for the, at the creative intelligence level uses Reddit."
+    },
+    {
+      "start": 435,
+      "text": "We use subreddits that are connected to the brand and campaign to understand at the persona level what the interest topics and categories are. So before we recommend creators or influencers, we're developing AI-informed personas. And those personas are using several different data sources, but Reddit is the primary data source in that context."
+    },
+    {
+      "start": 453,
+      "text": "The reason why we use Reddit, I think, is for obvious reasons. We go to Reddit when you want the honest X, Y, or Z about any sort of topic. So we look at the different subreddits and categories that have a correlation to the brand and campaign objective. From there, you click a button and you start answering some prompts."
+    },
+    {
+      "start": 469,
+      "text": "Once those prompts are done, you click another button and basically the platform kicks out somewhere between three to seven AI-informed personas. As a marketer, you can accept or decline those personas, and the personas have all of the different categories and topics that you want to speak to. It's weighted so you can see what's important and what's not important."
+    },
+    {
+      "start": 487,
+      "text": "The high level is it's telling you who your customer is and how to best message them before we're making any recommendations with influencers. The reason why that's important is because how can you recommend an influencer when you don't know without biased who your customer is. So what we've seen in the world before RAD is agencies get a campaign briefing, they give you a list of influencers."
+    },
+    {
+      "start": 508,
+      "text": "Sometimes that list is internal, sometimes it's not, sometimes it's a manager deal that they have, whatever. But they give you a list of influencers and they have some usually pretty smart people that are creative, come up with some creative concepts that make you feel like they're going to be able to do something really, really special. And usually all of these different agencies that are out there use some sort of hybrid solution that includes like maybe one of the self-serve platforms or if you're one of the self-serve platforms that are out there and you double as an agency, maybe you've come up with like a couple of interesting ways to present the information."
+    },
+    {
+      "start": 538,
+      "text": "But at the end of the day, it's all the same. That's really the high level, at least the way that we think about it and look at it, haven't been in this in the industry now for close to 12 years. And the way we think about it is we're not making any creative recommendations. We're not making any influencer recommendations until we have all of the different personas for the campaign objective set up as it relates to the brand and what you want to accomplish."
+    },
+    {
+      "start": 562,
+      "text": "So once that's done, now we can start making influencer suggestions. So once you have your personas dialed in through the platform, then you can automate the influencer selection. The platform picks somewhere between 300 to 400 influencers and ranks them with our AI by understanding the index historical performance of the influencers and how those influencers are predicted to perform based off of the campaign objective and the persona that they fall into."
+    },
+    {
+      "start": 587,
+      "text": "So it's a persona first campaign which identifies your persona and then from there we're matching the influencers to that persona and then we're taking all of the creative insights, all of the information in those personas and our team uses that to come up with a creative concept. So from top to bottom our artificial intelligence is guiding all of the different creative touch points and decisions associated with the campaign and this is the first leg of adoption."
+    },
+    {
+      "start": 612,
+      "text": "So from our perspective this is where we start getting the brand and say, \"Oh wow, there's a different way to do it. I can actually use these insights in other areas of my business.\" So that's an incremental value add and it's also a way for us to get the right brands and customers using our artificial intelligence and the way we like to think about it is getting hooked on what we do."
+    },
+    {
+      "start": 632,
+      "text": "We had this thesis when we brought it into the market, \"Why are we going to get into the influential marketing space?\" It's a very convoluted, crowded area. And the one thing that we came out of all of these different think tanks about product and how we're going to adopt the AI is that whatever it is we build has to be at least a 10x multiple better."
+    },
+    {
+      "start": 653,
+      "text": "At least otherwise there's no reason to even do it and it's incremental improvement and there's already incumbents. So we really have built something that's not just so significantly better that when you see it you need to use it, but it really makes a quantifiable difference in the actual performance of the campaign."
+    },
+    {
+      "start": 669,
+      "text": "When you're using AI-informed personas to help guide which influencers you select and don't select, then you're using the information in those personas to guide the creative decisions that you make. As a brand you're awarded with quantifiably better performance from top to bottom."
+    },
+    {
+      "start": 685,
+      "text": "So this is really the basis of everything that we do is creating an automated way to deliver personas and then delivering creative suggestions and strategies based off of those personas. And it just so happens that we've started in the creator economy. And like I said earlier, we started in the creator economy because it's just ripe for, it's just ripe for disruption."
+    },
+    {
+      "start": 706,
+      "text": "It's ripe for a new incumbent in the space that isn't filled with, we'll call it, words that don't mean anything, and jargon, and well, what does that really mean? Because, you know, like you ever think about, like what does a CFO of a Fortune 1000 company say when you come to him and say, hey, we did really good on this campaign, and the CFO goes, so what?"
+    },
+    {
+      "start": 728,
+      "text": "So, well, we got eight million impressions, and we got 440,000 engagements. And then the CFO goes, I don't even know what that means. Right? So, at the end of the day, you're really not just satisfying stakeholders that are willing to put their neck on the line for you as a new vendor, because you have to think about these things as a challenger brand, right?"
+    },
+    {
+      "start": 747,
+      "text": "But you're thinking about what are the things that the other people in the organization need to see to make the decision so easy for them that they can't go with just the thing that they've always been going with. And that's how you win, is you just have to have a product that's just so much better than anything else that's out there that you can't make an excuse to not use your product."
+    },
+    {
+      "start": 767,
+      "text": "And that's the way we think about everything with respect to our product and adoption and building out the way we think about not just content creation and influencer media campaigns, but how we're building out the vision of the company. Excellent. Thank you for walking through that. Very well explained."
+    },
+    {
+      "start": 783,
+      "text": "Would you be able to provide any unique insights, so to say, on whether certain personas perform better, were there certain influencers perform better, or is there for each different campaign, you choose a unique, you truly custom tailor each one, unique influencers. Go ahead."
+    },
+    {
+      "start": 804,
+      "text": "Yeah, no, no. I mean, I get what your question is. So every campaign is different because every objective is different, every brand is different, and every persona is different. So that's the whole basis for why our technology exists. So first of all, I think it's really important as a brand or a marketer just to understand the insane amount of bias that is associated with all of the decisions that you make."
+    },
+    {
+      "start": 826,
+      "text": "And even when you analyze information, like you look at Google Analytics or you look at traffic that comes to a site or something along those lines, you're still using bias in the definition of how you take that information and just in and decide what you're going to do with that information. It's still biased, right? You have a biased decision of what this information means."
+    },
+    {
+      "start": 845,
+      "text": "So all artificial intelligence does is it removes bias. It doesn't make you smarter, but it does make you a better marketer if you understand how to use the information. So that's the first thing to understand about artificial intelligence. It's not doing the marketing for you."
+    },
+    {
+      "start": 864,
+      "text": "It's giving you the information to be a better marketer. So that's the very first thing. So if you unpack it from that perspective, we have a large healthcare client. For example, they came to us. They had a campaign they wanted to run. The campaign was for men's mentality products."
+    },
+    {
+      "start": 881,
+      "text": "So they kind of assumed that their target customer and target audience was going to be older guys between like 45 to 50 years old, 55 years old, maybe guys that have lost a little bit of their libido. And they had this whole creative strategy that they were going to do. And creative strategy sort of targeted like men that were in relationships most, and oddly the men that they wanted to target were not married."
+    },
+    {
+      "start": 904,
+      "text": "And it was interesting because I'm thinking to myself, like, how are you going to target a 45 to 50 year old, 55 year old, but he's not married. You're already kind of missing the mark there. But they came to us and they all baked out creative strategy of targeting men. And it just kind of applied that, hey, we're talking to this 45 to 55 year old guy because they're going to want these vitality products."
+    },
+    {
+      "start": 923,
+      "text": "And they didn't and they had all these reasons why they wanted to do it. And we asked them, we said, hey, respectfully, that's great. That's what you think. But let us run our analysis. Let us create personas and let us go through our normal process. So when we went through our normal process, what we discovered was is their customer for the specific product and launch was not the 45 to 55 year old."
+    },
+    {
+      "start": 941,
+      "text": "That person already gets what they get from their doctor. They're not looking for the solution that they have. That person is also married. That's the person they're looking for is the 25 to 35 year old guy that wants a little bit of an edge when he goes to the gym, wants a little bit of an edge maybe in his sex life, wants to get a little bit more pep in his step."
+    },
+    {
+      "start": 957,
+      "text": "This person also is not in a relationship or is maybe kind of like in the beginning stages of a relationship, not so serious. So why is this important? Well this is important because this is a mid six figure campaign."
+    },
+    {
+      "start": 973,
+      "text": "There was over six months of time that the brand had spent figuring out what they should do, why they should do it and all the different reasons and justify, all the different justifications besides why they were going to do what they were going to do. But again, it's just an example of a whole bunch of really smart marketers deciding what information means with bias versus having undeniably unbiased information about what they should do. So what happened was we changed around the campaign, we changed around the strategy, we changed around the thinking with how we connected with the creators."
+    },
+    {
+      "start": 1006,
+      "text": "We also changed the creative strategy from top to bottom and the result is a high performing campaign, right? So that's kind of, that's one example. There's other nuances example, I mean, I can give you these things all day long. It's almost like every single time a client comes to us, they have a preconceived idea of what they want to do."
+    },
+    {
+      "start": 1024,
+      "text": "And sometimes they're spot on. It's not like everybody's always wrong. Sometimes there's interesting nuances that you just don't see with the naked eye, but when it's revealed to you with unbiased data in a way that's actionable, then you're like, oh yeah, that makes sense. Like we had a large entertainment company, one of our clients wanted to run a really, really big D&I campaign."
+    },
+    {
+      "start": 1049,
+      "text": "And the idea was using all these different existing performances and acts that they already have at their different venues in Vegas. And one of those acts that they wanted to use had some provocative and controversial information about them that was concerning a couple years back."
+    },
+    {
+      "start": 1066,
+      "text": "And this information was kind of, you had to kind of dig around on Google to find this information. It wasn't something everybody knew. But if you saw this information, it's the complete opposite of what you would think would be the cornerstone of the D&I campaign. And this is a big entertainment conglomerate. So they have massive acts that are playing there."
+    },
+    {
+      "start": 1086,
+      "text": "So you basically save them. You could say we basically save them. We don't know how much we save them. If we did save them, the bottom line is we didn't make that mistake. So it's interesting. Every year you see it, there's these massive avoidable communication mistakes that literally cause billions of dollars in lost revenue."
+    },
+    {
+      "start": 1108,
+      "text": "We just saw what happened with Budweiser. There's probably a $3-4 billion hit on their market cap, Target, a $13 billion hit on their market cap. And I'm not saying what they did was right or wrong or anything in between. We don't have an opinion on that. Our opinion is let the data drive the decision, but as a brand, if you're going to put messaging into the ethos about a specific thing, it has to be done with authenticity. And you end up doing more damage as the brand when you're not authentic with the messaging that you're putting in front of people."
+    },
+    {
+      "start": 1140,
+      "text": "You're almost trying to do too many things and please too many people rather than just being on an authentic middle ground of who your customer cares about most. And the brands that do a good job with content authenticity, oddly enough they're rewarded with return on investment that's quantifiable, better ROI."
+    },
+    {
+      "start": 1159,
+      "text": "And the reason being is because their customers trust them. And no matter who you are, the most important thing is your customers trust you. When you want to attract new customers, they need to trust you. And when you want to retain customers, they need to trust you. And it doesn't matter who you are in the ecosystem, that's what your customer needs to feel when they're buying from you on any level."
+    },
+    {
+      "start": 1176,
+      "text": "So you have to know what your customer cares about and you have to understand what their motivations are. And you have to be authentic with it. And we like to think that we're a company that helps you deliver more authentic information to your customers for a specific objective. It just so happens that we started in the creator economy, but this really bolds well on any different piece of marketing information that's out there."
+    },
+    {
+      "start": 1198,
+      "text": "If you see something and you don't believe it or you think it's BS, it turns you off. Whereas you see something and if it connects with you on an emotional level, it actually connects you to that brand differently. So the idea is understanding what those emotional levels are in order to create the best possible experience for a customer."
+    },
+    {
+      "start": 1216,
+      "text": "And then, like I said earlier, and you'll hear me say this, brands are rewarded for this with better performance. So it's a win-win situation. Customers get a better experience. Brands have a more valuable customer. Excellent walkthrough. I like the way the concept is very clear to me now first, explaining how people, marketing campaigns, sometimes are inherently biased."
+    },
+    {
+      "start": 1239,
+      "text": "And so whether that bias is right or wrong, it's always good to use AI in a sense to see the other avenues. And perhaps that could lead to more authenticity, better brand, and a very great walkthrough of the whole concept. Anything? Now, I want to touch on a separate point really fast."
+    },
+    {
+      "start": 1260,
+      "text": "So the podcast also has a bunch of listeners who are upstarts, up-and-coming tech, venture, and finance entrepreneurs. Any advice for those up-and-coming entrepreneurs, especially those looking to merge artificial intelligence and traditional industries in a unique or impactful way?"
+    },
+    {
+      "start": 1279,
+      "text": "Well, so any advice for people that are looking to figure out ways to integrate AI into their core model or any advice for entrepreneurs as just like a general like, \"Hey.\" Let's focus on AI. Well, we start a company if you're maniacally crazy. That's my rule number one. I'm kidding."
+    },
+    {
+      "start": 1296,
+      "text": "But on the artificial intelligence side, I think more important than deciding that you want to build artificial intelligence into your offering stack, whatever that means. And there's so many different ways that means because artificial intelligence is like saying the Internet as far as I'm concerned."
+    },
+    {
+      "start": 1312,
+      "text": "And I also believe wholeheartedly with every ounce of my being that we haven't even seen what we're about to see with artificial intelligence. It's going to get really, really crazy in the next six to 12 months. AI is the only industry that even during a recession, a bad economy, troubled crypto markets, all of the different nonsense that's been going on for the last year, last couple of years, AI has been not just steadily improving."
+    },
+    {
+      "start": 1338,
+      "text": "The markets have been getting bigger and bigger and bigger. And if you look at the big four, there's no secret where all the money's flowing into. So artificial intelligence is just the very, very beginning from an opportunity perspective. So yes, you should be thinking about these things, but you cannot force function something."
+    },
+    {
+      "start": 1354,
+      "text": "You have to have a problem that you're solving. And that problem has to be something that people are going to want. And it's not your job to have a super hard to understand technology that people have to figure out."
+    },
+    {
+      "start": 1371,
+      "text": "It's your job to figure out how you make your customer's life better and easier. And if you're going to do that with artificial intelligence, the people that are buying the product from you, they're not buying the product from you because you have artificial intelligence in your main or in your product, or you have it in a clever pitch, they're buying product from you because you have something that makes their life better."
+    },
+    {
+      "start": 1394,
+      "text": "So you always have to think about it from the problem that you're solving first versus the AI that you're going to insert into your stack. I always say that. There's kind of like a value in doing, right? So we acquired Atomic Reach, which at the time everybody said was like the worst decision ever."
+    },
+    {
+      "start": 1417,
+      "text": "But you as the founder, you're the only one, or you as the co-founding team, you're the only ones that really know. Nobody knows anything is my point. Everybody has opinions. Nobody has all of the answers. Even you don't have all of the answers. So oftentimes you're making decisions based off of incomplete data sets."
+    },
+    {
+      "start": 1434,
+      "text": "And you have nine bad decisions, or excuse me, you have nine shitty outcomes or shitty potential options as your decision. And you have to make the best decision out of a bunch of shitty options. Right? That's what it is. You're the founder. It's like you got to work through that stuff. So I say that because there's just there's something really great about doing and figuring it out, depending on where you're at."
+    },
+    {
+      "start": 1457,
+      "text": "And how early stage you are. And we're getting we're getting to a point right now where there's so much not just adoption going on, but it's so obvious how early everything is. So like what we are today versus what we're going to be in 10 years. There's a there's a really healthy exercise that you can do, but just like close your eyes and turn off all your phones and notifications and just think like where we're going to be in 10 years and what the world is going to be like and what the world that you know."
+    },
+    {
+      "start": 1484,
+      "text": "And you know intimately as a business owner or as a CEO or founder what your world might be like. And you could start to think about all the different ways where you might be able to incorporate some efficiencies in your offering or some some things in your product that might set you apart."
+    },
+    {
+      "start": 1502,
+      "text": "But just like the thing is like anything valuable is just hard. That's just there's no shortcuts. There's no there's no silver bullet. There's no like quick way to get there. There's no sort of like half asking it. Like if you want to build something valuable depending on what your aspirations are. You got to be prepared to really really not just push through on a different level but you have it's going to suck."
+    },
+    {
+      "start": 1528,
+      "text": "Sometimes it's going to be great sometimes that mindset is probably the most important component to an early stage founder or any leader of an early stage businesses. You have to be ready to basically almost like naively push through like there's a lot of opportunities to quit along the way."
+    },
+    {
+      "start": 1547,
+      "text": "No, excellent. Excellently summarized. I agree founding, running this, finding the problem and then applying AI is truly a life's task. Just to think of, like you said, in the next 6 to 12 months, let alone the next 10 years, what artificial intelligence can do to several entities."
+    },
+    {
+      "start": 1570,
+      "text": "It's been relegated to a lot of a buzzword, but if you really dig down and see, like, hey, these are the capabilities, these individual models that you can run on your business, your problem, and then expand on that and make predictions and then refine it and do a control system, you could truly see how it can revolutionize so many things that are done correctly."
+    },
+    {
+      "start": 1590,
+      "text": "Thank you for touching on that and explaining it so eloquently. I was going to ask to wrap it all up, your most valuable advice for the audience, kind of regardless of topic, I know that was what you just dropped was a true gem."
+    },
+    {
+      "start": 1607,
+      "text": "If you have any additional advice or maybe if you want to touch on, hey, what do you think the next 6 to 12 months look like maybe in the next 10 years, I'll leave the choice up to you, kind of just to wrap it up. Well, yeah, I mean, I'll say it again. I think that if you just think about what usually happens after a recession or a bear market or a consolidation of some sorts with economies, which is I believe we're kind of coming out of the end of that, right?"
+    },
+    {
+      "start": 1638,
+      "text": "So if you kind of think about what typically happens is there's new sectors, new industries, new burgeoning X, Y, or Zs. So the things that you typically look to are the things that actually grew during the bad times. That's number one. And then number two, if you just kind of think about the future and chat GPD 4, I think it's a generational technology. There's a lot of rumors and this and that about people that from my perspective don't really understand not just the power, but where it can also bring us."
+    },
+    {
+      "start": 1666,
+      "text": "But if you just think about what chat GPD 4 is, if you play the tape forward even five years, maybe 10 years out, we're talking about fully automated robots that you can interact with and talk with, right? Why not? If you can do it with chat GPD 4, that means you can do it with a robot. So if you think about that from a perspective, like we don't even know where we're going to end up, but we're innovating at such a fast pace. But I believe that we're really at the very, very beginning of what's going to be a crazed period in artificial intelligence."
+    },
+    {
+      "start": 1699,
+      "text": "I also believe that as a founder or CEO, there's an opportunity there. But you have to be cautious of what you decide to work on. Because AI is to me like saying the internet, it doesn't really mean much unless you have context and you're solving a problem that people care about."
+    },
+    {
+      "start": 1716,
+      "text": "But there's just such an untapped world of things that you can utilize artificial intelligence for to make lives better. And that's across every sector and every industry. So it always starts with you being an expert at the thing. So if you're an expert, for example, at selling medical devices, and you always thought that you'd like to own your own medical device company, think through how you can incorporate your specific expertise with medical devices. And"
+    },
+    {
+      "start": 1748,
+      "text": "if you had a magic wand, it can automate some sort of decision making process, or maybe it's opportunity identification, or maybe it's some sort of value that you're providing for whoever you're selling to. That's when you can start to come up with some really interesting ideas. Artificial intelligence, at the end of the day, it's inputs, and its outputs, and training models."
+    },
+    {
+      "start": 1768,
+      "text": "And there's base training models that can really give you a good standard infrastructure to build on depending on what your needs are. So I would say that that's my first sort of like the way I think about the short-term future and the long-term future is like I'm very excited and I feel lucky to be in artificial intelligence. It was partial luck, partial vision, partial right place at right time, but the high level is I was ready for it when the opportunity came. So that's another that's another I said I could say like lesson and then as far as like being a CEO, founder or"
+    },
+    {
+      "start": 1800,
+      "text": "leader of an early stage company, I'm a big proponent of understanding the needs for capitals like having blood in your veins. So when you have an opportunity to get investment especially at early stages depending how early you need to figure out a way to get the money in and really it's a testament to like it's a how bad do you want it type thing and I can tell you there's certain people and founders that are out there that you see them and you talk to them and you know right away that this person has the thing that's needed and capitalizing your"
+    },
+    {
+      "start": 1837,
+      "text": "company and creating an environment where people are willing to make a bet on you that is a hard task and it's an underestimated challenge and it's almost not fair because you're also building a company while you're doing these other things at the same time and that's really why success happens or why it doesn't happen because people decide to stop or quit because it just gets really, really hard. So it's not for everybody. And you really have to be, you have to really, really want it. And it's like"
+    },
+    {
+      "start": 1870,
+      "text": "visceral level that it's just like, it's just like, it doesn't matter. Like, you know, like, you lose when you decide you've lost in this game. That's the beautiful thing about entrepreneur, being an entrepreneur and founding a company is, you know, like, look, the first iteration of RAD, we're three iterations later, we're a completely different company that we are today when we first founded the company. And that's very, very normal. So as long as you have that mindset, like you're going to figure it out, you can figure it out. But you know, a lot of times I see people hanging on to ideas that they"
+    },
+    {
+      "start": 1905,
+      "text": "should be bringing out into the backyard and killing. A lot of times people drink their own juice, so to speak. In other words, you don't, you know, like the, like some of the most valuable relationships I have in my life are people that genuinely just, they talk shit to me. You don't want to echo chamber. They poke holes. Yeah, if you can get a peer group around you of people that are able to give you constructive feedback that have your best interest in mind. And there's typically not a lot of these people around because there's"
+    },
+    {
+      "start": 1938,
+      "text": "so much ulterior motive with people that are around you, especially when you're building something, but if you can have a couple people that you can count on that are going to give it to you straight, then that's a win. And then the other thing I would say is the answers are always within. That's another thing that I've learned over time is nobody has all the angles like you do. Nobody understands the nuances of your raise like you do. Nobody understands the nuances of your business like you do. Nobody understands your vision like you do. Nobody understands these random employee dynamics like you do. So there's"
+    },
+    {
+      "start": 1970,
+      "text": "never a person or a thing that's going to solve your problems. As a leader of a company, you are a massive filtering mechanism that's just taking information in from different places and then you are ultimately deciding what to do with that information. So the answer always is within and that's one of the most important lessons that I heard is other things and other people they're not going to solve the challenges that I have in front of me. I have to figure it out myself. So yeah, I mean there's there's probably a few pieces of advice that I put in there, but I think it's all interconnected."
+    },
+    {
+      "start": 2002,
+      "text": "I'll accidentally summarize your passion for the topic and your views really come through. I'm sure it resonates with the audience. So I'll go ahead and wrap it up. Jeremy, you're also the host at the RAD Intelligence Podcast, CEO and founder of RAD AI. How else can our audience reach out to you or learn about RAD AI if they would like?"
+    },
+    {
+      "start": 2025,
+      "text": "Well, we're not doing the podcast anymore. We did that for the first two years of our company. It's something we might fire back up again. It was a RAD AI, a RAD Intelligence entrepreneur. It was a lot of fun. We did, I think, like 25 episodes plus or minus or something like that. But people can just reach out to me on LinkedIn, CEO of RAD AI. I'm pretty easy to find and I'm always happy to jam with people. We're going into a very large raise. We're getting ready to do a reggae plus, which is a new exercise. I've never done it before,"
+    },
+    {
+      "start": 2058,
+      "text": "so I'm kind of learning that whole process. So we're looking to just really heads down, build the business, continue winning with clients and establishing what we think is the future of creative intelligence by having a gold standard artificial intelligence built for brands that want to make better content. Really simple as that. So I'm always happy to jam with people. You can find me on LinkedIn, connect with me, be active across all social channels as a company and yeah, I love doing this kind of stuff if you can't tell so I'm"
+    },
+    {
+      "start": 2090,
+      "text": "always grateful to bring you on the show so I can spread the gospel so to speak. Oh no, I'm enlightened now, thank you. Hey, once again I want to thank all the, Jeremy, thank you again and I want to thank all the listeners for tuning in to another episode of Approaching Infinity. Take care."
+    },
+    {
+      "start": 2113,
+      "text": "Take care. thank you for listening to another episode of Approaching Infinity make sure to follow us to be notified of new episodes and feel free to reach out directly on linkedin at Justin Roopnarine on instagram at jrlive7 or twitter at justin underscore 777 underscore"
+    }
+  ]
+}

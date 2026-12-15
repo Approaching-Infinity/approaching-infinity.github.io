@@ -58,15 +58,13 @@ Draft article/worksheet source was copied from the October 30 editorial reports.
 
 ## Episode archive search
 
-The Episodes page searches guest names, titles, show notes and available transcripts. It builds the index from the episode collection and runs keyword search in the visitor’s browser. Feed imports appear in search after the next site build.
-
-Only index transcripts from the show’s published audio. Add `src/content/episode-transcripts/<episode-slug>.json` with the episode’s exact `audioUrl` and a `passages` array of `{ "start": 0, "text": "…" }` entries. Use unique ascending timestamps in seconds. The build omits a transcript when its source URL no longer matches the episode audio. The initial automatic transcripts are for episodes 34 and 35. Review spelling, timestamps and any sensitive passages before publishing new transcripts.
+The [episode sync](docs/episode-sync.md) checks the public podcast feed twice a day. It adds searchable transcripts from timed captions or local speech recognition, formats guest portraits from identified sources, and fills “Why listen” from publisher copy. It preserves approved questions, portraits and original host credits. The static search index covers titles, guests, show notes and timed text. No paid API or runtime search server is required.
 
 Use a verified individual guest portrait for interview rows on the homepage and in the archive. Record the source in `docs/guest-portrait-sources.json` and store the optimized WebP in `src/assets/guests/`. Reserve video thumbnails for the player and link previews.
 
 ## Build and release
 
-`npm run build` creates static output in `dist/`; no server or API keys ship. Shared canonical and Open Graph URLs derive from the current route and configured `site` URL. Node 22.23.4 PR workflow runs install, behavior tests and production build. Episode RSS synchronization remains unchanged. Refresh from current main and rebuild before any approved merge because automated episode additions may advance it.
+`npm run build` creates static output in `dist/`; no server or API keys ship. Shared canonical and Open Graph URLs derive from the current route and configured `site` URL. Node 22.23.4 PR workflow runs install, behavior tests and production build. Refresh from current main and rebuild before any approved merge because automated episode additions may advance it.
 
 The October 30 release preparation upgrades Astro from 5.18.2 to the exact patched version 7.4.4 and refreshes its dependency lockfile. A fresh locked install and `npm audit` report **zero known vulnerabilities**, down from 13 vulnerable dependency entries (including the [AVIF optimization RCE](https://github.com/advisories/GHSA-26w7-cxv4-gfx2)). This is the current registry audit result, not a guarantee against undiscovered issues. Content configuration now lives at `src/content.config.ts`, Zod uses `astro/zod`, and explicit HTML compression preserves the prior whitespace behavior. All 45 production routes and their main-content text/table row counts matched the pre-upgrade build before the approved resource-label changes. See `docs/dependency-release-review-2026-10-30.md` for exact versions, checks and remaining release limits.
 

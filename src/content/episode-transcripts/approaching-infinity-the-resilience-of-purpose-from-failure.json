@@ -1,0 +1,366 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/125593066/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-11%2F431697084-44100-2-d5dfe4b55629b.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Greetings friends, I am Pastor Robert Jordan, host of the Veterans Outlook podcast. This week's honored guest is Justin Roopnarine, a fellow veteran Air Force Space Force veteran who shares a deep-seated desire to use his gifts for the greater good. Justin has spent years in high-stakes environments, from ensuring mission assurance for SpaceX launches to navigating the complexities of finance and technology."
+    },
+    {
+      "start": 23,
+      "text": "But his true north has always been about leadership, economic empowerment, and poverty alleviation. As a managing partner at Limitless Capital, Justin delivers sufficient, hedged, and uncorrelated asset management to esteemed clientele and partners. Limitless Capital is a boutique hedge fund specializing in long, short, volatility-focused portfolios focused on U.S. equity options."
+    },
+    {
+      "start": 47,
+      "text": "It truly is an honor to welcome Justin Roopnarine to the Veterans Outlook Podcast. Justin, what an honor to have you here. I'm so excited to talk with you about not only your veteran experience, but certainly your transition from your military service to where you are now."
+    },
+    {
+      "start": 63,
+      "text": "It seems like you've done very well for yourself. And this episode is all about you and how you managed all of what you're doing and talking about economic empowerment and poverty alleviation. So welcome, Justin. Great. Father Bob, thank you for having me on the show. That was quite the intro. I'm a little too generous for someone. But I would like to tell my story if it could help someone out. We'll let the feedback on that too."
+    },
+    {
+      "start": 87,
+      "text": "But let me just go ahead and get started. After that intro, I feel afraid now where I'm going to start because it was so good. But I digress. So, as Father Rob said, originally I'm from New York. I moved down to Florida when I was one year old. I lived throughout South Florida most of my life. And I was one of the lucky few."
+    },
+    {
+      "start": 105,
+      "text": "Even when I was little, I kind of had an idea of what I wanted to do. And it was always, you know, I enjoyed, so to say, engineering. Putting the Legos together, how things work, why do things work, you know, or just electricity, kind of how to open the devices. Long story short, you ever heard of the, you know, keep asking why, why, why. That would be admittedly."
+    },
+    {
+      "start": 125,
+      "text": "All that to say, lived in Florida most of my life, went to a variety of schools, which kind of shaped my, I guess, viewpoints on the world. Touching on that really quickly, we went to a very nice school growing up, and not so nice school, a middle school, and then kind of a mixed bag in high school. But I think the important part there, without diving too deep into it, was it gave me a good all-around experience, I guess, as to, hey, you know, why certain things work, what doesn't work, and just different perspectives up in the bio."
+    },
+    {
+      "start": 152,
+      "text": "After primary school, so to say, went into a college down here, called Florida, and led to a university where I decided to pursue engineering. At this point, you know, looking back to my earlier story, I was always passionate about kind of engineering, innovation, but I just didn't know how to apply. Of course, you take engineering, I guess, primary. This is my first formal step in, \"Hey, let me do this one.\""
+    },
+    {
+      "start": 170,
+      "text": "Let's fast forward a few years. Long story short, graduated from there, started working at a company called Belkin, which actually gave me my first internship while I was in university, and then my first employment out of university. There, I was working on airplane engines and that kind of, you know, I was doing what I wanted."
+    },
+    {
+      "start": 186,
+      "text": "I was an engineer. I was working on cool, complex problems at a wide network of friends, also an engineering community. We're all just starting out great times. But, you know, being there for, let's say, a year or two, you get the itch, right? To maybe do something great or do something different or whatnot. And that's more or less led me to the Air Force."
+    },
+    {
+      "start": 206,
+      "text": "So let me detail you a little bit about that. Originally, while we were working there, it was great people, a great mission at Belkin, you know, doing the tests on engineer or on airplane engines. However, you get to a point where you feel like you're doing the same thing every single day. It ain't no early seats impact. You know, long story short, I wanted 20 years or 30 years of experience, not one year of experience 20 or 30 times, if that makes sense."
+    },
+    {
+      "start": 232,
+      "text": "Yes, you do. Yeah, unfortunately, though, there were a lot of events at Belkin, you know, from Navy Air Force, it seems like a lot of them came there to kind of their golden years towards retirement. So they gave me a lot of good mentorship. You know, for me, as I stated in my kind of bio, I do nothing about the military."
+    },
+    {
+      "start": 248,
+      "text": "I didn't even know if I had fellow family members that also served until, you know, I started asking more and more questions to these guys. Eventually, they ended up convincing me. You know, they told me their mission. They told me their stories, their acts of valor, their bravery. And I want to go into detail, but it was amazing. And I felt like they had accomplished more in their military careers than anything I've done so far to this point."
+    },
+    {
+      "start": 269,
+      "text": "It just sounded incredible, the stories they would tell. You know, I remember just coming in early mornings and sometimes we would just talk like, \"Hey, what did you do in your ex or month, this month? How did you come do this?\" And it was just my favorite was, \"What kind of problems did you work on? How did you solve them?\""
+    },
+    {
+      "start": 285,
+      "text": "And the tales they would like were dealing with where pacing. So they helped me commission. Myself, I was going with another friend. Unfortunately, I didn't make it through maps for him. So the idea was we were going together. Both him and I were civilians, but we were, you know, brand new to the military experience. And then going about it on my own was a little bit scary."
+    },
+    {
+      "start": 302,
+      "text": "And I'll tell you, it was definitely a big wake up call. That very first day, stepping out to Maxwell Air Force Base for Officer Trains, OTS, and I know a lot of other guys who were already in, kind of make fun of it. It's not basic, but for us, just coming in, for us, so to say civilians, it's definitely a culture shock."
+    },
+    {
+      "start": 322,
+      "text": "You know, gelly a tail. I mean, very first day, I don't know why I had it in my head. You know, everyone's hair would get shaved, you know, they would prep us all, everything. They would give us supplies. It came out, I was dropped off. I made a horrible mistake of, \"Okay, our building's over there. There's this large parking lot. There's a grass field.\""
+    },
+    {
+      "start": 339,
+      "text": "I started walking across the grass. My goodness. And, yeah, I just, I did not know because the path was so far away. And then I had three or four TIs on me immediately. And I was like, gee, I welcome to OTS, I guess. But it was good. You know, of course, it was just you constantly feel like you're in the deep end of the pool almost fighting to just stay afloat."
+    },
+    {
+      "start": 359,
+      "text": "But luckily no TIS, you had a lot of prior on the list of guys who were also commissioning. So they were kind of the leaders there for a lot of us to leave the book. Regardless, it was some time getting used to it. You know, embrace the suck is what I was told. But that was a true experience. And it really, it did shape a lot. You know, one core experience I had there."
+    },
+    {
+      "start": 379,
+      "text": "And I want to share here is I think the very first time I experienced true failure, what it felt like. You know, how do you feel? You start sweating, you can't think, right? And let me tell you what's happening. And maybe, you know, Bob Marz might laugh at it, but for me, it was truly a true failure experience."
+    },
+    {
+      "start": 398,
+      "text": "Long story short, you had a martured flight over to the defect, right? I knew nothing about this. I had no idea how to get them into formation. This is really early stage boot camp, not boot camp, OTS for me. I attempted, right? Just reading through our handbooks. And of course I failed. I failed miserably. I marched in the flight into the grass."
+    },
+    {
+      "start": 415,
+      "text": "I can't, I'm forgetting the commands. And of course the TIs are in your ear while you're doing all this. And I just, I couldn't think, right? I started breaking into like cold sweats. I wanted to just hide. And you know, if I could, I would have to be honest, but you could because you're out in the open. And then something odd happened, right? All the TIs who were yelling at me just stopped, except for one."
+    },
+    {
+      "start": 435,
+      "text": "And this one, Tiav was always, yeah, he was the loudest of me in his class. He seemed like he cared the most. And he was the only one who stayed behind. And he said, hey, we're done. That was my last name. That's what the nickname. This is what true failure looks like. The cold sweats you're in right now. The inability to think. You know, the fact that you can't even make a sentence right now."
+    },
+    {
+      "start": 453,
+      "text": "This is what failure feels like. And that stuck with me all these years, right? I think the key lesson learned even from OTS is that a lot of people have experienced true failure until they really have. And what you do remember that feeling because it could always get a little bit worse, but you got to keep going."
+    },
+    {
+      "start": 469,
+      "text": "Long story short, silly experience. Maybe we'll come up with some of the other hardened that's but for me, that was the first time. And I took that experience to heart. Right. I remember it all these years and I'm going forward right after going into my first assignment was at Vandenberg Space Force Base over in California. Originally started out as the Air Force, as you mentioned, and then when President Trump stood up the Space Force, admittedly I did not formally join the Space Force but we had a space mission so our base got renamed."
+    },
+    {
+      "start": 494,
+      "text": "We got to see some of the guys who did transition over to the Space Force, swap the uniforms. It was quite the interesting time with all the memes and media attention but also it was kind of fun. Cool to see a whole new branch of the Air Force stand up. Just to touch on that, while I was over there, I was a 62 Echo, so a developmental engineer. And going back to my earlier passions, right, I got to do exactly what I wanted."
+    },
+    {
+      "start": 514,
+      "text": "Before I was working on airplane engines, kind of, you know, how to test them, making sure they worked, whatnot. Over here, working with rockets, this is the coolest thing ever. This is literal rocket scientists, we're on the pad, seeing the rockets go off, we're helping the other engineers there. We have a small, close team, and it was something special."
+    },
+    {
+      "start": 532,
+      "text": "You know, a lot of the guys there told me, this isn't a traditional unit, you know, the enlisted and the commissioned officers work hand in hand on these complex problems. The day-to-day operations, you had SpaceX, you had United Launch Alliance, you had Upcoming Launch Providers, all kind of competing, but also working hand-in-hand at Vandenberg."
+    },
+    {
+      "start": 550,
+      "text": "And we were kind of on the tip of the spear for what would have become the Space Force in 2019. So that was incredible to be a part of. Fast forward a few years, you know, it was a great mission, like I said, got to work on complex problems, did a stint as a software engineer over at Nellis Air Force Base, as I felt like the software engineer making apps over there. And I was cool to see all the software factories and how they board up or how they stood up."
+    },
+    {
+      "start": 573,
+      "text": "But I couldn't break another itch. There was something also missing, you know, as far as the film. I'm engineering, I'm working on complex problems, you know, I wake up and I think it's just what is the thing that's missing, right? And I could do it some soul searching. It was this finance-esque aspect of, I guess, so to say the finance bug bit me. That is what was missing."
+    },
+    {
+      "start": 595,
+      "text": "And I realized that maybe a year or two into my Air Force career. And the funny thing, going back to even the very beginning of my Air Force career, they outlined your path. Right? Hey, first four years are going to be here. Maybe next four years are going to work. Yeah, program office. Next four you're going to do. Maybe squadron officer school or whatnot."
+    },
+    {
+      "start": 613,
+      "text": "Your path, at least from what I saw, seemed to be set. Now, of course, you're going to have great experiences throughout those 20 or 20 plus years. But something about that just, I don't know, it made me feel uneasy. And maybe others didn't have that, but that's honestly how I felt too. Would I have enough time to pursue my passions?"
+    },
+    {
+      "start": 633,
+      "text": "Would I have enough energy? Would I, you know, as you go up and rank your responsibilities grow? Would I be able to devote all my time to the mission? Or am I wanting to devote to something other than that? The mission being the Space Force, the United States military as a whole. And I grew up with that for a while, right?"
+    },
+    {
+      "start": 649,
+      "text": "Here I am doing what I so to say love engineering complex problems, perhaps one of the greatest jobs. But there's just something else that I also want to do. And maybe that's another thing. You know, it kind of led me to separate because going back, you know, I even since OTS, I never felt that true failure again."
+    },
+    {
+      "start": 665,
+      "text": "I never felt that true challenge. And I wanted to do something after thinking about it for a while. Of course, I decided to separate my name. It's called skill bridge. So if anyone is not familiar, it's a great program. If you plan to transition, I will go into detail. But it allowed me to work in the financial sector for my last six months up in New York where my family was."
+    },
+    {
+      "start": 684,
+      "text": "Kind of come back to Sothalian life, so to say. And it gave my first formal introduction. At this time, however, I also kind of knew what I wanted to do. And that was the work I was doing with Limitless Capital. And that one was founded back in 2021. And it really started to take stride in the years coming. And this was to an active duty. And that's why I decided to pursue one passion over the other. It's in my heart."
+    },
+    {
+      "start": 705,
+      "text": "I wanted to pursue Limitless Capital. So let me tell you quickly about what that is. And I'm happy to go into why I transitioned in the decision process. But this is my honest thoughts. Limitless Capital at the end of the day is a financial firm, as you mentioned. It is the accumulation of all my passions. The finance piece, the technology piece, the innovation piece."
+    },
+    {
+      "start": 724,
+      "text": "Why Limitless Capital, right? Why a fund? End of the day, simple language, if anyone takes anything from this. Funds are one of the most valuable vehicles, financial vehicles, that built up America and a lot of these other countries as they are today. Reason being, what is a fund? A fund always is a vehicle where a bunch of people or investors pool money into this pool of money goes out, makes investments, hopefully."
+    },
+    {
+      "start": 749,
+      "text": "When those investments appreciate or returns money back to the pool and gives money to the original investors. That's all it is. Now, when you take it surface level like this, why does it work? Right? Let's just give an example. Real estate funds, hedge funds, venture capital funds. And I have more of a negative connotation nowadays. But at the end of the day, when they're done right, there's such a valuable tools."
+    },
+    {
+      "start": 771,
+      "text": "If you want to build a big skyscraper, I'm sure no one has the pocket changes lying around to build that. That's why people do funds to go after these ideas. Hey, this is the idea, the outcome I want to see. Let's do a fund or syndication to go build this. Say there's a new idea with all the craze for AI and LLMs or whatnot. Do you think one guy could have built that all by himself?"
+    },
+    {
+      "start": 792,
+      "text": "No, you have to go to venture capital funds. Hey, incentivize investors to go build these things or hedge funds, right? Stocks, bonds, financial instruments, anything else of the sort. And the idea really intrigued me. I think, you know, once Limitless Capital scales, I'm able to commit more and more time to it."
+    },
+    {
+      "start": 809,
+      "text": "And as we grow, it will truly be able to be the accumulation of all my passions, we'll be able to go over and go after the missions we want and make an impact on this world. I thought, Bob, I don't know if you heard of the campfire rule, but it's basically the idea is leave the world better off than how you came it. Mom's story short. I think that's what I want to do personally while I was growing up, going through the Air Force career, even now at Limitless Capital."
+    },
+    {
+      "start": 833,
+      "text": "That's our end goal. Right now, we're in a growth stage, right? In the Air Force, could I have done that? Probably. I probably could have left the world in a better place, hopefully throughout the mission or effects caused. But Limitless Capital, I think, is the most scalable vehicle to truly be a lasting impact because of the fact that it is a fund and it's a, so to say, effect multiplier."
+    },
+    {
+      "start": 856,
+      "text": "It's multiplied by the amount in the fund. Now, you mentioned earlier in that Great Entry to Grave, one of our goals, of course, outside of our British commitments to our limited partners, is trying to address something to give back to the world. That is through ending poverty, or at least trying our best to. I know it's a big hairy, audacious claim or whatever the buzzword is, and it seems unreasonable."
+    },
+    {
+      "start": 877,
+      "text": "But why do we think that, right? I understand, hopefully with you, that we as a society have proved so much in the last hundred or so years. And irregardless of that, there's always going to be a bottom 20 or 10%, right? I mean, there's just statistics. But at what point do we say, hey, this bottom 10 or 20%, at least they're fed, at least at home, at least they have, you know, the basic necessities."
+    },
+    {
+      "start": 902,
+      "text": "Because right now, I mean, with all the amazing inventions and whatnot, innovations and intellectual innovations, even, that we've achieved, and hey, whether it's, you know, of course, spiritual, religious, technological, we haven't solved that problem yet. In my own opinion, you know, we haven't reached a solution such that the bottom 10, 20, 30, whatever, is well fed, well clothed, well housed, the logistics and operations that are there to support it continuously."
+    },
+    {
+      "start": 927,
+      "text": "And it's a big claim. But I think one of that is just addressing the poverty situation. What do we do? What can we do here at Limbless Town? It's a big goal. But to be honest, I'm turning 30 in about five months. So I have a lot of time to see if I can address that goal."
+    },
+    {
+      "start": 944,
+      "text": "And hopefully others will join in this mission. So, yeah, I mean, looking back, that's kind of my story in a nutshell. Kind of what I'm working on and what I hope to be. I hope I answered that original question. I just think it's very interesting that you actually can state on your resume that you were a rocket scientist, a rocket engineer, you know."
+    },
+    {
+      "start": 966,
+      "text": "I think this is awesome. But the altruistic nature of who you are and focus on really this really wonderful way to empower others through their, you know, focusing on economics, investments, capital, of course, but poverty alleviation."
+    },
+    {
+      "start": 984,
+      "text": "We often look at like hedge funds and hedge funds managers and big banks and investment firms as evil, right? And that's just, you know, greed is good and all the rest. And for whatever reason, you know, there's all these negative connotations."
+    },
+    {
+      "start": 1001,
+      "text": "But without these firms and without the directions of these firms, I mean, what would be the outcome? I mean, investment firms such as, you know, the limited-list capital, they're the ones that take the risk. I mean, they're the ones that are trying to move things forward. And, you know, you can't negate the fact that they themselves have to, you know, make money."
+    },
+    {
+      "start": 1025,
+      "text": "And money drives everything. And so you can't, you know, besmirch them for trying to better themselves. That's the capitalistic system. Exactly. And, you know, I mean, that's just how it works. But the turnaround and then to alleviate or focus on the alleviation of poverty is really a wonderful thing."
+    },
+    {
+      "start": 1044,
+      "text": "And because so many, like you say, the bottom 20%, 15%, whatever that percentile is, when you have traveled the world like I have in my military career, and you've seen true abject poverty, where so many Americans who have not traveled the world because of their experience, their life experience, they have no idea what poverty is."
+    },
+    {
+      "start": 1068,
+      "text": "I guess unless they've traveled to some parts of Appalachia or something like that, where that's where our, you know, in the United States our poverty is really at the very lowest levels, right? Things is, you know, forgotten areas, but I mean, you can go to areas of the world where poverty is just, I mean, I don't mean to say that the individuals that are caught up in this cycle of poverty are sickening, but it's the cycle that's sickening, right?"
+    },
+    {
+      "start": 1096,
+      "text": "Because it's generational, they can't get out of it. And so it's so awful that it'll literally turn your stomach. That's how bad it is when you experience it from an outsider perspective. When you literally see how bad poverty it can be, and when people live in that type of poverty, it really can really have a tremendous impact on you."
+    },
+    {
+      "start": 1119,
+      "text": "And it really then just, you're motivated to do something to help these people, right? Because they suffer so much. So I applaud what you're doing. That's what motivated me with my nonprofit, you know, Bright Future Philanthropy Corporation."
+    },
+    {
+      "start": 1135,
+      "text": "In some very minuscule way, what I do is, you know, try to benefit orphans, widows, those who are at risk, those who are persecuted. I do my very best to alleviate what I can, their suffering, right? Because, I mean, in a spiritual way, that's what the Lord would have me do, right?"
+    },
+    {
+      "start": 1154,
+      "text": "And so, you're right. With all the things that you're doing, you know, this specialization focused on economics, investing, and then a turn to focus then on providing for the betterment of society. It's wonderful. So, I applaud what you're doing, Justin. Yeah."
+    },
+    {
+      "start": 1171,
+      "text": "Thank you so much, Father Bob. And just to hit on two points, right? The first point being, are all hedge funds or venture capital funds inherently bad or too greedy, so to say. It's a valid point, right? You know, the argument I like to make is I like to separate the art from the artist, if that makes sense. We always make the argument money is the root of all evil."
+    },
+    {
+      "start": 1193,
+      "text": "Sure. Money is a tool. It can be used for evil. It can be used for good. A fund at the end of the day, right, as I described, is just at the equal to pool money, capital assets into. That goes out, makes investments, it comes back. Is that inherently bad or misleading, so to say? I would argue, no. It's when greed gets into things, right? It's not just a fund that can be bad."
+    },
+    {
+      "start": 1214,
+      "text": "Yeah, I'm sure we've seen the stories or charities also, you know, they've misappropriate, answer whatnot. Right? It's certain people who don't have the best outlook or interest of whatever they're going after, whether it be the charity or cost or support or even their investors. Are they the best steward of capital for their investors?"
+    },
+    {
+      "start": 1232,
+      "text": "If you're pocketing or misappropriating the votes, probably not. So, I mean, that's my two cents on the matter there. And to your other point, right? Yeah. Albeit in my military career, you know, I never had Oconus or outside of the US, the point of, but during my travels, just outside of the US, I agree with your point."
+    },
+    {
+      "start": 1252,
+      "text": "I don't think a lot of people who have left America have seen what true abject poverty is. And it's upsetting if you ever are in those parts of the world and see how certain people are living. And it's just, you know, the saddest part for me is just on their face sometimes. Even the animals too. It's just, they seem content, but inherently it's just, you know, it's not normal, right?"
+    },
+    {
+      "start": 1275,
+      "text": "It's not normal to not have a shelter. It's not normal to just, \"I can't eat today or tomorrow.\" It's just, it's such a foreign thought here, I guess, whereas another place is not. And that's, I think, where we want to start first. I think we can do something in our lifetimes. You said something that's really interesting and it's true. But, you know, when you look at the faces of the poor, there is a look about them, right?"
+    },
+    {
+      "start": 1298,
+      "text": "And it's almost, I think it's content in defeatism because they realize this is how it is. There's no one coming to save me. You know what I mean? And they just, this is it. This is my existence. Living this, it's like living in hell. I don't know what else to say. I've been places where, you know, or the look of remoteness, like this like blank stare, you know, because it's just so sad, but something so simple as a simple offering. And when they smile, it radiates, you know."
+    },
+    {
+      "start": 1333,
+      "text": "That's what I think is so special when somebody who's got a pure heart and offers them. So I remember years ago, I was in Thailand on a military exercise, and I gave someone a t-shirt from the unit I was in, and the young woman started weeping into my t-shirt that I gave her."
+    },
+    {
+      "start": 1353,
+      "text": "You know what I mean? It's just, you think about that. It's just an old t-shirt. I've worn dozens of times, right? And she just was weeping because I gave it to her, you know. Things like that. I mean, or when you give something to somebody who's truly hungry, and you know, they're just, that's what I do. I have this program where in Afghanistan we'll go around and just feed the street boys."
+    },
+    {
+      "start": 1380,
+      "text": "These roaming boys, you know, they pick up garbage, they pick up plastics for recycling. They have, we call them wheelbarrow boys, you know. They have wheelbarrows and they just fill up the trash and discarded remnants of things. And they take them in for recycling. Anyway, so people that are there, they know that they'll get, you know, box lunches of some sort, right?"
+    },
+    {
+      "start": 1400,
+      "text": "From a restaurant and they'll just drive down the, you know, and they'll see a wheelbarrow boy and they'll just stop and they'll just roll down the window and they'll hand them, you know, a drink and a meal. And he's, you know, the look on their faces when somebody randomly just gives them an act of kindness is just because they're thinking somebody's going to whack them or something, you know, you know, say something to them or disrespect them in some way."
+    },
+    {
+      "start": 1423,
+      "text": "And they're like very, you know, standoffish when his car pulls up and rolls down the window and then all of a sudden, somebody just hands him a meal and a drink, you know, they're just shocked, you know. Now, is that going to change their life? No, but it's certainly going to change their day. And it's going to like, wow, this is like a total rack, you know, act of kindness."
+    },
+    {
+      "start": 1443,
+      "text": "Those things are very important. Is it, you know, is it going to alleviate hunger for them? Yeah, for that day. I mean, it's just something that we need to do. You know, I think we could change a lot of lives if we could, if we all could do that somehow, some way."
+    },
+    {
+      "start": 1460,
+      "text": "That one meal maybe turns into, like you say, in an investment from edge fund into a feeding program, a daily feeding program. Right? I mean, so that's the thing. That's what I'm talking about. That's it could spur, you know, people to, you know, pull and their funds and into a 5013, you know, a C3 or whatever the case might be to do something for others. And that's what you're doing is just, I think, needs to be shared with and that's why I think this is such a great episode where, you know, people see the other side of the, you know, hedge funds, you know, and capital investment things that there is a different side of it, you know, and you're, you know, the humanitarian side. So yeah, I really applaud you."
+    },
+    {
+      "start": 1503,
+      "text": "Yeah. Thank you. I like the point you made. I didn't know how to word it earlier, but you're right. Like a face being content with defeat. Yeah. Right. And it's hard, you know, to describe it, I guess, with that shown up picture even then, you know, that's what we want to address. Right. A way to fix that. A way to fix the bottom 10 2030."
+    },
+    {
+      "start": 1523,
+      "text": "Yeah. So we don't, I guess, we can do it in our lifetimes. I just think we have to believe in it. Yeah, that's right. Because they're just like us. We're all human, right? Regardless of, you know, race, color, creed, religion, we're all human, you know, and, you know, we're supposed to love one another."
+    },
+    {
+      "start": 1541,
+      "text": "Yeah. But, you know, unfortunately, there's just such so much hatred, and we despise one another. It's just so sad. You know, you look at these people, and just, after a while, we just don't even look at them, right? We step over them, around them, we ignore them, we turn away from them."
+    },
+    {
+      "start": 1561,
+      "text": "We're all guilty of that. Yeah, we are all. And I always use the analogy of, we will bypass someone outside the 7-Eleven who is hungry or in need so we can go in and play the lottery, right? Yeah, the chances of winning the lottery are just so slim to nothing but we can go in and buy that person something to eat and change that man or woman's, you know, by giving them something to eat, by throwing it away on the lotto ticket, which by, you know, statistically you're just throwing your money away."
+    },
+    {
+      "start": 1597,
+      "text": "Yeah. Right? You know what I mean? I mean, we all, yeah, somebody's going to win sometime somewhere, but it's not likely going to be you. Yeah, it takes a few lifetimes. I forgot to use that at God's, but yeah, it wasn't a few lifetimes. Right. So, but yeah, that's the analogy I use all the time, you know, that we just bypass these folks."
+    },
+    {
+      "start": 1617,
+      "text": "Or for some reason, you know, \"Oh, they're just going to do this,\" or \"They're just, you know, going to use it for bad things.\" So just then just give them something to eat. Right? It's about giving, not accounting. So we talked about what you've done, what you're doing."
+    },
+    {
+      "start": 1634,
+      "text": "Your goal is to help to alleviate poverty and hunger. So where do you see yourself, you know, in the future? I mean, perhaps, I know you're a partner, but where do you see yourself, you know, 10 years from now or 15, 20 years from now? Justin?"
+    },
+    {
+      "start": 1650,
+      "text": "Gosh, yeah, I mean, just going back for a moment to, I mean, I said earlier, I was one of the lucky few who, at a very young age, had a pretty good idea. Of not exactly how I wanted to do everything, but I had a good idea of what I'm passionate about. Hey, this is what I like doing, this is what I can do early in the morning, late at night, and so far, I mean, my life has been fortunate enough that I've been able to follow these passions and kind of refine them over time."
+    },
+    {
+      "start": 1672,
+      "text": "So, as mentioned, right, all, everything I'm passionate about has accumulated to Limitless Capital. It's cold, it's mission. I love the financial aspect of it. I like the complex problems and derivatives we work on. I like the people we're around. I like our future mission. I like, you know, it's great."
+    },
+    {
+      "start": 1690,
+      "text": "So if you'd ask me, hey, 10, 15, 20, 30, 50 years from now, if I were to bet money on it, I'd probably stay still at Limitless Capital. Hopefully it has grown. Our fund, so to say, so we can also return, I mean, of course, be good stewards of capital for our investors. While at the same time giving back by our internal campfire rules to make, you know, just leave the world a little bit better, or hopefully a lot better than when we entered it."
+    },
+    {
+      "start": 1715,
+      "text": "And that's where I see myself, honestly, as to how those 50 years are going to play out exactly. Not sure, but hopefully it'll still be at limitless. Yeah. Well, you said you're going to turn 30 here shortly. Yeah, five months. Okay. Well, I'll tell you that time flies by so quickly."
+    },
+    {
+      "start": 1733,
+      "text": "And, you know, we all say that, or we all heard that from somebody much older. But I can tell you that, you know, I'm 67 and my life has just flashed before my eyes. So, you know, it's just the way it is, man. And your life is going to go."
+    },
+    {
+      "start": 1749,
+      "text": "So from someone twice your age, I can only tell you, you know, you can look at life one of two ways. You can either be selfless or selfish. That's it. It's one of the two, right? And then there's derivatives of each, right? And you know, kind of you can parse it however you want."
+    },
+    {
+      "start": 1767,
+      "text": "But it's either selfless or selfish on how you manage and live your life. And there's gray areas too. Yeah, yeah, yeah. You just so, you know, just live selflessly and serve that way. And, you know, your life will work out wonderfully, you know, with all the hills and valleys and the ups and downs and failures along the way."
+    },
+    {
+      "start": 1788,
+      "text": "But if you continue to serve selflessly, you know, your life is going to be incredibly rewarding because, and you'll impact the lives of others, you know, along the way because of your selfless service to others, you know. I appreciate it. Yeah, yeah. So, I mean, I'm just so glad that we had this discussion today and learned so much about you and, you know, what you want to do and what you're doing and where you came from."
+    },
+    {
+      "start": 1816,
+      "text": "So, yeah, I really wish you all the best. Thank you. And then, yeah, just as you said, I said, \"Lingless Capos of Lifetime,\" but little things like this, right? The words of his dim advice video, and this will hopefully last longer than both you or me. Mm-hmm. This audio. And in a sense, it will hold us accountable. I said, \"On this date, I'm going to do it.\""
+    },
+    {
+      "start": 1833,
+      "text": "So, when I look back 50 years from now and watch this, hopefully I could say I did it. Yeah, I hope so too, brother. Yeah. Thanks. Well, thank you so much, Justin. This has been really wonderful. I really enjoyed our conversation. I will link your LinkedIn page and anything else that you want me to, please send it to me along and I'll put it, I'll link it in the description."
+    },
+    {
+      "start": 1854,
+      "text": "But yeah, I really enjoyed our conversation today. Thank you for having me, Father Bob. You're very welcome. You take care, all the best, and God bless you. God bless. Thanks."
+    }
+  ]
+}

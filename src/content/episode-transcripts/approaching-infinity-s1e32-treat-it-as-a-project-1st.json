@@ -1,0 +1,302 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/129371271/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436640748-44100-2-c68ef1f2e515a.mp3",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome back to Approaching Infinity, the show of focus on all things finance, innovation, technology. Today, I am joined by Mr. Rod Loges, founder and CEO of One Degree Financial, formerly One Degree Capital. His team helps technology and defense founders understand their finances and prepare for growth, financing, and eventual exit. Rod went from an enlisted soldier to a commissioned officer in the Army National Guard. His technology career includes senior operating roles at Digital Nation, Vario, and Rackspace, and founding"
+    },
+    {
+      "start": 35,
+      "text": "next strategies as well as a co-host. Today, he also hosts the MILCOM Founders Podcast and shares his ready founder framework for financial readiness. What makes Mr. Loges particularly interesting is that he's been the founder, the operator, and is now the person that founders call to get ready for the moment that decides what their company is worth. Mr. Loges, welcome to the show. Anything I missed."
+    },
+    {
+      "start": 62,
+      "text": "Justin, thank you. Look forward to our conversation. Appreciate it so much. Likewise. Yeah, I think we're really going to enjoy this one because you speak to founders, operators, and veterans all at once. Today, we want to get into what it's like being ready before life forces your hand, the ready founder framework, and how founders can look up from the day to day, so to say. But before we get into all that, if you don't mind, just give me a little bit of your heroes, where'd you start? What took you from the guard to"
+    },
+    {
+      "start": 94,
+      "text": "the, you know, through the dot com error all the way to one degree? Or is yours? Sure, sure. From the guard to one degree, oh my gosh. Wow. So I joined the guard when I was 17 years old. And I called the Coast Guard originally. I didn't start talking about this until 40 years later. But the Coast Guard laughed at me when I asked about scholarship opportunities. They were like, yeah, that doesn't exist. But the Army National Guard had a, whatever, tuition reimbursement or whatever you want to call it, effectively"
+    },
+    {
+      "start": 126,
+      "text": "a scholarship, and paid for my education. And while I was in at Miami University, it was really cool, Justin. I got a great experience and realized what business was about. That's solving problems. And that is, during university, I started my first business. I was called the One Stop, and we delivered kegs of beer at every fraternity and every sorority party we knew about. It was fantastic."
+    },
+    {
+      "start": 152,
+      "text": "Sounds very profitable. It was a great place, knew where every party was, and it was a fantastic time for three years until the uptown merchants started the damage in our vehicle, threatening to blow us up and trying to get us kicked out of school and all kinds of crazy stuff. But it was a great experience and I think that's what really changed my trajectory. I wanted to go work for someone to be my own boss. And it was, as I joined the guard and did the guard and reserve time and all that, I always wanted to get back to trying to do"
+    },
+    {
+      "start": 191,
+      "text": "my own thing and finally I got the chance years later. Excellent. You know, just from all the way, you know, going from the guard to one degree, right? If you don't mind, you know, touch on a little bit and explain to the audience what exactly does one degree financial do? What is your current role and what do you help people do right now?"
+    },
+    {
+      "start": 213,
+      "text": "Sure, sure. So one degree, what we do is we provide CFO services to fast growth technology founders and how we came about that was on 9/11, it was with a company called Rackspace, we were to be acquired as a major managed services provider and we had tested our wire transfers, we were sitting in the hotel lobby, or not lobby, conference room waiting for the other company to put down on their plane and come in the choirs and sign papers and"
+    },
+    {
+      "start": 248,
+      "text": "we'd be done. And wire transfers had been done, we'd all figured out how we were going to spend our money, all that kind of good stuff. But the world changed that day. Instead, I had to run a last vehicle available at Santona Airport and drive back to DC and get back here. And the deal got called off, so we never got acquired. And I said to act with Justin, I said, \"If somebody can screw up my financial future from a cave in Pakistan or Afghanistan,"
+    },
+    {
+      "start": 282,
+      "text": "I could do that on my own and start my own business.\" So we started what became NetStrategies in 2002, I guess it was. And Justin, this is where the ReadyFounder concept in my desire to help founders really came into play because I got so frustrated with capital providers, or whoever else. I got frustrated with the CPAs who would say, \"Oh, your taxes are due.\""
+    },
+    {
+      "start": 308,
+      "text": "And I'd say, \"Yeah, but what do I need to do to grow my business?\" And they'd say, \"Well, your taxes are due.\" And the whole thing is the fragmented approach to helping a founder understand their finances, get that clarity and confidence so they could grow successfully was just non-existent and/or even incomplete. Example is, \"I needed $50,000 to buy new servers, computer servers for a contract, Justin.\" What's the bank? They says, \"Hey, you've been"
+    },
+    {
+      "start": 344,
+      "text": "in business three months. There's no way to do a loan.\" I says, \"Well, what if I...\" They said, \"If you secure the loan with cash in our bank, we can do the loan.\" So I could do that, Justin, but I was like, \"Are you flipping kidding me?\" So the whole concept of access to capital became so important to me. And I says, \"Well, let me do this.\" So I did a friend and family raise, just a debt raise. I got the deal done, paid my friends and family back. But I was like, \"This is just crazy.\" Because there was nobody providing that financial leadership to me to help me figure out other alternatives. And so even"
+    },
+    {
+      "start": 382,
+      "text": "then Justin, I very quickly realized that whenever I sold that tech business, which I did eight years later, I knew that I wanted to help provide that financial leadership to fast growth tech companies. And that's what we've been doing past 15, 16 years."
+    },
+    {
+      "start": 399,
+      "text": "Yeah. That's something right all the way from the cave in Pakistan to the monumental journey. It's an interesting thing. I don't have a business degree, but I've seen a few classes, but there's nothing like just living in a real life. But to your point, dealing with CPAs, understanding how all these service survivors and banks and what you need to do and how they all enter work. Sometimes, like you said, they're just there to pay your taxes."
+    },
+    {
+      "start": 425,
+      "text": "They do this on time. You got to know how to use them to help grow what you try to do. That's not easy. I don't know if there's a... Maybe I missed it, but there's no real book. Maybe we could talk about admitting. You might have, but I don't want to jump ahead."
+    },
+    {
+      "start": 443,
+      "text": "Here's what happened, Justin. There's so many people, even today, say, \"Oh, we don't have access to capital.\" I don't believe that. I believe, Justin, today there's more capital in the world today available to business owners than ever before. The challenge is, it's not, \"Do you have access to capital?\" It's, \"Is the founder ready for the capital? Has he or she done what needs to be done to get ready to be able to take capital and to know what type of"
+    },
+    {
+      "start": 477,
+      "text": "capital to take?\" Too often, people take the wrong type of capital and try to use that across their whole enterprise or growing business when they should be mixing and matching capital for the right reasons and the right purposes and the right timelines. And again, who's guiding them?"
+    },
+    {
+      "start": 497,
+      "text": "Is it score? Is it your banker? Because today, I'm going to suggest this and bankers might get mad at me. But bankers are no longer solution providers. They are product salesmen as a whole."
+    },
+    {
+      "start": 514,
+      "text": "And the SBA loan, sorry, I can get on this rant, but the SBA loans are so consolidated amongst so few lenders today, only about a thousand banks today offer SBA loans."
+    },
+    {
+      "start": 530,
+      "text": "And SBA loans are not usually the best all around option for a client anyway. So it's like, what are they thinking? What are they doing? So it's... Yeah, I completely agree. I do want to, you know, go down the rabbit hole just a little bit, because I'm extremely personally really interested in this stuff as well. You know, you made a really good point. And I agree, access to capital, and there's never been more capital."
+    },
+    {
+      "start": 556,
+      "text": "There's never been more capital just slushin' around. But are you already for it? Do you have the vehicles in place? Do you know what color of money or what type of, you know, funding you need? If you don't mind, I know it's a little bit off the wall. Could you touch on that? Maybe let's dive down the rabbit hole. You know, I know founders are, you know, might be at different stages. But what's, what do they do? Right? What finance might look for? How do I know what type? How do I know I'm ready? Could you touch on that?"
+    },
+    {
+      "start": 583,
+      "text": "Oh my gosh. I think, I think, here's what we see. And here's the big problem is people typically wait until they need the funds. So they typically have not done the foundation building that they need to do to get the best capital or understand what types of capital out there or how to structure the capital deals. So when you wait, Justin, you're in the Air Force, right? Correct. So imagine trying to get ready for an op at the moment the op starts."
+    },
+    {
+      "start": 623,
+      "text": "Okay, it's the same with capital. You have to get ready for the capital days, weeks, and months in advance. And you need to have the right insights. And you know, let me ask you, I'm going to pick on the bankers again. Sorry about this."
+    },
+    {
+      "start": 645,
+      "text": "Not a problem. Does the banker have your interest in mind or does she have or he have the bank's best interest in mind? Most likely the bank. Most likely the bank and understandably so. Whereas if you have somebody sitting on your side of the desk helping you say, \"Okay, here's what's going on with your finances. Let's take care of these things here and you'll be able to get the financing.\""
+    },
+    {
+      "start": 676,
+      "text": "Just last week there was an article on the Wall Street talking about MCA lending. This one company took advantage of. Merchant Cash Advance was a trucking company. They took this MCA loan or financing mechanism. And it's darn near buried this Navy veteran. But there is no one type of capital that's good or bad. It's knowing when to use them and how they should be used."
+    },
+    {
+      "start": 707,
+      "text": "But because in my uneducated opinion about this specific deal, but MCA lending used in the wrong way can sync a company very quickly. Okay, so when this couple that owns the company probably didn't have all the options that are available or how to structure possibly private debt or how to structure tiered debt for different types of things that they may need because you try to use MCA for growth opportunity, it's really a big number you got to create to be able to stay ahead of that interest rate."
+    },
+    {
+      "start": 750,
+      "text": "Yeah, and then there's just, we'll pop out of the rabbit hole in a second, but just on this topic, there's so many different types of finance too. There's so many different business needs, right? From your merchant cast to your lines of credit to your outright loans, one to use them, how to use them, out of balance, all the rates, you know, like all this."
+    },
+    {
+      "start": 768,
+      "text": "And this is probably not even just enough topic for a show. This could be a whole series. Good. You have a myriad. Go ahead. No, no, that's, I think there is, but I think that's the point is that's where you need that trusted financial leadership versus the MCA product salesperson. You've got to be able to look at all the things and look. So today, an SBA loan is no longer what I will call even at A"
+    },
+    {
+      "start": 800,
+      "text": "level credit. It's an A plus. Okay. Only 32% of the people that apply for an SBA loan today actually get one. And Justin, let me ask you, who do you think is the ultimate collector of an SBA loan that goes bad? The guarantee here is the US government, I forgot the department, but collector. I'm not too sure. I'm guessing I'm going to private firms to collect on bad debt."
+    },
+    {
+      "start": 835,
+      "text": "They start there, the ultimate collector of an SBA loan that goes bad is this organization called the IRS. Okay, now SBA lenders typically forget to leave that point out. Oh yeah, well, you know, that's just a formality. No, that's not a formality. That is something when you sign that deal and you personally guarantee it that you better realize that there's great things with an SBA loan. There's also challenges just like with every other type of capital. What are the pros"
+    },
+    {
+      "start": 868,
+      "text": "and the cons of each type of capital that's out there? So, yeah. Excellent. And well said. You have a myriad of information out there through your program, your business, your podcast. And I know the education is out there and you're willing to help with it."
+    },
+    {
+      "start": 889,
+      "text": "Throughout our conversations, I wanted to more or less pick your brand on some topics we, I don't believe we really covered on the show before. And one thing that really came to mind, I don't realize we're switching gears quite a bit, right? You've coached several founders, several CEOs, several executives. When founders say they were actually pretty mature into their business, who aren't necessarily ready to sell, get forced to sell or exit."
+    },
+    {
+      "start": 913,
+      "text": "What does that gap look like in real dollars? Can you walk us through a situation where like a founder had to sell sooner than expected and what being unprepared more or less cost them, what changed afterwards? That's a great question, Justin. There's so many examples that come to mind."
+    },
+    {
+      "start": 934,
+      "text": "I think the whole deal goes back to being ready and being informed. And being informed, again, with a trusted partner. I'll give you the classic example that happened, I guess two years ago, Justin, two of our clients came to us and I wish I could share names, but you know, when you start talking about buying ants, it's hard because it's pretty personal, right?"
+    },
+    {
+      "start": 961,
+      "text": "But one guy came to us and said, \"Hey, look, I want to sell my business. What's this look like?\" And the other person came to us and said, \"Hey, you know, I need to figure out how do I grow faster?\" And the crazy thing is when we sat down with each of them and said, \"What's the ultimate goal?\" Actually, these are prospects."
+    },
+    {
+      "start": 988,
+      "text": "What do you want from your business? A gentleman who thought he was going to sell his business when we looked at what does he want from it and what's the potential endgame, he decided to sell his business. The guy who thought he was going to sell his business kept his business. It was like a, I couldn't believe it. It was such a mind shift for me or not even a mind shift. It was just such an aha moment, Justin, because it was like when you show people here's the potential outcome if you sell your business"
+    },
+    {
+      "start": 1026,
+      "text": "or if you keep it. What are the drivers? What's the endgame look like? What's your life going to look like if you decide to keep your business? And so the guy who decided to sell his business when he looked at his life had changed so wonderfully and so beautifully. He and his wife had recently adopted two little boys and suddenly he was no longer responsible for himself and his wife. He suddenly had these two beautiful kids that he was responsible for. And when we"
+    },
+    {
+      "start": 1059,
+      "text": "looked at the upside of his business, we decided that he decided, you know, we said, \"Hey, here's what the valuation of your business is. Here's what it could be. And here's what your life would look like to try to get there.\" He came back about a month later. He went quiet, went dark. And then he came back finally about a month later and says, \"Can you help me sell my business?\" Okay. Because his life had changed so much when he bought, when he, my gosh, when he adopted those children, he realized that for him and his wife and his kids, the best thing was to"
+    },
+    {
+      "start": 1094,
+      "text": "sell that business and go get a new job in a new industry. And that's what he's done. He's done, he's done very well with it. The other guy, just the opposite. He says, \"I'm gonna go do this X, Y, Z.\" We said, \"Hey, here's what the end game is if you continue to grow at this rate, which you are right now.\" He's like, \"All right, I should keep my business. I should focus on it and grow it further so I can sell it for X.\" So it was amazing that they both changed their minds completely."
+    },
+    {
+      "start": 1127,
+      "text": "So start with the end of mine. Figure out what you got in front of you, what you can build, and then put together the plan to get you that end game. Excellent. Yeah, thanks for outlining with the example. One deciding to sell I guess the decision might be different for everybody. Whether you have to provide for all the big family or whether you're forced, maybe there's certain contingencies or proactive measures you get put in place beforehand and maybe there really isn't. You know, I guess."
+    },
+    {
+      "start": 1156,
+      "text": "Well, that's true, Justin. There are the people who have the opportunity to sell their business, keep their business. But sometimes life changes, right? And we've seen that too. Or COVID will happen or Doge will happen or something else will happen. Or like we've seen it all. And so sometimes people have to sell the business due to divorce or due to illness or passing away."
+    },
+    {
+      "start": 1189,
+      "text": "And we've been involved in all those things. And if you're ready, either for Doge or COVID or whatever, you can survive to thrive another time. Or if you're ready, you can, your entity, we've been named, which is just crazy. It's been three times where we've been named the, it's not crazy, it's beautiful. And we've been named the Executors of Founders of States to help them when they're gone. And that's quite an honor,"
+    },
+    {
+      "start": 1232,
+      "text": "but it's a heavy honor. But to help those men and women after they passed and help their families and everyone realize what's the potential of a business is pretty cool, not pretty cool. It's incredible."
+    },
+    {
+      "start": 1250,
+      "text": "It's incredible to be the probate process and estate planning. It's something a lot of people don't put in or plan ahead to the very end if there is a plan at all. Just one more question on this, just while I'm going down the rabbit a little more time. For someone who's maybe not looking to sell just yet, no matter where they are, are there some general guidelines?"
+    },
+    {
+      "start": 1271,
+      "text": "What would that look like on paper today? Hey, I'm not ready to sell, but if I work, what do I need in order to actually go? And besides maybe evaluation, but what else? Well, and you're right, Justin. I think the first thing is evaluation."
+    },
+    {
+      "start": 1290,
+      "text": "It's just like back in the military, Justin, we would take our fitness test. Are we ready? Are we ready to go to combat? Are we ready to perform our duties? And Justin, about nine years ago, I'd forgotten about being a veteran. I'm like, okay, whatever. And somebody asked me to go teach a class to a group of veteran entrepreneurs. And I was teaching one of the classes and I looked out"
+    },
+    {
+      "start": 1323,
+      "text": "there and I saw a bunch of young, fit, badasses that were taking care of themselves and building their businesses. But I was not so fit at the time. Okay. And I looked out there and I said, why are these badasses listening to this badass? Okay. And the answer is they shouldn't, you know."
+    },
+    {
+      "start": 1345,
+      "text": "And for me, that's where I started to say, wow, I am a veteran. This is a great community. And Justin, all of you young veterans helped this old guy get back in shape, enjoy the community, and start to see there's a chance for me to get back and be part of an amazing community of veteran entrepreneurs. So I think that was for me a transformational thing,"
+    },
+    {
+      "start": 1379,
+      "text": "was seeing the power and value of being ready. Excellent. Thank you for sharing that story. I mean, for me, it's only been, sometimes it leaves track of time. It's been like seven, eight years, but I do forget sometimes too."
+    },
+    {
+      "start": 1399,
+      "text": "And you know, I still work alongside a lot of other veterans and active and it definitely keeps you in shape mindset wise, whatnot. I just something. Yeah, I really think you're part of the community until you just talk to other fellows, but I digress. One quick thing, let's more or less move on, maybe to the next topic, from rather going on, what could potentially go wrong or whatnot, to how a founder can more or less prepare. You built the Ready Founder framework"
+    },
+    {
+      "start": 1432,
+      "text": "around that question, correct? Yes. Or someone more or less hearing it from the first one, you can make it the starting point clear. When you first sit down with a founder, how do you work out where they stand and what needs attention first and where to go from there?"
+    },
+    {
+      "start": 1449,
+      "text": "So, yes, what we did, Justin, is we've come up with this framework called the Ready Founder Framework and the book will be published in the spring of this coming year. But let's just stick with the framework. How that came about was listening to these men and women, largely veteran founders who weren't ready to get the capital to withstand a cash flow crunch like COVID or Doge, and that's both happened. Or even to take advantage of an opportunity, \"Hey, I just got"
+    },
+    {
+      "start": 1487,
+      "text": "a government contract, but I can't perform it because my finances aren't in line. My accounting systems aren't strong enough. XYZ, all these things.\" And I was getting so frustrated and quite frankly sad that I wasn't able to help these men and women get ready in one day. But you can't. You gotta do the blocking and tackling."
+    },
+    {
+      "start": 1512,
+      "text": "You gotta know what's important and what to do. So finally, we came up with a couple years ago, we came up with this framework that covers eight different areas of business so people can measure their readiness and see if they're ready to perform. So there's eight areas of the ready founder assessment and that's what we do with all of our new clients is have them take the assessment so we can see where they are, have them do an operational evaluation of the business"
+    },
+    {
+      "start": 1548,
+      "text": "and measure those eight areas of readiness. And we put together a plan over the next year to help them achieve a higher readiness score. It's just like back in the day in the military units, you know, is your military unit ready? No, here's the deficiencies, take care of these so you can be ready if called upon. And it's the same thing with the ready founders."
+    },
+    {
+      "start": 1574,
+      "text": "Each of those different pillars, understanding how fit and ready you are as a business owner in business to do it. Excellent. And now we can dive into them, but you know, something of unique. Well, unique when we first talked, right? The book itself, The Ready Founder in the name, right? Founder, you said you focus on founders rather than hired CEOs or other C-suite positions. What makes their needs different than, you know, previous C-suite or hired on guns? I think the filter, you know, the filter is the founder, they are so vested,"
+    },
+    {
+      "start": 1615,
+      "text": "you know, their family is vested. All their stakeholders that are helping them succeed are vested in them. And what we found is just in time and again is that's the person who were uniquely able to help succeed succeed. When we work with a CFO or COO or president or hired guns, they have different motivations and different drivers as to what's important to them."
+    },
+    {
+      "start": 1645,
+      "text": "And they're not always in alignment with what the founders' drivers and needs are. And so we found that to be true to ourselves and be true to the founder, that's who we have to work with to be able to produce the best result because nothing gets filtered, everything's in alignment. And here's the thing is Justin, with the founders, we're able to coach them, we're able to challenge them, and even before the challenges,"
+    },
+    {
+      "start": 1682,
+      "text": "we're able to collaborate with them based around what's the best outcome for them and their families. Okay, and we've got to have that one-to-one, just like our company's name is, one degree relationship to be able to coach, collaborate, and challenge the founders to help them succeed."
+    },
+    {
+      "start": 1705,
+      "text": "Excellent. It's really well said. I completely agree, right? The founder itself has skin in the game, whether it's her first time or founding a second or third company, something different, the hired guy. An issue we touched on briefly was, when you were a founder, you're deep in the weeds."
+    },
+    {
+      "start": 1725,
+      "text": "I would like to think, how do you get the founders to look up? So to say, as a founder, I think more often than not, you're looking down at everything you need to get done today. Right now, it's a race. Getting the books done is one task. Getting your finances, getting your CPA, calling them up, doing the taxes, those are all one. They're important tasks, but they task. That's not necessarily business development. Using those numbers to decide what comes next is another task in itself. How do you help a founder step back from the day to day and"
+    },
+    {
+      "start": 1760,
+      "text": "use their current finances to keep making a next decision being proactive and actually build up the business? So I think Justin, one of the most important things is we look for coachable founders to help. And I think making sure that our prospects and clients know that, look, we're not going to have every idea. I don't know how I say this. We're pretty good at what we do,"
+    },
+    {
+      "start": 1794,
+      "text": "but when we don't have coachable collaborative founders, it's hard to truly understand the challenges, the obstacles, and opportunities. When somebody's coachable and collaborative, then we can challenge them with full trust and transparency. And I think that's the difference maker. And I think what happens is they have to be, you know, the founder who's too busy."
+    },
+    {
+      "start": 1826,
+      "text": "I can't look at that. I can't look at that. You may have seen this ad in the past, not ad, it's a little graphic, and it's about the military. And it's from a civil war, and this guy is trying to sell to this general a machine gun, which back then would have completely changed the game."
+    },
+    {
+      "start": 1846,
+      "text": "And the general was like, I'm too busy, I can't talk to you. It's the same thing is, if you stay in the weeds, and that's all you see, and you don't take the moment to look up at what's going on above you and around you, that's a real challenge to the long term success of the business."
+    },
+    {
+      "start": 1864,
+      "text": "What I would say is that if we can coach founders to look up and out on occasion, and not just down and back, that's the coachable founder who's willing to take a moment, say, let's look up and out and not just down and back. Where do I need to go? What do I need to do?"
+    },
+    {
+      "start": 1888,
+      "text": "Versus what's been done and what's the results to date? Because this fast changing world we live in today has no mercy, has no mercy, no leeway, very little forgiveness. So you better be coachable."
+    },
+    {
+      "start": 1906,
+      "text": "Very well said. You know, the ability to be coached, to understand where you're currently at, where you need to go and kind of, you know, take your lessons learned, so to say, and actually work with them, improve over time. Incredibly well said. Mr. Logis, before we wrap up, maybe let's leave people with something they can take into their own next chapter. Do you have any final words of wisdom, lessons learned, or advice for founders and veterans in the audience, regardless of topic? Well, gosh, first of all, I think, especially the veteran founders,"
+    },
+    {
+      "start": 1942,
+      "text": "thank you so much for your hearts and what you do for Justin, what you've done for our country, and so appreciate it. But I think for businesses as a whole is when you have a startup, look at it as a project to start, not a business. Don't tie your emotional well-being and everything into it."
+    },
+    {
+      "start": 1964,
+      "text": "Prove out the model, make sure it's going to work and be able to support your family or be able to sell it later. But start it as a project and use known frameworks to figure that out. The customer development framework or one of the other business startup models that are out there."
+    },
+    {
+      "start": 1984,
+      "text": "And make sure that you know your numbers very early on and make sure that you're solving problems. And I think that's the biggest thing, Justin, is can you identify the problem and are you solving the problem in a way that people will pay you well enough to solve, to be solving to build a business value? I'd like to say it ours, you know, for what problem are we solving, what question are we answering, what process we're making more efficient. Yeah, doing that consistently over time. Thank you for sharing. Where could people find you? One Degree Financial, the"
+    },
+    {
+      "start": 2024,
+      "text": "MilCon Founders podcast, where should they go, what should they do? Yeah, thanks for asking. So, onedegreefinancial.com is our website. You can find me on LinkedIn, Rod Loge's, R-O-D-L-O-G-E-S on LinkedIn, and probably the two places, best places to find us."
+    },
+    {
+      "start": 2042,
+      "text": "Excellent. And once again, thank you for sharing your playbook, your thoughts, insights, and the story behind it. We really appreciate it. To everyone listening, thank you for spending time with us. If this one was useful, please share it with the one person, the person who need to hear it. Yeah, we never quite get there, but we keep getting closer. Until next time, keep approaching. Hey Justin, I'm gonna say thank you. And as a thank you for being on here, we're gonna make a hundred dollar donation and your name to the MILCOM Founders Scholarship Fund to help the kids of military founders go to school. So really"
+    },
+    {
+      "start": 2079,
+      "text": "appreciate that. Mr. Logis, I'm truly honored. Looking forward to it. Looking forward to staying in touch and what that can do. Absolutely."
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/94004092/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-8%2F389484291-44100-2-c5c2a9af05b58.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now, here's your host, Justin Roopnarine."
+    },
+    {
+      "start": 21,
+      "text": "The views expressed by the speakers are their own personal opinions and not necessarily those of their firm. This content is for informational purposes only and should not be considered investment advice. Investing involves risks, including potential loss of principal. Past performance doesn't guarantee future results. Please consult your own financial advisor before making any investment decisions."
+    },
+    {
+      "start": 41,
+      "text": "Welcome back to Approaching Infinity, the show where we focus on all things finance, innovation, and technology. I know we've been on quite the hiatus, but we're back and we'll be making some changes going forward. To begin with, we want to talk about topics and answer questions we're not really focused on as much. Furthermore, we want to personalize the show a bit more and offer unique and contrarian viewpoints at times."
+    },
+    {
+      "start": 65,
+      "text": "And finally, and maybe most importantly, we want to find a way to offer value to the listener on every episode. However, some things will still be the same, including bringing on special guests. And on that note, I'd like to introduce Mr. Stephen Read."
+    },
+    {
+      "start": 81,
+      "text": "He is the founder and CEO of HIT Investments, an independent firm that focuses on wealth acceleration and hard-to-access opportunities. He is the manager of three private funds, specializing in microcaps, startups, and bridge loans respectively. Finally, he has quite the diverse background from being a farmhand to becoming a professional baseball player and working in oil and gas."
+    },
+    {
+      "start": 104,
+      "text": "Mr. Read, welcome to the show. Anything I missed? Happy to be here. No, Justin, that was a great intro. I appreciate it. Coming back from hiatus, I was looking for guests that honestly had a similar or shared background to my own. Mr. Read has an engineering background and also a fund manager."
+    },
+    {
+      "start": 121,
+      "text": "So, he's a bit further on in the fund manager space. So, I'd like to, you know, we brought him on to offer his insights. And, yeah, there's not too many us in the financial industry that took an engineering background, but curiosity gets us to places we don't imagine we're gonna go."
+    },
+    {
+      "start": 142,
+      "text": "I love that. Yeah, exactly. So to begin with, why don't we start off with more or less the hero's journey, your journey, if you want to talk about from how did you transition to becoming, start off as a humble farmhand, then you know, professional baseball player, over to Qatar for oil and gas."
+    },
+    {
+      "start": 160,
+      "text": "You want to talk about that a bit? Sure. Yeah, I can start back with my with my roots of being a farmhand growing up on a boring soybean cattle farm. And I would have thought that I would have ended up staying there on the farm, but it was really the farm work raising cattle as a junior high, high schooler in those six years of raising a calf to steer or a heifer."
+    },
+    {
+      "start": 188,
+      "text": "The most money I made was about $130, and that didn't account for any of the time that I spent feeding, raising, grooming the cattle. But at the same time, my father wanted me to invest in a Roth and created a little competition on picking some actually Vanguard mutual funds."
+    },
+    {
+      "start": 210,
+      "text": "And over that same time period, I made a couple thousand dollars doing nothing more than a few hours of research. And from then on, I decided I was going to combine the hard work with being purposeful and needed to figure out how I could save because investing was the way to go."
+    },
+    {
+      "start": 232,
+      "text": "That's incredible too. So on the farm, you discovered the Roth. You made a few investments. That's, I guess, I'm assuming you started off in like fundamental technical analysis, whatever you use to make those investments. That kind of spurred off the passion from there. I wish I was that smart, but my father taught me about expenses."
+    },
+    {
+      "start": 253,
+      "text": "That was the primary thing that I learned at that stage was to minimize paying the middleman unless there's value there. And he got me into the the vanguard way, the mutual funds, low cost approach."
+    },
+    {
+      "start": 269,
+      "text": "And that was really my biggest learning there. And then the compounding of my Twitter. I told you I only made $130 when you're raising cattle. So I knew that that wasn't going to compound to do it."
+    },
+    {
+      "start": 285,
+      "text": "And that that ended up leading to getting an engineering degree and working in the oil and gas field with a little bit of baseball in between. Yeah, so I bred up on it too. So University of Missouri, right? Missouri University, Bachelor's in mechanical engineering, and then from there talk about more or less the transition of baseball."
+    },
+    {
+      "start": 303,
+      "text": "Like you were pursuing your passions, you discovered finance and saving and the value of the dollar, so to say, at an early age, and then into your pitching career, so to speak. Yes. So throughout college, well, I went into college thinking I was going to play basketball and baseball."
+    },
+    {
+      "start": 319,
+      "text": "I really loved sports, that was my passion, and I ended up learning that the overlap coaches didn't get along if you were going to play both, and so I decided to focus on baseball because I thought I had a bit more of a future there. And so I played baseball at Missouri Science and Technology."
+    },
+    {
+      "start": 338,
+      "text": "My parents pushed me into going to a four-year school and getting a degree while I did it, and decided on a mechanical engineering degree, mostly because I didn't know what I wanted to do after school, but the options seemed limitless."
+    },
+    {
+      "start": 356,
+      "text": "So, with the engineering degree, I played baseball, ended up graduating, took a job in Houston with ConocoPhillips, more or less because they said they were going to continue to train me for three years. I could figure out what I wanted to do, and you could travel the world."
+    },
+    {
+      "start": 375,
+      "text": "Interesting. So on that note too, at that age you would have said your passions were more or less focusing on baseball, basketball, and the engineering degree was kind of just a means to an end where you were just trying to figure it out along the way. I think I have it similar as well. So I started at Conoco and that first six months, I was used to working on a farm, working hard, and I learned that the corporate life was a little bit slower. You work on something, you need to learn how to communicate, work on a team, and it doesn't move quite as fast."
+    },
+    {
+      "start": 410,
+      "text": "And in that same time period I played in the Mexican League, and I got picked up by one of the independent teams. I was blessed that they gave me a leave of absence, so I ended up playing professional ball for a year, which went well, had good season, was owned by independent teams, so they owned me, and then the affiliated teams, so the MLB could buy your contract."
+    },
+    {
+      "start": 436,
+      "text": "And I had a good enough season where I had an interview, and about halfway through the interview I could just tell that everything was great and then it kind of dropped off where I'm not even sure if the scout finished the interview. Well, I caught up with him later in that day and asked him if I caught the wrong drift or if he was no longer interested."
+    },
+    {
+      "start": 462,
+      "text": "And he said, \"To be blunt with you, because you have an engineering degree, I'm not going to be able to sell you up to organizations.\" And here I was, throughout life thinking getting a degree is a great thing. This was one time that I learned that having that mechanical engineer maybe put a pause on my baseball career, but it also helped give me closure to where baseball was over and I could focus on engineering and corporate role"
+    },
+    {
+      "start": 494,
+      "text": "and making some money to get to where I could invest and compound. Yeah, that's a bit or sweet at the end of the day, but you know, I'm sure it's still probably a passion that veers and at least along the way, I'm sure there's lessons learned. And it looks like now the more or less found the path you're going towards where I want to confirm your mission to democratize wealth, did it start before or after you founded HIT Investments?"
+    },
+    {
+      "start": 524,
+      "text": "And we could touch on that of like what does democratizing wealth mean? Yeah, so going back to where you said you found your path, I think that's about right. I didn't know where my path was going to lead me. I definitely found it and I'm continuing to find it."
+    },
+    {
+      "start": 540,
+      "text": "The piece of democratizing wealth of being our mission came from early on in my very first startup investment. I ran into the problem of being an accredited investor. I learned that there were some hurdles for the everyday person that's wanting to make some investments."
+    },
+    {
+      "start": 562,
+      "text": "The accredited investor standard wouldn't allow for someone like myself that had not saved a million dollars to be able to invest. So that democratizing wealth is, I'd like to remove some of those barriers so everyone can invest."
+    },
+    {
+      "start": 580,
+      "text": "I don't believe that it's fair to allow us to, we can go out, I can go out and buy a lottery ticket or cigarettes or things that I think are much worse than investing in a startup that could change your life."
+    },
+    {
+      "start": 596,
+      "text": "So I would like to allow those startups and some of these private niche opportunities to be available for everyone, not just the wealthy. And that's where the democratizing wealth came from. I completely agree and to add on some context there to, I believe to invest in a fund, whether it be a hedge fund venture or any kind of private placement, you need to be what's called at least an accredited investor, which has come up $200,000 the last two years or now worth of a million."
+    },
+    {
+      "start": 628,
+      "text": "And on that note too, alternative investments like funds, I believe should be as well democratized or offered to more of the public. Because that's a very good point if you can buy a lottery ticket or cigarette, so why can't you invest in an alternative that might actually generate wealth for your family, for future generations."
+    },
+    {
+      "start": 645,
+      "text": "Yeah, that's food for thought. I think that's, it's slowly changing. I think they increased or developed a new rule to where you could take a Series 65 and prove that you're a sophisticated investor without having that million dollars."
+    },
+    {
+      "start": 662,
+      "text": "And then there's a few funds out there like my own that are registered to be able to accept a few non-accredited investors. Like, don't quote me on it, but I think I can bring in 30 out of the 100 limit."
+    },
+    {
+      "start": 678,
+      "text": "That could be non-accredited. They can't choose the performance fee, but they can come into the fund as long as they're not. I think there's a few restrictions. Like, there's no, I can't publicly advertise and some others."
+    },
+    {
+      "start": 696,
+      "text": "Right. And for context too, this is strictly for informational purposes. For our fund, I believe it's the same where we're registered to what's called a 5B. So no public advertisements. So whatever you can bring it unaccredited up to a certain amount, but it's the principle that seems odd."
+    },
+    {
+      "start": 712,
+      "text": "Right. If you're a upstart micro-cap fund just starting out, it's ideally, or, you know, I don't want to say ideally, but there's a high probability that your initial investors will just be straight friends, families, friends or family members who may not be accredited."
+    },
+    {
+      "start": 728,
+      "text": "So it's kind of odd to say like, hey, you know, my immediately friends or families who are willing to support the idea can't invest because they're not accredited. Whereas, you know, for a billion dollar, multi-billion dollar fund, anyone who is accredited, qualified can invest in that. Essentially, it's not democratizing wealth."
+    },
+    {
+      "start": 746,
+      "text": "It's more or less just like centralizing into the hands of the few who can actually go after these alternatives. So that's something I found out along the journey and I think you've described it well. And, you know, I can confirm. I've seen that where you can get a Series 65 as wealth to more or less prove yourself as an accredited investor."
+    },
+    {
+      "start": 762,
+      "text": "But it still seems odd where it's like, hey, if I have a friend or family member who can't invest their minimum commitment, they can't get in. You know, they can't support the family business, so to say. Hopefully things are changing with time. But on that note too, Hayden Vestner, he described kind of like honesty, integrity, and trust, right?"
+    },
+    {
+      "start": 783,
+      "text": "Can you describe those principles and how it applies to the firm? Yeah, that's another piece that's evolving. At the beginning, my primary goal is to be trustworthy. I know the financial world ranges from full trust to sales pitches and wanting to be on the end of growing with our partners versus selling to them as transactional."
+    },
+    {
+      "start": 814,
+      "text": "And then that has evolved to where now it's like to think of it as helpful innovation and trustworthy as the definition of hit. But that it continues to evolve and that helpful comes from, we have a financial wellness program that's based on the individual and customizable to where you can look through your portfolio."
+    },
+    {
+      "start": 840,
+      "text": "And its goal is to help people achieve their own passions, to find their own way without the shackles of money. And so we focus on 35+ men in the corporate world, partly because that's where my background is and where I think I can have the most effect."
+    },
+    {
+      "start": 864,
+      "text": "And then if one of the niches that we found that we think we have advantages and fits within that portfolio, then awesome. But it's really around educating, empowering, and unleashing the financial barriers that so many of us find where you wake up and you say you have to go to work, changing that to waking up and wanting to go to work or creating your own work."
+    },
+    {
+      "start": 888,
+      "text": "Interesting, yeah. And on that note too, I know you specialize in helping professionals like over the age of 35 achieve their financial goals and objectives. So if you don't mind too, on that note, say I meet that niche, where would I start? Essentially, say I'm in, I'm dead, I'm not sure what my financial goals are, I don't know what I want to achieve, I don't know the first thing."
+    },
+    {
+      "start": 910,
+      "text": "What advice would you offer? Kind of like starting off, so to say. Yeah, well just asking that question is the first step. Understanding where you're at and what foundation you have, I think that would be your first step. You need to know where you're at before you can decide on figuring out where you're going."
+    },
+    {
+      "start": 933,
+      "text": "Then on that note too, it's like financial independence, right? I believe that's a goal honestly for everyone, but at least for the, I don't know if this is across all demographics and ages, financial literacy is kind of coming. It's a little bit hard to find these days."
+    },
+    {
+      "start": 952,
+      "text": "I don't know if the reason is because there are so many diverse financial paths, fields, products now, but on that same point, it seems like simpler than ever where you have access to more information, tools, simple like, you know, fraud, IRAs, any other kind of retirement accounts. So do you want to talk about that a bit? Do you see a divide, so to say, between like, say, people below 35 or even in that demographic age group of very financially literate people or people who don't know the first thing in your experience?"
+    },
+    {
+      "start": 983,
+      "text": "Yeah, I think that your thoughts go back to elementary education. We don't have that whole foundation of learning about expenses and earning income and how they fit together."
+    },
+    {
+      "start": 1003,
+      "text": "Sure that you can learn about debt because there's other people making money off of your debt, but there's very few people teaching you about how to stay out of debt and compound your money. If there's not somebody profiting from the experience, it's hard to get that free education and it's not taught in our elementary, junior highs, high school, and really even college where I kind of think that's a foundational principle. I got lucky and I learned it on the farm. Dad was an entrepreneur. He ran the business. I learned through the"
+    },
+    {
+      "start": 1040,
+      "text": "experience of cattle. You can work hard, but it might not end up with profit. And if we had to take debt out to buy those calves, I wouldn't have made any money. I wouldn't slave to the lender. I have a similar experience too, where I don't believe throughout elementary primary education, college, really. I learned advanced financial topics, but I didn't really the core fundamentals like, hey, debt, make sure it's good debt or bad debt or don't take"
+    },
+    {
+      "start": 1072,
+      "text": "on debt or like, or hey, what is interest? So to say, how does your, when you look at the loan, what do these numbers mean? Weren't exactly taught. It was more or less just financially savvy family members or friends who gave me these lessons learned as definitely something that on that vein of democratizing wealth or even financial literacy, I think that should be a topic to hit on. But I learned and so when I was working at ConocoPhillips, Dargass in the corporate world for 14 years, before I left, I went around to mentors and close"
+    },
+    {
+      "start": 1107,
+      "text": "colleagues that I trusted and really they had given me guidance throughout my career. And the one response that they all had was, \"Are you sure you're okay giving up that cash flow?\" Like they don't have to worry about anything because that checks coming in each week. But what I had trouble getting across was that's what I had been preparing for. That's what the savings was going towards and the investments was to create that financial"
+    },
+    {
+      "start": 1142,
+      "text": "security. There's no way of knowing what is enough that will always be a risk. But having a plan and understanding what your risks are can give you some of that financial security to be able to either step out or maybe stand up for what you believe in in the job that you currently hold and allows you to more define your own path versus somebody else's."
+    },
+    {
+      "start": 1172,
+      "text": "Not yet. I completely agree with that point. In addition to outlining your financial objectives or goals, people have to understand how much risk they're willing to take or what even are their risks. How long are you willing to accept this risk for? So to say, what is your time horizon if you want to use in the best of terms. But that's the triangle right there. What are your goals? What's your risk? Acceptable risk, so to say. What's your time horizon? Yeah. I do want to transition for a moment to correct me if I'm wrong. So there is HIT Investments and then there is the three private funds you also managed. How do you"
+    },
+    {
+      "start": 1208,
+      "text": "balance all that? Do they all compliment one another? Do you find it an asshole or is it truly just something you enjoy doing every day? Man, if I didn't love it, I wouldn't be doing what I do. But the three funds have really been demand driven where the bridge loans came at a time a few years ago where bonds weren't making much over 2%. I thought inflation was going to be more than 2%, so I just couldn't recommend investing in a normal"
+    },
+    {
+      "start": 1241,
+      "text": "bond portfolio in the public market. So the research we did resulted in real estate bridge loans in the private sector that we're offering at the time 8, 9, 10% and they're secured against the property. So when I compared that to the mortgage backed securities funds that Vanguard was offering that were at the time a little over 2%, I thought it's worth looking at this and for them to be able to invest in it, we needed to raise enough capital to"
+    },
+    {
+      "start": 1277,
+      "text": "be able to diversify across properties and that ended up being the start of our real estate loan fund and some of the same happened with startups where yeah, you might want to have some startup exposure, but for the fund that we're investing in now is the minimum is 3 million and 3 million still doesn't fit in my portfolio."
+    },
+    {
+      "start": 1302,
+      "text": "But if you can bring that down to 25,000, 10,000, a number a little bit lower that could fit, then it's doable and then it can work towards your goals. So just finding ways to bring some of the market opportunities that could help accelerate your wealth when it does fit with what you were talking about, like your time horizon and your risks, then if we can find a way to do it, we'll do it."
+    },
+    {
+      "start": 1333,
+      "text": "That's excellent, and just for context for the audience too, and correct me if I'm wrong, for bridge loans, right? You're essentially, you know, short term loans, essentially finance, construction of a property that goes out to lender. The risk is, hey, if someone defaults, but your hedge, so to say, is like the fault happens, you're getting the property."
+    },
+    {
+      "start": 1354,
+      "text": "Yeah, yeah. The majority of those loans are fixer flippers where they buy a sometimes perfectly fine property and they want to update it and sell for some additional value. But they're short term, yeah, six to 18 months."
+    },
+    {
+      "start": 1372,
+      "text": "Excellent. And then for, let's say startups, right? Those are one of the things that, yeah, like I said, I'm not in the space, but for evaluating the idea, right? I'm sure you and your team evaluate it, go in, make an investment."
+    },
+    {
+      "start": 1389,
+      "text": "And then as far as hedging it, well, I guess I can phrase it like this. Do you mind sharing your investment thesis? For startups, you go up to the Pacific field, and I guess where is the risk and how do you hedge against it?"
+    },
+    {
+      "start": 1405,
+      "text": "Yes. So, some of the numbers on how it plays out is one in 20 startups will make out 95% of your returns. So, having 19 failures could be okay with that one investment that does well."
+    },
+    {
+      "start": 1429,
+      "text": "So, being able to reduce that risk by investing over a number of startups is one way. And then second, on trying to become a little more strategic versus just sprinkling your money everywhere, we like to look at the founders and if they're far enough along the product and the market to ensure that they could make those returns that return for the 19 that fail or don't do as well."
+    },
+    {
+      "start": 1464,
+      "text": "So something around the founders is a lot of, so another area that I'm interested in is around behavioral biases. And so one thing that you could look at in a founder is their conviction, but to see their conviction it could be a successful college student deciding to drop out before they get a degree because they're that convicted in the idea."
+    },
+    {
+      "start": 1486,
+      "text": "I think the Teal Fellowship is an example of somebody that really promotes that. And then another way, almost 50% of multi-billion dollar publicly traded companies were founded by immigrants or sons or daughters of immigrants."
+    },
+    {
+      "start": 1508,
+      "text": "And so immigrants make great founders because they've had to overcome many barriers of coming here learning a new language and such. So finding some of these hurdles that founders have overcome early on is one of those signals that we like to see."
+    },
+    {
+      "start": 1527,
+      "text": "But it's more around some of that soft area and there's a lot of weight on the people and you find a great person. It's kind of like your podcast Approaching Infinity, the sky's the limit for them. They just maybe need a little bit of capital to accelerate it."
+    },
+    {
+      "start": 1544,
+      "text": "Well, that's what we said. Yeah, thanks for detailing that investment thesis as well. That's how immigrant story truly is something to where it hit on your points too, coming from another country, learning the language. Of course you've been through some hard times and the fact that you go through startup a company and that kind of speaks to itself."
+    },
+    {
+      "start": 1566,
+      "text": "I do want to touch on maybe some lessons learned financially via business throughout your journey so far. Say, for example, like when creating hit and pass. I mean, you already touched on kind of the transition. So to say the lessons learned from a baseball didn't work out, but I transitioned oil and gas and now I'm doing this and I follow my passions."
+    },
+    {
+      "start": 1589,
+      "text": "When you first created HIT Investments, what were some lessons learned? How did you find your first investment or investors to develop your thesis, etc? Yeah, so kind of finding the way like HIT Investments found me."
+    },
+    {
+      "start": 1605,
+      "text": "I was working as an engineer and my roommate in college went and worked for a, he was at a high-frequency trading firm. Well, they were in a think tank thinking up great ideas, playing them out. Many times they only took on the ones that were riskless and based on speed."
+    },
+    {
+      "start": 1626,
+      "text": "We didn't have any of those advantages, but sometimes they'd find a product or he would find a product that he thought was inefficient. We'd back test it, look into it, and every once in a while we'd find one that was more of a longer term investment and we just started investing it in our personal accounts."
+    },
+    {
+      "start": 1647,
+      "text": "That led to over a few beers, my buddies starting to do the same thing and then we ended up being successful where they ended up no longer wanting to do it themselves. They wanted to give me their usernames and passwords to be doing it in their accounts."
+    },
+    {
+      "start": 1665,
+      "text": "I said, \"Whoa, whoa, whoa, whoa. I don't want to be spending my afternoons logging into your accounts. Let me figure out how to do this the correct way.\" That led to the hedge fund of hit capital and then HIT Investments, which is the firm that manages the fund."
+    },
+    {
+      "start": 1686,
+      "text": "That's just a structure that we needed to put together to be able to invest without limits. Creating our own firm, going through the regulatory process, etc. That was all based on what I learned back on the farm of trying to eliminate costs."
+    },
+    {
+      "start": 1704,
+      "text": "That was the cheapest way for me to be able to pool our money together. It happened to be what we consider a hedge fund. We don't do any hedging, but that's the process, the regulatory route that we took."
+    },
+    {
+      "start": 1721,
+      "text": "Incredibly said too. I agree too. It's my belief too that the hedge fund is probably the most efficient and cost effective way to pool money to go after any financial objective product derivatives you want. Probably one of the most efficient and effective inventions."
+    },
+    {
+      "start": 1739,
+      "text": "Yeah. All the time in my opinion. I love the partnership set up where we're all equal owners in the upside and the downside. And that's how I wanted to run our business from the start. That's really well said. I do want to take this time."
+    },
+    {
+      "start": 1756,
+      "text": "I finished up most of the questions here. I do want to give you some time to touch on any points or topics you feel are of note. Otherwise, I usually like to ask at this point, if you had to give one piece of advice, touch on one topic, regardless of topic to the audience, what would it be?"
+    },
+    {
+      "start": 1777,
+      "text": "Yeah. Well, I appreciate the time you took today and the conversation that we had. I think we should do another one where we look into your background that's very unique with the engineering and some of the data science and serving in the military."
+    },
+    {
+      "start": 1794,
+      "text": "I'd love to hear more about that. But to help us close us up, any advice that I might have, I'd probably leave with you being curious, following that curiosity. I originally thought that following your passions, we knew what our passions were."
+    },
+    {
+      "start": 1811,
+      "text": "I was ignorant in that statement that my passion came from following my curiosity and seeing where it led me, which is now hit in this mess and working to democratize well. So I'd say to you and to all our listeners to follow your curiosity, break down those barriers and keep going seeing where it leads you."
+    },
+    {
+      "start": 1835,
+      "text": "Incredible. Well said. Stay curious, everyone. Thank you again. If our audience or any of the listeners wanted to reach out to you, do you have a best way for them to do so? Sure. You can follow me on LinkedIn. Name is Stephen Reed, or I have a blog on personal and behavioral finance at www.hitinvestments.com. That's free to subscribe. Join me there and we'll have the start up conversation."
+    },
+    {
+      "start": 1865,
+      "text": "Excellent. And for our audience, I'll be posting all of this in the episode description. And lastly, thank you Mr. Read. Thank you again for joining us on Approaching Infinity. Those are really valuable insights. And yeah, we'll definitely do another one before we talk about the future and maybe focus on more interesting topics along this same vein. Thank you."
+    },
+    {
+      "start": 1885,
+      "text": "All right. Thanks Justin. Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes and feel free to reach out directly on LinkedIn @JustinRoopnerine on Instagram @JRLive7 or Twitter @Justin_777_"
+    }
+  ]
+}

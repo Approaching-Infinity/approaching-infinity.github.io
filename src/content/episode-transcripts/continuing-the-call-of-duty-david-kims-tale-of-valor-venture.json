@@ -1,0 +1,214 @@
+{
+  "audioUrl": "https://anchor.fm/s/aaecdd08/podcast/play/76533083/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Faaecdd08%2F76533083%2F8a1df051875c1423c87fc4b9879aca19.m4a",
+  "source": "whisper.cpp",
+  "passages": [
+    {
+      "start": 0,
+      "text": "Welcome to Approaching Infinity, where we focus on the latest in finance, technology, and innovation. We present you with interesting and unique stories, news, and interviews to help you understand your limits and how to exceed them. Now, here's your host, Justin Roopnarine."
+    },
+    {
+      "start": 21,
+      "text": "Welcome back to Approaching Infinity, the show refocused on all things finance, innovation, and technology. Today, I am pleased to introduce Mr. David Kim. He's a graduate of the United States Military Academy at West Point and former field artillery officer who served in the US Army. Afterwards, he went on to receive his MBA from Harvard Business School."
+    },
+    {
+      "start": 44,
+      "text": "Later on down the road, he became a partner and co-head of investor relations at APACS Partners, one of the largest private equity firms with over $65 billion in assets under management, and recently retired from the role. So congratulations on that."
+    },
+    {
+      "start": 60,
+      "text": "Finally, Mr. Kim is the co-founder and CEO of the Children of Fallen Patriots Foundation, whose mission it is to provide college scholarships and educational counseling to military children who've lost a parent in the line of duty."
+    },
+    {
+      "start": 76,
+      "text": "So far, the foundation has provided over 3,000 scholarships, totaling over $70 million of aid. Mr. Kim, welcome to the show. And I miss you. Yeah, thank you. Great to be here. Appreciate it. Awesome. No, I was pre-basing this before, but a previous guest came on the show, Mr. Rathjen, and he introduced me."
+    },
+    {
+      "start": 97,
+      "text": "He told me about Mr. Kim's work, what he's been doing with the foundation and his history. And I thought he'd be a great guest for the audience, considering his time in banking and his efforts with the foundation. So if you don't mind, we can start off with just a little bit of the hero's journey. So what made you first want to go into West Point and become a commissioned officer? And then we'll go into time after that."
+    },
+    {
+      "start": 120,
+      "text": "I'm not sure I qualify as a hero's journey, but happy to talk about my career. I grew up in Virginia. My family had served in various wars. My dad's a Korean War veteran, going back, you know, in some of the prior generations to the Civil War and the Revolution."
+    },
+    {
+      "start": 139,
+      "text": "I think military service was in our blood, so to speak. No career officers, but everyone done their part during various wars. And then secondly, it was just a sense of patriotism. You know, my dad was an immigrant to this country. And so we have a heightened appreciation for all the opportunities that America offers people and that rests on the foundation of the armed forces. And so that was the big reason why I wanted to serve as well. And then thirdly, we come from very modest circumstances, not sure I could have paid for college. My"
+    },
+    {
+      "start": 171,
+      "text": "parents sure couldn't have. And so that was also another factor as a great way to get a tremendous college education on a full scholarship. Excellently summarized. And I agree with that. And then just as you transitioned out from the US Army, could you detail your time a little bit? What was that transition like?"
+    },
+    {
+      "start": 194,
+      "text": "It was easy, hard, or some lessons learned from it that maybe some other transitioning veterans could take away. Yeah. So I transitioned out and went to a business school to get an MBA. And so that did make my transition much easier because I was able to have a couple of years to really learn about the business world. Neither of my parents came from the business world."
+    },
+    {
+      "start": 219,
+      "text": "My mom's a teacher, my dad was a journalist, so I really didn't know anything about it. And so that was a great learning opportunity for me, but it gives you the time and space to reset your career and figure out what you really want to do long-term. So that was a great move. And I really encourage that for people coming out in the military to consider strongly getting an MBA despite the cost. Because if you're able to get into a good MBA program, you're going to make back, it's going to be a very good ROI very quickly."
+    },
+    {
+      "start": 248,
+      "text": "I did have an opportunity to go to work for a few months while I was waiting, I'd already been accepted, but while I was waiting to go to business school in a manufacturing job, it was one of those classic deals where, you know, as a military person, you get recruited by these operations or selling roles. And so that was a good instruction in terms of what I did not want to do because I felt like it was going to be too career limited."
+    },
+    {
+      "start": 276,
+      "text": "And so I just always, always reinforced to folks, I just encourage them to really find a space where you can take your time and really look at a number of different opportunities because you don't know what you don't know when you come out of the military. And rather than just picking a track and jumping into it, you know, I think it's a little bit better to be patient, take your time, look around, get a sense of firsthand feel for what different career opportunities actually are like versus what they seem like on paper or what other people tell you."
+    },
+    {
+      "start": 307,
+      "text": "Well, well summarized. I agree with the fact that once you're transitioning out, there's a whole myriad of options available to you and the MBA is definitely one of the best routes. And on that note of kind of figuring out what to do, did you know what you were passionate about or what you wanted to do once you entered Harvard Business School and once leaving or was it something that's developed over time and transitioned?"
+    },
+    {
+      "start": 333,
+      "text": "No, when I showed up, I had no idea. As I said, I didn't really know much about the world of business. And so I just walked around to my classmates and, you know, what did you do? Okay, what's management consulting? What's investment banking? What's a hedge fund? So forth, what's wealth management? So that's what I did. And I just took my time and really zeroed in on private equity. And that was my focus. That's where I did my internship in a venture capital firm between business school years and then full-time after business school"
+    },
+    {
+      "start": 366,
+      "text": "into private equity. So it really, that process gave me the ability to narrow down and focus in on private equity. Excellent. And I noticed too, you had a firm, Butler Capital, which you, in fact, started. What was the rationale and reasoning behind that and what did it help you learn? Why did I start there? Was that the question? Yes, more or less like a Butler Capital."
+    },
+    {
+      "start": 394,
+      "text": "All right. To my understanding, it's a firm story. Yeah, Butler Capital was my first job after business school, so middle market, private equity fund did a lot in manufacturing and distribution. And so, you know, there weren't a whole ton of those firms even in existence in 1994, the private equity industry was very young, KKR, which is just enormous now. Back in '94, I think their fund was, their main buyout fund was like $1.3 billion. So that gives you a sense, right? Versus where they are now, which is probably pushing 30, plus they have lots of other"
+    },
+    {
+      "start": 428,
+      "text": "funds and hundreds of billions of dollars under management. So it was a very small industry. And so I was delighted to be able to get an opportunity. Butler Capital is a great, great place, had a great reputation and still very close with the folks that I worked with. In fact, my boss at Butler Capital is a good friend and still on the board at Fallen Patriots. And so all these years later we've remained close. It was a very good learning experience. That is great to hear. And to continue on that point, for veterans who'd want to get into venture capital or private"
+    },
+    {
+      "start": 464,
+      "text": "equity when they're just starting out or whomever. You have any good takeaways besides, I know you mentioned already speaking to your friends at business school or other consultants, but any other advice you'd give to people who want to break into private equity venture capital who are just starting out? Yeah, it's not going to be easy. So I would, a couple of different things."
+    },
+    {
+      "start": 487,
+      "text": "Number one is I'd really work your connections. I was terrible at networking with other military folks. I think maybe a lot of military folks feel bashful about it or they feel like it's too transactional or somehow feel like it would be improper. But actually, it's really important to try to work your angles as much as you can and really learn about that world. So really tap into your contacts and be very knowledgeable when you are making your outreach is number one. Number two, you're going to have to just do a lot of old fashioned cold calling and beating the bushes"
+    },
+    {
+      "start": 526,
+      "text": "really hard because the standard model is you go to Harvard, you do two years at Goldman Sachs, then you go to a private equity firm and then maybe you go to B school, maybe you don't. When most big private equity funds are interviewing people, the military folks don't fit that model."
+    },
+    {
+      "start": 548,
+      "text": "It's going to be tough to break through that. As a result of that, I'd probably focus on the smaller private equity shops that are more perhaps inclined to think out of the box and give an unconventional candidate a chance versus the big bulge bracket private equity firms."
+    },
+    {
+      "start": 569,
+      "text": "They just have a cookie cutter. It's going to be really hard to break in there. Very well outlined. I like how you outlined the entire process and you're very upfront about it. And I agree breaking would be hard, but at least you gave a viable path to those who want to see crawls. And on that note too, I want to transition into your time at Apex Partners, kind of where you began, where you started, how you found your role there, and kind of just how you balanced it all. What made you first get into Apex Partners? What did you do there? And what were"
+    },
+    {
+      "start": 601,
+      "text": "you passionate about? Yeah, so I started in Apex in 2000. And at that point, it was Saunders, Carpmann Group, and it merged into Apex, and so effectively refer to it as Apex. Butler Capital, Gil Butler was retiring, so we all went to different spots. And I was really attracted to Apex because of the size. It was a very large global fund at that point. Number one,"
+    },
+    {
+      "start": 633,
+      "text": "number two is international. So the business had really gotten big in Europe and was looking to expand the buyout practice in the US, and that was a rationale for the merger with Saunders, Carpmann and Grew. And so that was an exciting opportunity to help grow a business, but then also be a part of international firm and be able to look around the world. And so as a result of that, I think over the course of my career, I've visited something like 30 countries between you know, business and pleasure, and sometimes the two of those things were mixed. So"
+    },
+    {
+      "start": 668,
+      "text": "that was really eye opening. And number three, it's got a great culture. It's not a sharp tank, eat what you kill kind of place. It's a collegial culture, really smart people who really care about the good of the firm and work well together and work really hard and have a good time. So I really enjoyed the people and the culture. And that was true over my entire 23 years there at at Apex. Well, excellent. We summarized them. And then regarding investor relations, to my understanding, it's a relationship business. How do you build a reputation and a relationship?"
+    },
+    {
+      "start": 703,
+      "text": "What are some tips over your career that you used maybe to interact or meet people you didn't necessarily know at first? Or how did you develop good relationships? And how did you sustain them? So to say, based on your rule? Well, first and foremost, I think it's just use the golden rule, just treat people like you want to be treated. But that extends to a whole bunch of different ways. I never viewed myself as selling something to somebody. I viewed it as trying to find a"
+    },
+    {
+      "start": 736,
+      "text": "partnership and trying to find a win-win, where we can both add value to each other. And that's a very important difference. You don't come at things being transactional, where the only time you speak to somebody is if you're calling them and you're asking them for money or you need something from them. You should be a two-way street. There should be a relationship there."
+    },
+    {
+      "start": 756,
+      "text": "You should actually care about the person and getting to know them as a human being and not just a business contact on the other end of the phone. You should always be super straight. I'm just not a person that's going to be the high pressure, Glenn Garey, Glenn Ross, salesperson. I'm going to tell you what I think. I'll be candid that no firm is perfect and there would be some things that maybe others are better at and I'll tell you that. But there are some things that we're really the best at and I'll tell you that too. And so if you do that over"
+    },
+    {
+      "start": 791,
+      "text": "enough period of time, that builds up a huge amount of credibility. But more importantly, it's just important to maintain your own integrity. It's got to be able to be straight with people and look yourself in the mirror at the end of the day. So I think those would be some of the main points. There's a lot of other stuff. You have to be very process-oriented, very, very disciplined about that. You have to add value to your partners. You have to continue to move forward. Sharks, they never sit still. They have to always be moving forward. I think any business relationship is the same way. If you're sitting still, it's in danger of dying"
+    },
+    {
+      "start": 827,
+      "text": "at the end of the day. So there's a lot of different ideas. I appreciate the upfront honesty, the honesty, being honest, keeping your integrity, adding value, not making everything a transaction actually. If you've been asked to make sure there's a give, tips like those really go a long way. Thank you for sharing those."
+    },
+    {
+      "start": 850,
+      "text": "I want to take a moment here and focus on your other work here. During this time period, you also somehow founded the Children of Fallen Patriots Foundation. So that must have been quite a bit to balance. But first, why don't we start off with, in your opinion, why did you start the foundation and what does the foundation do? Yeah, our mission is to provide college scholarships to military kids from all branches who lost a parent in the line of duty. And so that's our mission. It's very simple, very focused. It's a big mission, but that's what we do. I started it"
+    },
+    {
+      "start": 888,
+      "text": "really in honor of a soldier that I served with, his name was Sergeant Delaney Gibbs. We were in the same unit in Panama in '89 when we were deployed down there to remove Noriega from power. And unfortunately, Sergeant Gibbs was killed in combat a few days before Christmas, and he had a daughter due a few months later. So I didn't know him personally, but he was the only member of our unit who was killed. And so that was a tough one for all of us, especially given that he was leaving behind an unborn daughter. And so that thought just stuck with me all those years,"
+    },
+    {
+      "start": 920,
+      "text": "who's going to take care of her. And that's where we came up with fallen patriots as a way to honor our fallen heroes. Right? I think when they're gone, what do you do for them? I think the best thing we could do is to give their kids the bright future they would have wanted for their children. And the education is the key to doing that. So that's why we did it."
+    },
+    {
+      "start": 946,
+      "text": "Now, that's actually summarized and that's truly a great cause to stand behind. And then I noticed as well, to date, what is it, 2023? Over 20 years old, now $70 million in grants to aspiring scholars is truly something. And it's one of those things that really leaves a legacy and impact."
+    },
+    {
+      "start": 968,
+      "text": "I'm sure other transitioning veterans, other unfortunate children who've lost a pair in the line of duty, very appreciative of the work you and the foundation have done. And I thank you for doing something like that. I also want to caveat, but I want to understand while you were, you know, also the CEO of the Children of Fallen Patriots Foundation, you were also had your full-time role at Apex Partners. How did you balance all of this? Now, how did you,"
+    },
+    {
+      "start": 1002,
+      "text": "could you touch on that a bit? How did I balance it? Well, we just figured it out. You know, I think it's one of these things like Teddy Roosevelt said, where do what you can with what you have, where you are right now, and there's no perfect time to start to make a difference. And my wife and I come from nothing. You know, I was raised by a single mother who worked three jobs, and I had to find a way to put myself through college. And so, and I was, you know, massively in debt for business school. And we had a couple of kids when we started falling patriots in a,"
+    },
+    {
+      "start": 1038,
+      "text": "we didn't even own a home, you know, or rent a townhouse, but we just felt like, you know what, we could start doing what we can and build from there. And so you just keep pushing on the fly wheel day in and day out. And eventually it starts to move and move a little faster. And so, I think number one is just do what you can. Number two is that there's no silver bullet."
+    },
+    {
+      "start": 1063,
+      "text": "There was a lot of late nights involved. I called it my 10 to midnight job. Go to work all day in private equity, come home, put the kids to bed, and then get back to work. A lot of weekend work. I don't have a bunch of other hobbies. I don't care about golf and etc. For me, this was my hobby and passion in a lot of ways. I also tell people when they call and ask for advice about starting these things, I said, \"Don't kid yourself. There's just a lot of hard work involved and there's no silver bullet.\" But then number three, I always give"
+    },
+    {
+      "start": 1098,
+      "text": "God the credit. Our faith is very important to us. Of course, Ball & Patreous is a secular organization, but we are inspired to do it in part because of our faith and it's amazing the different things that God's done with it. So that's the real secret sauce."
+    },
+    {
+      "start": 1117,
+      "text": "No. On that note too, your personal motto, God, country, family, that's truly something. How did you come up with that? How does... It's just a manifestation of what you do. Yeah, in the past, honestly, it was... I think the thing that stuck out at me the most was American Sniper. I think he had talked about a similar type of motto and was wrestling in his own story with the obligation to serve the country and have a family. And in his case,"
+    },
+    {
+      "start": 1151,
+      "text": "because he was doing so much, he really took a huge toll on the family life. And so... But that I think was probably where I sort of first heard it formulated in that way. And coming from West Point where our motto is duty, honor, country. I just felt like God, country and family really encapsulates everything. Of course, work is important, but at the end of the day, that's never what's going to be on your tombstone. It's going to be whether you live without your faith and whether you serve your country well and serve your family"
+    },
+    {
+      "start": 1184,
+      "text": "well. That's the most important thing. You try to be well said, and I agree. On that note too, I do want to ask, just kind of wrapping it up here, where do you see yourself and where do you see the foundation? What's the future look like? What are you going to continue to push?"
+    },
+    {
+      "start": 1207,
+      "text": "Well, there is a need for our services to the tune of about $625 million in total. So that's composed of two parts. One is there's about 25,000 students over the last 30 plus years who've lost a parent in the line of duty. And then number two is they need about $25,000 per person for four years of college to graduate from school because there are some government programs, but it leaves a gap in funding that averages out to be 25,000. Some students, it's a lot less because they're going to community college, others it's a lot more, but the average is $25,000. So times"
+    },
+    {
+      "start": 1243,
+      "text": "25,000 students, $625 million. So that is our goal is to fill that need. It's never been done before in our country's history. And while it's a lot of money, it's not a huge amount of money in the grand scheme of things. Some charities raise multiples of that every year. And so we're just going to have to keep chipping away. And that's my BHAG, if you will, Big Hairy Audacious Goal."
+    },
+    {
+      "start": 1271,
+      "text": "Before I'm dirt, I would like to get that goal accomplished. And so that's our future. But like you said, we've grown because so many American patriots out there want to help these families. We're up to about $71 million in support of 3,000 scholars. And so we've made a meaningful dent in that total need. I think we'll be at north of $100 million in time for our 25th anniversary, which will be a pretty great milestone to achieve. And we're just going to keep going until we get there. Congratulations on all the work you and the foundation have done."
+    },
+    {
+      "start": 1309,
+      "text": "That is quite a goal to set. But if achieved, it would truly be one of the, like you said, first time history and what it means for the future. Yeah. Well, thank you. I appreciate that. That would be, yeah, our services, you know, they, it's important to do because we want to honor our fallen. It's also nice to know that it does have a big impact on our students. So we did commission a social impact consulting firm to look at the return on investment on the scholarships that we"
+    },
+    {
+      "start": 1341,
+      "text": "give our students. And it's a very high return on investments of 16 times. So every dollar of scholarship we give lifts the lifetime earnings of our students by about $16. So that $25,000 is going to lift the lifetime earnings of about $400,000 per student. So it's doing the thing that we all want, which is honoring their parents' sacrifice, but it's also lifting them up and taking them to a bright future, which is what their parents would have learned for them."
+    },
+    {
+      "start": 1371,
+      "text": "Thanks for having me. I'd say examine your faith. There are many different forms of faith. Mine is this most important part of my life. It's the key to our marriage. I've been married for 26 years and we have four kids and everyone's been very blessed and in-fiddle to have a great life. Yeah, thank you."
+    },
+    {
+      "start": 1398,
+      "text": "I credit faith for that and so I'd encourage people to really think hard about that and what role does faith play in their life and what should it play in their life? For me, that would be the... If I pointed to one thing, that would be it. Thanks, I said. Mr. Kim, if people wanted to reach out to you or to learn more about the foundation, where should they go? What should they do? Yeah, so our website is w... Well, obviously fallenpatriots.org is the website, fallenpatriots.org, and it's got everything on there. There's a lot of testimonials from our students. There are a lot"
+    },
+    {
+      "start": 1432,
+      "text": "of different ways to get involved. We have a gala coming up in Greenwich, Connecticut in November. We have one in May in New York every year. So those are two really great ways to engage. But we have people with companies that have foundations that have contributed or companies that do fundraisers with their employees. So it doesn't have to be in the Northeast. We've got relationships all over the country. So really encourage people to reach out to us."
+    },
+    {
+      "start": 1462,
+      "text": "Excellent. Mr. Kim, once again, thank you for joining us on the show. All right. Thank you for having me. Really appreciate it. Thank you for listening to another episode of Approaching Infinity. Make sure to follow us to be notified of new episodes and feel free to reach out directly on LinkedIn at Justin Roopnarine on Instagram at JRLive7 or Twitter at Justin_777_"
+    }
+  ]
+}

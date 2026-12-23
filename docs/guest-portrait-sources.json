@@ -518,5 +518,24 @@
       "width": 790,
       "height": 790
     }
+  },
+  {
+    "slug": "nobody-can-spin-your-words-preserving-veterans-stories-with",
+    "asset": "/guests/aj-cox-official.webp",
+    "alt": "A.J. Cox",
+    "kind": "portrait",
+    "source_page": "https://www.thelostartprojectveteransvoices.org/team",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/699f66ac5dacf773858557e5/0f604c06-ca2c-4ec5-9b9e-605917d6a7d6/11BCE1B2-2CBF-4F41-B988-10F53006FE7D.png?format=2500w",
+    "identity_evidence": "The Lost Art Project board page displays the portrait in the column labeled AJ Cox, MGySgt USMC Ret.",
+    "rights_status": "Public professional profile. No explicit reuse license identified.",
+    "original_sha256": "679817503fb86e2b4954efc210d7cc0f82a90402bdc7f4090482527a258c63cb",
+    "delivery_sha256": "076a07e809be4be2d48371f011a2634b58ef4544633d9dbd0787be52a00918fa",
+    "delivery_note": "Square 304px WebP for the episode cards. Original photo stays outside the public repository.",
+    "source_frame": {
+      "left": 0,
+      "top": 28,
+      "width": 1024,
+      "height": 1024
+    }
   }
 ]

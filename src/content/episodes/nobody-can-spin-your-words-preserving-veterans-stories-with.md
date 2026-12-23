@@ -1,6 +1,7 @@
 ---
 title: "Nobody Can Spin Your Words: Preserving Veterans’ Stories with Andrew “AJ” Cox"
 episodeNumber: 36
+episodeVisuals: [{"src":"/guests/aj-cox-official.webp","alt":"A.J. Cox","kind":"portrait"}]
 description: "S1E36. In this episode of Approaching Infinity, host Justin Roopnarine sits down with Andrew \"AJ\" Cox, founder of The Lost Art Project, to explore the vital mission of preserving veterans' oral histories. Military history typically captures major battles and elite operations, often leaving out the vast majority of service members who consider their everyday experiences too ordinary to share. Andre"
 pubDate: 2026-12-21
 duration: "26 min"

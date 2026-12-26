@@ -7,6 +7,31 @@ const search = JSON.parse(await readFile(`${dir}/episodes/search-index.json`, 'u
 const entries = new Map(search.map(entry => [entry.id, entry]));
 let transcribed = 0, cues = 0;
 const home = await readFile(`${dir}/index.html`, 'utf8');
+// A short and its full episode can have different titles and share a destination.
+const latest = home.match(/<section\b[^>]*\bid="episodes"[^>]*>[\s\S]*?<\/section>/)?.[0];
+assert.ok(latest, 'Latest episodes section rendered on homepage');
+const shorts = [...home.matchAll(/<a\b[^>]*data-strip="([\w-]+)"[^>]*>[\s\S]*?<\/a>/g)];
+assert.equal(shorts.length, 3, 'Three featured shorts');
+for (const [tile, id] of shorts) {
+  const episode = tile.match(/href="\/episodes\/([^/]+)\/"/)?.[1];
+  assert.ok(entries.has(episode), id + ': episode exists');
+  const dialog = home.split('id="short-' + id + '"')[1]?.split('</dialog>')[0];
+  assert.ok(dialog?.includes('href="/episodes/' + episode + '/"'), id + ': player links back to the same episode');
+  for (const suffix of ['.jpg', '-preview.mp4', '.mp4', '.vtt']) {
+    const asset = '/shorts/' + id + suffix;
+    assert.ok((tile + dialog).includes('"' + asset + '"') && (await stat(dir + asset)).size, asset);
+  }
+  assert.match(tile, /<video [^>]*muted[^>]*preload="none"/);
+  assert.match(dialog, /<track [^>]*kind="captions"/);
+}
+const resources = await readFile(dir + '/resources/index.html', 'utf8');
+const shelf = resources.match(/<section\b[^>]*id="reading-list"[^>]*>[\s\S]*?<\/section>/)?.[0];
+assert.ok(shelf && home.includes('href="/resources/#reading-list"'), 'Reading list linked from home');
+const moments = [...shelf.matchAll(/href="\/episodes\/([^/]+)\/#transcript-(\d+)"/g)];
+assert.equal(moments.length, 3, 'Each book links to a conversation');
+for (const [, id, time] of moments) {
+  assert.ok(entries.get(id)?.passages.some(cue => cue.start === Number(time)), id + ': reading list timestamp');
+}
 const decode = s => s.replaceAll('&amp;', '&').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&#x27;', "'");
 const audit = JSON.parse(await readFile('docs/episode-editorial-audit.json', 'utf8'));
 const reviewed = new Set(audit.map(x => x.slug));
@@ -21,7 +46,7 @@ for (const file of files) {
   const row = index.match(new RegExp(`<a\\b[^>]*href="/episodes/${slug}/"[^>]*>[\\s\\S]*?</a>`));
   assert.ok(row, `${slug}: existing episode link retained`);
   assert.ok(!row[0].includes('<button'), `${slug}: no nested control in row link`);
-  const homeRow = home.match(new RegExp(`<a\\b[^>]*href="/episodes/${slug}/"[^>]*>[\\s\\S]*?</a>`));
+  const homeRow = latest.match(new RegExp(`<a\\b[^>]*href="/episodes/${slug}/"[^>]*>[\\s\\S]*?</a>`));
   if (homeRow) {
     homeEpisodes++;
     const title = JSON.parse(front.match(/^title: (.+)$/m)[1]);

@@ -1,0 +1,192 @@
+---
+import { getCollection } from 'astro:content';
+const episodes = await getCollection('episodes');
+const clips = [
+  {
+    id: 'aj', number: 36, guest: 'A.J. Cox', duration: '0:20',
+    title: 'Is my story worth telling?',
+    detail: 'Think your time in uniform sounds ordinary? A.J. suggests listening to a few other veterans tell their stories first.',
+    action: 'How to share your story', url: 'https://www.thelostartprojectveteransvoices.org/recording',
+  },
+  {
+    id: 'devin', number: 34, guest: 'Devin Miller', duration: '0:37',
+    title: 'When does the patent clock start?',
+    detail: 'Devin’s example concerns U.S. patents. Public disclosure can affect your options abroad. Rules and deadlines vary by country.',
+    action: 'Read the USPTO guide', url: 'https://www.uspto.gov/patents/basics/international-protection/filing-patents-abroad',
+  },
+  {
+    id: 'arun', number: 33, guest: 'Dr. Arun Seraphin', duration: '0:59',
+    title: 'Why does defense need patient capital?',
+    detail: 'Dr. Seraphin explains why becoming a defense supplier can take longer than an investor expects.',
+    action: 'Visit the Emerging Technologies Institute', url: 'https://www.emergingtechnologiesinstitute.org',
+  },
+].map(clip => {
+  const episode = episodes.find(ep => ep.data.episodeNumber === clip.number && !ep.data.guestAppearance);
+  if (!episode) throw new Error('Missing episode for ' + clip.guest);
+  return { ...clip, href: '/episodes/' + episode.id + '/' };
+});
+---
+<div class="reel" role="region" aria-label="Shorts from the show">
+  <div class="strips">
+    {clips.map(clip => (
+      <a href={clip.href} class="strip" data-strip={clip.id}
+        aria-label={`Play ${clip.title} with ${clip.guest}, ${clip.duration}`}>
+        <video poster={`/shorts/${clip.id}.jpg`} muted playsinline preload="none"
+          data-preview={`/shorts/${clip.id}-preview.mp4`} aria-hidden="true"></video>
+        <span class="clock">{clip.duration}</span>
+        <span class="descriptor">
+          <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><path d="M6 3.5v17L21 12z" fill="currentColor"/></svg></span>
+          <span class="question">{clip.title}</span>
+          <span class="guest">{clip.guest}</span>
+        </span>
+      </a>
+    ))}
+  </div>
+  <div class="legend"><span>Shorts from the show</span><span class="desktop-tip">Hover to preview · Click to watch</span><span class="tap-tip">Tap to watch</span></div>
+</div>
+{clips.map((clip, index) => (
+  <dialog id={`short-${clip.id}`} aria-labelledby={`title-${clip.id}`} class="viewer">
+    <div class="screen">
+      <video controls playsinline preload="none" data-full={`/shorts/${clip.id}.mp4`} aria-label={clip.title}>
+        <track kind="captions" srclang="en" label="English" src={`/shorts/${clip.id}.vtt`} default />
+      </video>
+      <div class="info">
+        <button class="close" type="button" autofocus aria-label="Close short">×</button>
+        <p class="byline">{clip.guest} · Episode {clip.number}</p>
+        <h2 id={`title-${clip.id}`}>{clip.title}</h2>
+        <p class="detail">{clip.detail}</p>
+        <div class="actions">
+          <a class="btn btn-red" href={clip.href}>Full episode</a>
+          <a class="next-step" href={clip.url}>{clip.action} <span aria-hidden="true">↗</span></a>
+        </div>
+        <button class="next" type="button">Next short <span aria-hidden="true">→</span><span class="counter">{index + 1} / {clips.length}</span></button>
+      </div>
+    </div>
+  </dialog>
+))}
+<script>
+  const strips = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-strip]'));
+  const motion = matchMedia('(prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine)');
+  const previews = strips.map(strip => strip.querySelector('video')!);
+  const stop = () => {
+    for (const video of previews) {
+      video.pause();
+      if (video.readyState) video.currentTime = 0;
+    }
+  };
+  function watch(index: number) {
+    stop();
+    const strip = strips[index];
+    const dialog = document.querySelector<HTMLDialogElement>('#short-' + strip.dataset.strip)!;
+    const video = dialog.querySelector('video')!;
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    if (!video.hasAttribute('src')) video.src = video.dataset.full!;
+    video.currentTime = 0;
+    video.play().catch(() => { /* Native controls remain available. */ });
+  }
+  strips.forEach((strip, index) => {
+    const preview = previews[index];
+    const dialog = document.querySelector<HTMLDialogElement>('#short-' + strip.dataset.strip)!;
+    const player = dialog.querySelector('video')!;
+    strip.addEventListener('pointerenter', event => {
+      if (event.pointerType !== 'mouse' || !motion.matches || document.querySelector('dialog[open]')) return;
+      stop();
+      if (!preview.hasAttribute('src')) preview.src = preview.dataset.preview!;
+      preview.muted = true;
+      preview.play().catch(() => {});
+    });
+    strip.addEventListener('pointerleave', stop);
+    strip.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !dialog?.showModal) return;
+      event.preventDefault();
+      watch(index);
+    });
+    dialog.querySelector('.close')!.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => player.pause());
+    dialog.querySelector('.next')!.addEventListener('click', () => {
+      player.pause();
+      dialog.close();
+      watch((index + 1) % strips.length);
+    });
+  });
+  motion.addEventListener('change', stop);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { stop(); document.querySelector<HTMLVideoElement>('dialog[open] video')?.pause(); }
+  });
+</script>
+<style>
+  .reel { min-width: 0; position: relative; container-type: inline-size; }
+  .strips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.8%; padding-block: 5.5% 6%; }
+  .strip {
+    position: relative; isolation: isolate; display: flex; align-items: flex-end; aspect-ratio: .54;
+    border: 1px solid #ffffff30; background: #100f10; overflow: hidden; border-radius: 12px;
+    box-shadow: 0 22px 36px -16px #000c; transition: transform .24s, border-color .24s;
+  }
+  .strip:first-child { top: 6%; }
+  .strip:nth-child(2) { top: -8%; }
+  .strip:nth-child(3) { top: 2%; }
+  .strip video { position: absolute; inset: 0; width: 100%; height: 69%; object-fit: cover; z-index: -2; }
+  .strip::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, #0003, transparent 23%, transparent 37%, #100f10 68%); }
+  .clock { position: absolute; top: .7rem; right: .65rem; padding: .15rem .42rem; color: white; background: #080808c9; font: 600 .75rem/1.4 var(--mono); border-radius: 4px; }
+  .descriptor { padding: 0 8% 9%; display: grid; gap: .5rem; width: 100%; }
+  .play { height: clamp(32px, 6.5cqi, 46px); aspect-ratio: 1; place-self: start; display: grid; place-items: center; border: 1px solid #fffc; border-radius: 50%; background: #090909b0; }
+  .question { font: 750 clamp(1.04rem,3.75cqi,1.6rem)/1.08 var(--display); letter-spacing: -.015em; text-wrap: balance; }
+  .guest { color: #ccc2bf; font-size: clamp(.75rem,2.15cqi,.93rem); line-height: 1.25; }
+  .strip:is(:hover,:focus-visible) { transform: translateY(-6px); border-color: #ffffffa8; }
+  .strip:is(:hover,:focus-visible) .play { background: var(--red); border-color: var(--red); }
+  .strip:focus-visible,.viewer :focus-visible { outline: 3px solid white; outline-offset: 3px; }
+  .legend { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; margin-top: .8rem; color: #bfb6b3; font-size: .81rem; }
+  .legend span:first-child { color: var(--text); font-weight: 600; }
+  .legend span:first-child::before { content:''; display: inline-block; width: .44rem; height: .44rem; border-radius: 50%; background: var(--red-hot); margin: 0 .5rem .08rem 0; }
+  .tap-tip { display: none; }
+  @media (hover: none), (prefers-reduced-motion: reduce) { .desktop-tip{display:none} .tap-tip{display:inline} }
+  @media (prefers-reduced-motion: reduce) { .strip {transition:none} .strip:is(:hover,:focus-visible){ transform: none;} }
+  @container (max-width: 480px) {
+    .strip { aspect-ratio: .47; border-radius: 7px; }
+    .question { font-size: clamp(.81rem,3.7cqi,1.08rem); }
+    .descriptor { gap: .35rem; }
+    .play { height: 28px; }
+    .play svg { width: 14px; }
+    .guest { font-size: .67rem; }
+    .clock { top: .34rem; right: .3rem; font-size: .64rem; }
+    .strip video { height: 60%; }
+    .strip::after { background: linear-gradient(180deg, transparent 27%, #100f10 60%); }
+    .legend { font-size: .74rem; }
+    .desktop-tip { display:none; }
+    .tap-tip { display:inline; }
+  }
+  @container (max-width: 335px) {
+    .strip { aspect-ratio: .41; }
+    .strip video { height: 49%; }
+    .strip::after { background: linear-gradient(180deg, transparent 29%, #100f10 49%); }
+    .descriptor { padding-inline: 6%; }
+    .guest { font-size: .64rem; }
+  }
+  .viewer { position: fixed; padding: 0; border: 1px solid #ffffff38; background: #151414; color: var(--text); width: min(94vw, 790px); max-height: 93dvh; border-radius: 14px; }
+  .viewer::backdrop { background: #030303d9; backdrop-filter: blur(8px); }
+  :global(html:has(.viewer[open])) { overflow:hidden; }
+  .screen { display: grid; grid-template-columns: min(48%, 50dvh) 1fr; align-items: center; }
+  .screen video { width: 100%; display: block; background: black; aspect-ratio: 9/16; }
+  .info { padding: 3.6rem 2rem 2rem; }
+  .byline { font-weight: 600; color: #ff8a8f; font-size: .92rem; }
+  .viewer h2 { font-size: clamp(1.65rem,3.4vw,2.6rem); line-height: 1.06; margin: 1rem 0; }
+  .detail { font-size: .97rem; color: #d2cac6; margin-bottom: 1.3rem; }
+  .viewer button { font: inherit; color: inherit; cursor:pointer; border: 0; background: none; min-height: 44px; }
+  .viewer .close { position: absolute; top: .6rem; right: .6rem; width: 44px; font-size: 1.7rem; line-height:1; background: #111d; border-radius: 50%; z-index: 1; }
+  .next-step { font-size: .92rem; display: block; text-decoration: underline; text-underline-offset: 3px; padding: 1rem 0; }
+  .viewer .next { display: flex; align-items: center; width: 100%; gap: .4rem; font-weight: 600; padding: .8rem 0 0; border-top: 1px solid var(--line-strong); font-size: .98rem; }
+  .counter { margin-left: auto; color: #bab1aa; font: .8rem var(--mono); }
+  @media(max-width: 620px) {
+    .screen { display: block; }
+    .screen video { height: clamp(260px, 52dvh, 145vw); object-fit: contain; }
+    .info { padding: .85rem 1rem; }
+    .viewer h2 { font-size: 1.3rem; margin: .35rem 0 .55rem; }
+    .detail { font-size: .86rem; line-height: 1.45; margin-bottom: .85rem; }
+    .actions { display:flex; gap:.8rem; align-items:center; }
+    .next-step { padding: 0; font-size: .82rem; line-height:1.55; text-wrap:balance; }
+    .viewer .btn { padding: .65rem .77rem; }
+    .viewer .next { margin-top: .75rem; padding-top:.25rem; }
+  }
+</style>

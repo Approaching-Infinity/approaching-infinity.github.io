@@ -1,5 +1,6 @@
 ---
 import { siteSupport } from '../config/site';
+import ShortReel from './ShortReel.astro';
 
 const { visible: showSupport } = siteSupport();
 ---
@@ -8,25 +9,47 @@ const { visible: showSupport } = siteSupport();
     <div class="grid-lines"></div>
     <div class="hero-inf">&#8734;</div>
   </div>
-  <div class="wrap">
-    <span class="eyebrow reveal">Podcast &nbsp;&middot;&nbsp; In service of a mission</span>
-    <h1 class="reveal">Finance, technology<br>&amp; innovation.<br><span class="l2">Ideas that create opportunity.</span></h1>
-    <p class="hero-sub reveal">Approaching Infinity brings founders, investors, operators and veterans together for useful conversations, while building toward three missions: reducing poverty, supporting veterans and improving financial literacy. Hosted by <b>Justin Roopnarine</b>.</p>
-    <div class="hero-cta reveal">
+  <div class="wrap stage">
+   <div class="intro">
+    <span class="eyebrow">A podcast with Justin Roopnarine</span>
+    <h1>Finance, <br>technology <br><span>&amp;</span> innovation.</h1>
+    <p class="hero-sub">Founders, investors and veterans share the decisions behind their work. Explore their stories and find practical ways to support veterans, improve financial literacy and reduce poverty.</p>
+    <div class="hero-cta">
       <a class="btn btn-red" href="#listen">&#9654;&nbsp; Listen now</a>
       <a class="btn btn-ghost" href="/resources/">Explore free resources</a>
     </div>
     {showSupport && <a class="hero-support reveal" href="/support/">Support the show <span aria-hidden="true">&rarr;</span></a>}
-    <p class="hero-followup reveal"><a href="/contact/">Contact us</a><span aria-hidden="true"> · </span><a href="/newsletter/">Join the newsletter</a></p>
-    <div class="hero-meta reveal">
-      <span><i class="dot"></i> New episodes</span>
-      <span>Founders &middot; Investors &middot; Veterans</span>
-      <span>Spotify &middot; Apple &middot; YouTube</span>
-    </div>
+    <p class="hero-followup"><a href="/resources/#reading-list">Guest reading list</a><span aria-hidden="true"> · </span><a href="/newsletter/">Join the newsletter</a></p>
+   </div>
+   <ShortReel />
   </div>
 </section>
 
 <style>
+  .hero { min-height: min(95svh, 950px); padding-block: 125px 72px; }
+  .hero .stage { max-width: 1390px; display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.1fr); align-items: center; gap: 3%; }
+  .hero .intro h1 { font-size: clamp(3.1rem, 5.78vw, 5rem); line-height: .98; letter-spacing: -.025em; margin: 1rem 0; }
+  .hero .intro h1 span { color: var(--red-hot); }
+  .intro .eyebrow { letter-spacing: .17em; color: #d1c8c1; }
+  .intro .hero-sub { max-width: 45ch; color: #bfb8b3; font-size: clamp(1rem, 1.28vw, 1.12rem); margin-top: 1.3rem; }
+  .intro .hero-cta { margin-top: 1.7rem; }
+  .intro .hero-followup { color: #b9b1ad; margin-top: 1.4rem; }
+  @media (max-width: 960px) {
+    .hero { min-height: 0; padding-block: 103px 60px; }
+    .hero .stage { grid-template-columns: 1fr; gap: 2.5rem; max-width: 750px; }
+    .intro .hero-sub { max-width: 60ch; }
+    .hero .intro h1 { font-size: clamp(2.4rem, 9.1vw, 4rem); }
+    .hero .intro h1 br:first-child { display: none; }
+    .intro .hero-cta { gap: .5rem; margin-top: 1.25rem; }
+    .intro .hero-cta a { padding: .7rem .9rem; }
+  }
+  @media (max-width: 600px) {
+    .hero .intro h1 br:first-child { display: inline; }
+    .hero .intro h1 { font-size: 12.1vw; }
+    .hero .intro .hero-sub { font-size: .96rem; line-height: 1.5; }
+    .intro .hero-followup { margin-top: 1rem; }
+    .intro .hero-cta a { padding-inline: .75rem; font-size: .79rem; }
+  }
   .hero-support { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; margin-top: .55rem; color: #ff777c; font-weight: 650; }
   .hero-support:hover { text-decoration: underline; text-underline-offset: .2em; }
   .hero-support:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }

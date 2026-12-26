@@ -1,0 +1,96 @@
+---
+import { getCollection } from 'astro:content';
+
+const episodes = await getCollection('episodes');
+const books = [
+  {
+    title: 'The Pitch Deck Book', author: 'Tim Cooley',
+    book: 'https://timlcooley.com/the-pitch-deck-book', cover: '/reading/tim-cooley.jpg',
+    number: 3, at: 348, moment: 'The class that became a book',
+    question: 'Can someone explain your pitch after one look?',
+    exercise: 'Show a friend the first three slides. Then ask them to name the customer, the problem and the reason to believe your solution works.',
+  },
+  {
+    title: 'Inside Secrets to Angel Investing', author: 'Karen Rands',
+    book: 'https://karenrands.co/angel-investing-book/', cover: '/reading/karen-rands.png',
+    number: 5, at: 427, moment: 'What an investor asks first',
+    question: 'What would you check before backing a founder?',
+    exercise: 'Pick a claim in a startup pitch. Write down what evidence you would want to see and one question you would ask a customer.',
+  },
+  {
+    title: 'The Lost Art of Basic Leadership', author: 'Andrew J. “A.J.” Cox',
+    subtitle: 'Lessons Learned from a Crusty Master Gunny',
+    book: 'https://www.amazon.com/dp/B0HWT1TCDR', cover: '/reading/aj-cox.jpg',
+    number: 36, at: 197, moment: 'How A.J. earned the trust of young Marines',
+    question: 'What did you need from a leader on your first day?',
+    exercise: 'Before giving someone feedback, ask for their side of the story. Then offer one specific next step you would have welcomed in their shoes.',
+  },
+].map(b => {
+  const ep = episodes.find(e => e.data.episodeNumber === b.number && !e.data.guestAppearance);
+  if (!ep) throw new Error('Missing reading list episode for ' + b.author);
+  return { ...b, href: '/episodes/' + ep.id + '/', time: Math.floor(b.at / 60) + ':' + String(b.at % 60).padStart(2, '0') };
+});
+---
+<section id="reading-list" aria-labelledby="reading-heading">
+  <h2 id="reading-heading">Guest reading list</h2>
+  <p class="lead">Try an exercise inspired by each guest’s conversation, jump to the original discussion or select a cover to explore the book.</p>
+  <div class="shelf">
+    {books.map(b => (
+      <article>
+        <a href={b.book} class="art" aria-label={`Explore ${b.title}${b.subtitle ? ': ' + b.subtitle : ''}`}>
+          <img src={b.cover} alt="" loading="lazy" />
+        </a>
+        <div class="copy">
+          <p class="author">{b.author}</p>
+          <h3><a href={b.book} title={b.subtitle}>{b.title} <span aria-hidden="true">↗</span></a></h3>
+          <p class="question">{b.question}</p>
+          <p class="exercise">{b.exercise}</p>
+          <div class="links">
+            <a href={b.href}>Episode {b.number}</a>
+            <a href={`${b.href}#transcript-${b.at}`} title={b.moment}>Read at {b.time} <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+<style>
+  #reading-list { scroll-margin-top: 88px; border-top: 1px solid var(--line-strong); padding-block: clamp(2rem,5vw,4rem); margin-top: 3.5rem; }
+  h2 { font-size: clamp(2.3rem, 4vw, 3.75rem); letter-spacing: -.015em; }
+  .lead { max-width: 64ch; color: #c4bbb7; margin: 1rem 0 2.25rem; }
+  .shelf { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(1.25rem, 3vw, 3.2rem); }
+  article,.copy { display: flex; flex-direction:column; }
+  .copy { flex:1; }
+  .art { display:grid; place-items:center; height: 215px; position: relative; background: radial-gradient(ellipse at bottom, #14393b, transparent 77%); border-bottom: 2px solid #636463; }
+  article:nth-child(2) .art { background: radial-gradient(ellipse at bottom, #463c2c, transparent 77%); }
+  article:nth-child(3) .art { background: radial-gradient(ellipse at bottom, #472226, transparent 77%); }
+  .art img { display:block; width: auto; height: 181px; max-width:100%; object-fit: contain; filter: drop-shadow(0 10px 10px #0008); }
+  .author { color: #ff8f93; font-size: .94rem; font-weight: 650; margin: 1.25rem 0 .45rem; }
+  h3 { font-family: var(--body); font-size: clamp(1.28rem, 2vw, 1.67rem); line-height: 1.17; letter-spacing: -.024em; text-transform:none; text-wrap:pretty; min-height:2.4em; }
+  h3 span { font-size:.7em; color:#e6deda; }
+  .question { margin: 1.3rem 0 .6rem; font-weight: 650; line-height:1.4; }
+  .exercise { font-size: .96rem; color:#bfb7b3; line-height:1.58; margin-bottom: 1.35rem; }
+  .links { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.6rem; border-top:1px solid var(--line-strong); font-size:.89rem; margin-top:auto; }
+  .links a { display:inline-flex; align-items:center; gap:.4rem; min-height:46px; text-decoration:underline; text-underline-offset:4px; }
+  a:is(:hover,:focus-visible) { color:#ff979a; }
+  a:focus-visible { outline:2px solid white; outline-offset:4px; }
+  @media (max-width: 810px) {
+    .shelf { grid-template-columns: 1fr; gap: 2rem; }
+    article { display:grid; grid-template-columns: minmax(92px, 30%) 1fr; gap: 1.15rem; }
+    .art { height:auto; max-height: 200px; align-self: start; padding: .75rem .1rem; }
+    .art img { width: 100%; height:auto; max-height:162px; }
+    .author { margin-top: 0; }
+    h3 { min-height:0; }
+    .question { margin-top:.9rem; }
+    .links { justify-content:flex-start; gap:0 1rem; }
+  }
+  @media (max-width: 500px) {
+    article { grid-template-columns: 28% 1fr; align-items:center; gap: .8rem; }
+    .copy { display: contents; }
+    .art { grid-area: 1 / 1 / 3 / 2; align-self:center; }
+    .author { margin:0; align-self:end; }
+    h3 { align-self:start; }
+    .question,.exercise,.links { grid-column:1/-1; margin:0; }
+    .links { justify-content:space-between; }
+  }
+</style>

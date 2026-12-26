@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import EpisodeVisual from '../../components/EpisodeVisual.astro';
+import GuestBooks from '../../components/GuestBooks.astro';
 import { episodeResources } from '../../data/episode-resources';
 
 const episodes = await getCollection('episodes');
@@ -17,7 +18,7 @@ const cards = episodeResources.map(card => {
       <div class="page-heading">
         <span class="eyebrow">From the conversation</span>
         <h1>Keep the idea moving.</h1>
-        <p>Start with a conversation. Explore the idea behind it, then find a useful next step across our three mission areas.</p>
+        <p>Ask a question, explore free resources from the show or browse the <a class="books-link" href="#reading-list">guest reading list</a>.</p>
       </div>
       <aside class="practical-tool" aria-labelledby="tool-title">
         <div class="tool-copy">
@@ -71,6 +72,7 @@ const cards = episodeResources.map(card => {
       <p class="learning-note">The guest’s conversation is the starting point. Resources labeled “Selected by Approaching Infinity” are our follow-up choices, not guest recommendations or endorsements. Links checked November 16, 2026. External programs set their own requirements; eligibility and outcomes are not guaranteed.</p>
 
       <p class="learning-note">Looking for the earlier standalone resource? <a href="/resources/bill-calendar-worksheet/">Open the bill-calendar worksheet</a> or <a href="/resources/month-ahead/">read its walkthrough</a>.</p>
+      <GuestBooks />
     </div>
   </section>
 </Layout>
@@ -87,6 +89,7 @@ const cards = episodeResources.map(card => {
     border: 0;
   }
   .resource-page { padding-top: 110px; }
+  .books-link { text-decoration: underline; text-underline-offset: .2em; color: #ff8e93; }
   .page-heading { max-width: 760px; margin-bottom: 2.5rem; }
   .page-heading .eyebrow { margin-bottom: .9rem; }
   .page-heading h1 { font-size: clamp(2.8rem, 5.8vw, 4.5rem); margin-bottom: 1rem; }
